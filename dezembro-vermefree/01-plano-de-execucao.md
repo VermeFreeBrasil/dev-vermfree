@@ -73,7 +73,7 @@ São 3 campanhas curtas, todas no mesmo molde: **criativos, depois Shopify (tema
 ### Criativos
 - Estáticos: fundo preto, vermelho e branco; produto **real** ou mão gerada a partir da foto real (sem pessoas/UGC); cada lote com cara nova; sem preço total (só "3x de R$ … sem juros", ou nenhum); Kit Família sem preço; brinde no título sem o valor mínimo. Aprovar o conceito em 4:5 antes de fazer o 9:16. Perguntar a direção visual antes de criar peça.
 - Vídeos: só com bruto da Mafe ("não inventar moda"). Editar 1, aprovar, fazer o resto. Comprimir para ~27 MB antes de subir. Cortar fala que não bata com a ficha.
-- Drive: pasta por campanha; o time renomeia para o código do anúncio (ADxxx); versão corrigida com sufixo e tabela APAGAR/MANTER; quem apaga no drive compartilhado é o Pedro.
+- Drive: subir pelo conector do Google Drive (`create_file` com `base64Content: sha256:<hash>:<caminho>`), funciona sem o token do receptor. Pasta por campanha; o time renomeia para o código do anúncio (ADxxx); versão corrigida com sufixo e tabela APAGAR/MANTER; quem apaga no drive compartilhado é o Pedro.
 
 ### Viradas
 - Roteiro da virada (modelo `novembro-pedro/roteiro-virada-1111-1211.md`) e **revisão D-1** (descontos, temas × repositório por md5, trava × horário, varredura de páginas no celular, carrinho, Flows por print).

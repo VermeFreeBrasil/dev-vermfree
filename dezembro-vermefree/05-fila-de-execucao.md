@@ -40,7 +40,7 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 | # | Tarefa | Id | Prazo | Observação |
 |---|---|---|---|---|
-| 17 | 15 estáticos do perpétuo (VF) → Otávio | mcp-1795718189694-3-e054a | toda sexta 18h (1ª: 04/12) | Sem oferta; produto, benefício, chamada |
+| 17 | 15 estáticos do perpétuo (VF) → Otávio | mcp-1795718189694-3-e054a | toda sexta 18h (1ª: 04/12) | ✅ semana 1 entregue no Drive em 30/11 (`criativos/perpetuo-s1/`); fechar no Alliance com ok |
 | 18 | Vídeos das UGCs fixas (Anna Luiza) → Otávio | mcp-1795718189694-1-1b65d | toda sexta 18h | Brutos chegam quinta no Drive; se faltar, avisar o Vitor |
 | 19 | Padronizar o dash de resultados (+ mãe Dados) | mcp-1795720034427-14-e4026 | 04/12 | Pede comparar com o da Botanika: aqui só o lado VF, com a lista de indicadores que o Pedro/Vitor passar |
 | 20 | Nota fiscal | rec-1794317369663-iv9t8 | 06/12 (antecipar: é domingo → sexta 04/12) | Pedro |

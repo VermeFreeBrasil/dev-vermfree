@@ -30,3 +30,7 @@ Referências do Pedro (Pinterest): intestino com parasitas, criança, alimentos,
 
 Atenção: as peças de plantas (09–12) usam a fórmula atual do site. Se o "novo protocolo / fórmula aprimorada" mudar a lista, revisar antes de subir.
 Cenas temporárias na Shopify (Arquivos): tmp-perpetuo-c1..c3 e tmp-perpetuo-s4..s15 (podem ser apagadas).
+
+## Entregue 30/11 ~16h
+15 PNG 4:5 (só 4:5, ok do Pedro) na pasta do Drive https://drive.google.com/drive/folders/1Z_PRNLiAz9w9DLx86gi3eAe_G1NECvsl
+Subida pelo conector do Google Drive (create_file com referência sha256 ao arquivo local), sem precisar do DRIVE_UPLOAD_TOKEN.
