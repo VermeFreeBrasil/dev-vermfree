@@ -36,3 +36,5 @@ Ver mensagem ao Pedro de 30/11. Handle não muda (anúncios e links continuam fu
 ### Lição nova
 4. Se o upsert por URL for disparado **logo depois do fileCreate**, a Shopify guarda a falha daquele link e as tentativas seguintes com o mesmo link falham em silêncio. Esperar o arquivo ficar READY e, se falhar, trocar o parâmetro (?r=2, ?r=3…).
 5. Jobs de upsert disparados em paralelo se atrapalham: um por vez, conferindo antes do próximo.
+
+## 30/11 ~15h30 · ★ PADRÃO de volta ao original (36/36 conferidos: liquid por md5, JSON por conteúdo). Nada do novo protocolo entra às 00h.

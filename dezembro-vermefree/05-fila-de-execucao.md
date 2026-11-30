@@ -12,8 +12,8 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 | # | Tarefa | Id | Prazo | Situação | Próximo passo |
 |---|---|---|---|---|---|
-| 1 | KPI 26/11 — **Estáticos do novo protocolo** → Otávio | mcp-1795720034426-2-b27ee | **30/11 18h** | ⬜ | Fazer agora: layout + nome "Protocolo VermeFree" + "fórmula aprimorada" (sem detalhe da fórmula até a lista do Vitor). Quantas peças? (proposta: 5, 4:5 + 9:16) |
-| 2 | KPI 26/11 — **Site com o novo protocolo** | mcp-1795720034427-4-23526 | 30/11 18h | 🟡 tema ★ PADRÃO pronto (prévia enviada) | Ok da prévia · ok para trocar às 00h: nome do produto, SEO, menus, legenda/alt · Kit Família? · "maior" ou "melhor"? |
+| 1 | KPI 26/11 — **Estáticos do novo protocolo** → Otávio | mcp-1795720034426-2-b27ee | **30/11 18h** | ⏸️ **engatilhado: protocolo ainda não definido (Pedro, 30/11)** | Fazer agora: layout + nome "Protocolo VermeFree" + "fórmula aprimorada" (sem detalhe da fórmula até a lista do Vitor). Quantas peças? (proposta: 5, 4:5 + 9:16) |
+| 2 | KPI 26/11 — **Site com o novo protocolo** | mcp-1795720034427-4-23526 | 30/11 18h | ⏸️ **engatilhado**: versão nova pronta em `shopify/novo-protocolo/depois/`; ★ PADRÃO voltou ao original | Ok da prévia · ok para trocar às 00h: nome do produto, SEO, menus, legenda/alt · Kit Família? · "maior" ou "melhor"? |
 | — | Mães: KPI · Site e Shopify / KPI · Criativos | mcp-1795720034426-3-33e01 / -1-0fb38 | 30/11 | fecham com 1 e 2 | — |
 
 ## B · Cadastradas em novembro, entrega a partir de 30/11 (agora são nossas)
