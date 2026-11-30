@@ -33,32 +33,52 @@ São 3 campanhas curtas, todas no mesmo molde: **criativos, depois Shopify (tema
 | **M9 · Volta do Natal** | sáb 26/12 12h | Perpétuo conferido |
 | **M10 · Janeiro programado** | ter 29/12 18h | Regras do mês para janeiro (se não houver planejamento, manter as de dezembro e registrar) |
 
-## 4. Como fazer cada tipo de tarefa
+## 4. Como fazemos cada tipo de tarefa (aprendido em novembro · lido em 30/11)
 
-> Tudo abaixo é proposta. Antes de aplicar, mostro a prévia e espero o "pode".
+> Fonte: `novembro-pedro/shopify/*`, diários de 29/10 a 30/11, status e decisões. Antes de propor algo, procurar lá como foi feito. Se não estiver, perguntar ao chat de novembro, não ao Pedro.
 
-### Shopify · oferta e frete
-- Desconto automático ORDER de 12% (ou 10%) em todo o site, com `startsAt`/`endsAt` em UTC (00h de Brasília = 03:00Z).
-- Frete grátis como desconto de frete: sem mínimo no Dia D e no Natal, mínimo de R$ 299 na Lua Nova.
-- **Regra de cupons da campanha:** conferir `combinesWith` de cada cupom.
-  - Influenciadora: PRODUCT a 2%, soma com o ORDER. Muda pra 2% na entrada e volta a 5% na saída (a % não agenda: fazer na mão, com ok).
-  - 1ª compra, Nova Saúde, roleta e recompra: não podem somar. Pausar ou ajustar `combinesWith` durante a janela.
-- Ler com `discountNodes`. Desativar sem apagar com `discountAutomaticDeactivate`.
+### Oferta e frete (Shopify)
+- **Descontos automáticos agendados** (`startsAt`/`endsAt` em UTC; 00h de Brasília = 03:00Z; 23h59:59 = 02:59:59Z do dia seguinte). Campanha seguinte começa no segundo em que a anterior termina, sem buraco nem sobreposição.
+- **Desconto de site todo = classe ORDER**; soma com o cupom de influenciadora (PRODUCT) e com o frete. Escadas são várias ORDER que não somam: a Shopify aplica a maior.
+- **Frete grátis** = desconto automático de frete próprio (sem mínimo ou ≥ R$ 299). O "frete grátis ≥ R$ 399" perpétuo fica ativo: vale o melhor.
+- Plano Grow: **só 1 desconto de produto por item** (BXGY engole o cupom de influenciadora).
+- Teste: carrinho com 1, 3 e 5 itens às 00h05 da virada; pedidos reais do dia conferidos no admin (o navegador cai no anti-bot se insistir).
+- Registro: `shopify/oferta-<campanha>/descontos.md` com id, regra e datas. Marcar "feito" no Alliance com comentário (com ok).
 
-### Shopify · tema
-- Duplicar o ★ PADRÃO (169143533787) → "N · Campanha · início a fim". Barra, banner, PDPs, carrinho, FAQ e letra miúda, só com o que está na ficha.
-- Guardar `antes/` e `depois/` com md5 em `shopify/<campanha>/`.
-- Prévia com Playwright (390×844 e desktop), com os handles certos dos produtos (ver o briefing).
-- O Pedro agenda a publicação no Supreme e manda um print pra conferir.
+### Cupons das regras do mês
+- Antes da campanha: influenciadora a 2% (PRODUCT, soma com tudo); cupons proibidos **pausados** (ganham `endsAt`) e **reativação agendada** (`startsAt` futuro). A % não agenda: troca na mão, com ok, logo após a virada.
+- Achar cupom fora da lista (ex.: DRAVANESSALUDWIG, ANNANICACIO, CASA5, NEWSDUPLA, AVALIEI5, FRETEFREE): levar ao Pedro antes da campanha.
 
-### Shopify · brindes
-- **Óleo de alho nos 100 primeiros (Dia D e Natal):** Flow com tag no pedido e um contador. Como contar está em aberto (P5).
-- **Manual da Lua Nova acima de R$ 500:** tag por valor no Flow, e o envio fica com a Sarah se for PDF (P6).
+### Tema da campanha
+- **Duplicar o ★ PADRÃO** (169143533787), que já tem as melhorias de SEO (rodapé, FAQPage, Judge.me, dados estruturados, Kids 5–9). Nunca partir de tema antigo sem esses ajustes.
+- Nome: "N · Campanha · início a fim". A campanha **liga e desliga sozinha pela data** (sem trava de início; aparece sempre na prévia, some depois do fim). Telas de site fechado só agem na janela delas.
+- Peças: faixa ao vivo com contagem, hero, seletor da home ("Monte o pedido da casa"), PDP com cartões 1/3/5 (preço cheio, total e por unidade), barra de benefícios, prazo de entrega, carrinho com descontos aplicados, FAQ, menu do topo com preço da campanha, parcela **3x sem juros** arredondada para baixo. Avisos automáticos de 20h ("últimas horas") e 23h ("última hora").
+- **Texto só da ficha.** Nada de "melhor preço do ano", "maior desconto", "Comece 2027…" se não estiver lá. "Protocolo", não "kit" (nome de produto fica).
+- Subida: staged upload → `fileCreate` → `themeFilesUpsert` por URL → conferir `checksumMd5`. Snippet até 50 mil caracteres; JSON grande por URL falha sem aviso. Guardar antes/depois em `shopify/<assunto>/`.
+- Prévia: `?preview_theme_id=<id>` (390×844 e desktop; 320 a 1920 px na versão final). Conferir: preços × ficha, carrinho, sem erro de JS, CLS (barra ao vivo já renderizada, sem `hidden`), seletor abrindo em 1 unidade, botão do WhatsApp acima da barra fixa.
+- **Pedro aprova → Pedro agenda no Supreme** (Claude não publica MAIN). Na véspera: conferir com ele a lista inteira do Supreme. Na virada: conferir em até 5 min e mandar push.
+
+### Brinde físico (kit, óleo de alho)
+- **Shopify Flow montado pelo Pedro no admin, guiado por print** (o Claude não cria Flow pela API; não propor trocar Flow por marcação na API). Modelo: Order created → createdAt ≥ início AND < fim AND `order.currentSubtotalPriceSet.shopMoney.amount` > valor → **Add order tags** `brinde-<campanha>-<item>` → **Update order note** "🎁 BRINDE …: enviar … {{order.note}}". Duplicar o Flow da campanha anterior e trocar datas/tag/nota.
+- Conferência toda manhã (só leitura): pedidos acima do valor com a tag.
+- Estoque não é com a gente (a loja vende sem saldo). A Poly é atendimento: não separa pedido.
+- **"100 primeiros pedidos"** (óleo de alho do Dia D e do Natal): o Flow não conta. Método do cashback/sorteio: o Claude lista os pedidos pagos do período em ordem de criação (sem reembolsados/teste), separa os 100 primeiros e aplica a tag com o ok do Pedro (lista fora do repositório).
+
+### Brinde digital (PDF)
+- Quem envia é a **Sarah**. Nossa parte: depois da campanha, tirar da Shopify (só leitura) a lista dos pedidos pagos que têm direito e entregar ao Pedro para a Sarah. Sem dado de cliente no repositório.
+
+### Sorteio
+- Regulamento em página da Shopify (modelo em `novembro-pedro/shopify/sorteio-verme-friday/regulamento.md`), link no FAQ do tema. Sorteio por `sortear.py` (semente = hash da lista). Tarefa-mãe e filha fecham juntas depois do sorteio. Alerta legal (autorização) é do Vitor.
 
 ### Criativos
-- **Vídeos:** editar 1, mandar no chat, esperar a aprovação, fazer o resto. Comprimir pra ~25–27 MB antes de subir. Pipeline em `novembro-pedro/ferramentas/video/`.
-- **Estáticos:** gerador neon (`novembro-pedro/criativos/verme-friday/gerar8-sem5.cjs`), fundo preto com vermelho e branco, produto real e só mãos. Sem preço total, falar "protocolo" e 4:5 + 9:16.
-- Quando chegar o bruto, guardar no diário os ids do Drive.
+- Estáticos: fundo preto, vermelho e branco; produto **real** ou mão gerada a partir da foto real (sem pessoas/UGC); cada lote com cara nova; sem preço total (só "3x de R$ … sem juros", ou nenhum); Kit Família sem preço; brinde no título sem o valor mínimo. Aprovar o conceito em 4:5 antes de fazer o 9:16. Perguntar a direção visual antes de criar peça.
+- Vídeos: só com bruto da Mafe ("não inventar moda"). Editar 1, aprovar, fazer o resto. Comprimir para ~27 MB antes de subir. Cortar fala que não bata com a ficha.
+- Drive: pasta por campanha; o time renomeia para o código do anúncio (ADxxx); versão corrigida com sufixo e tabela APAGAR/MANTER; quem apaga no drive compartilhado é o Pedro.
 
 ### Viradas
-- Conferência só de leitura 5 min depois de cada virada (`send_later`): tema MAIN? descontos ACTIVE/EXPIRED? carrinho com 1/3/5 itens? frete? brinde?
+- Roteiro da virada (modelo `novembro-pedro/roteiro-virada-1111-1211.md`) e **revisão D-1** (descontos, temas × repositório por md5, trava × horário, varredura de páginas no celular, carrinho, Flows por print).
+- Link do grupo VIP: testar o **link exato** que a Sarah vai disparar.
+- Plano B: desconto não entrou → ativar pela API; tema quebrado → Pedro republica o anterior.
+
+### Alliance
+- Marcar "feito" + comentário com link da entrega, só com ok, começando por "(Pedro)". Mãe só fecha com as filhas fechadas. Conferir tarefas arquivadas toda semana.

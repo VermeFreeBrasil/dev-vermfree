@@ -1,4 +1,4 @@
-# Cupons de influenciadora: 2% → 5% em 01/12 00h05
+# Cupons de influenciadora: 2% → 5% em 01/12 00h05 (31 cupons)
 
 Ok do Pedro: 30/11 ~10h50 ("pode aplicar os 29 cupons").
 Não aplicado na hora porque o Free Monday ficou no ar até 30/11 23h59, e durante a campanha a influenciadora fica em 2% (regra da ficha).
@@ -40,7 +40,10 @@ Todos estão em `DiscountCodeBasic` ACTIVE, sem fim, 2%, itens = DiscountProduct
 | DRABIANCA | 1715244695771 |
 | DRAFLAVIA | 1715476168923 |
 
-**Fora da lista, também a 2% (aguardando o Pedro):** ANNANICACIO (1717544845531) e DRAVANESSALUDWIG · Creator Club (1717347877083).
+| ANNANICACIO | 1717544845531 |
+| DRAVANESSALUDWIG (Creator Club) | 1717347877083 |
+
+Os 2 últimos não estavam na lista de 03/11, mas foram baixados de 5% para 2% em 05/11 com ok do Pedro (novembro-pedro/diario/2026-11-05.md, ~12h20). Por isso voltam junto: são 31.
 
 ## Depois
 Mudança: só `customerGets.value.percentage` de 0.02 para 0.05 (`discountCodeBasicUpdate`). Produtos e combinações continuam iguais.
