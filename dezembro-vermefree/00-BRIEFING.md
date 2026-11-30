@@ -1,6 +1,6 @@
 # Briefing para o chat de dezembro · VermeFree
 
-Escrito em 26/11/2026, a partir de tudo o que foi feito em novembro no chat do Pedro Lage (Marketing/CRO). Quem abrir o chat de dezembro lê este arquivo primeiro, inteiro, antes de qualquer tarefa.
+Escrito em 26/11/2026, a partir de tudo o que foi feito em novembro no chat do Pedro Lage (Marketing/CRO). Quem abrir o chat de dezembro lê primeiro `01-RELATORIO-NOVEMBRO.md` (passagem de 30/11, com resultados, pendências e a mensagem de abertura) e depois este arquivo, inteiro, antes de qualquer tarefa.
 
 O acompanhamento de novembro continua no chat antigo até 30/11. A partir de 01/12, este chat novo assume todas as tarefas de dezembro da VermeFree.
 
@@ -12,7 +12,7 @@ O acompanhamento de novembro continua no chat antigo até 30/11. A partir de 01/
 2. **SÓ VermeFree.** Nunca Revita, nunca Botanika, nem como sugestão. Se o Pedro citar Revita ou Botanika, **parar na hora, avisar e não fazer nada**. Se ele mandar um print que mistura marcas, responder só a parte da VermeFree.
 3. **Nada é executado sem o ok do Pedro no chat:** Shopify (temas, descontos, metaobjetos), Alliance OS (status, comentários), disparos, publicações e subidas no Drive. Preparar, mostrar e testar em prévia pode. Aplicar só depois do "pode".
 4. **"Não inventa moda se não tiver lá":** toda copy, card e claim tem que estar na ficha da oferta ou num material já aprovado. Sem sintomas, sem promessa médica, sem médico como aval.
-5. **Escopo:** em novembro foi só promoções e cronograma, sem Growth (SEO, CRO, LP comparativa, ManyChat, artigos) e sem pesquisa de indicação. **Para dezembro, confirmar com o Pedro no primeiro dia se o escopo continua assim.**
+5. **Escopo:** em novembro foi só promoções e cronograma, sem Growth (SEO, CRO, LP comparativa, ManyChat, artigos) e sem pesquisa de indicação. Em 27/11 o Pedro abriu **site e CRO** ("pensa somente no site, CRO… tráfego tá com o Otávio"; sugestões de criativo podem, porque ele edita). **Confirmar no primeiro dia de dezembro.**
 6. **Repositório ligado ao Lovable:** nunca force-push, rebase ou amend em commit já enviado. Commit e push só na branch indicada pela sessão.
 7. **Segredos:** `DRIVE_UPLOAD_TOKEN` só em variável de ambiente (ou num arquivo na pasta temporária do chat), nunca no repositório nem no chat. O token da Meta CAPI fica só na Vercel. **Sem dado pessoal de cliente no repositório**: nada de nome, e-mail, telefone ou endereço. Lista de pedidos só com número do pedido, e fora do repositório.
 8. **Rodapé de commit:** usar as linhas de atribuição que a sessão indicar.
@@ -123,6 +123,9 @@ O gerador aprovado é o visual "neon": `novembro-pedro/criativos/verme-friday/ge
 - **Brutos apagados da pasta temporária:** pra refazer vídeo é preciso baixar de novo. Guardar os ids do Drive dos brutos no diário.
 - **Prévia com handle errado:** a página cai e parece estar tudo certo. Confirmar que o elemento testado existe na página.
 - **Card cobrindo texto:** depois de mudar um card, olhar o quadro em tamanho grande, não só a folha de contato.
+- **Tarefa arquivada no Alliance sem aviso** (19/11: o Vitor arquivou "Free Monday — Fechar o site" e o site ficou fechado no domingo 29/11 mesmo assim, contra a tarefa-mãe da VF, que pedia o site normal até 12h). Toda semana, conferir as tarefas arquivadas e mudadas da campanha. Se duas tarefas se contradizem, perguntar ao Pedro antes de agendar.
+- **Supreme publicou o tema errado na virada** (30/11 00h: ★ PADRÃO em vez do Free Monday). Na véspera, conferir com o Pedro a lista de agendamentos. Na virada, conferir em até 5 minutos e mandar push. Só o Pedro publica.
+- **Link VIP sem o parâmetro da trava** (27/11): testar o link exato que a Sarah vai disparar.
 - **Reativar cupom pra uma venda:** confirmar o código exato (a Poly pediu "RECOVERY11" e o certo era "RECOVERY1111"). Explicar se soma ou não com a campanha no ar, e reativar com fim no mesmo dia, pra expirar sozinho.
 
 ---
