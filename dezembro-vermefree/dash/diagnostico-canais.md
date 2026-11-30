@@ -34,3 +34,22 @@ Mexer na função muda o dash de produção: só com ok, testando antes os núme
 - `dashboard-api` v60 → **v61** (Management API, token do Pedro salvo no ambiente). Nova `canalPadrao()` = classifySource da Botanika + extras VF (Equipe de Vendas, Área de Membros, sufixo jLj6…, {{site_source_name}}, ActiveCampaign, medium grupos/api sem source). Só o "Por canal" de Vendas usa; Social/Atendimento/Automações seguem com categoriaCanal.
 - Teste: 31 combinações reais de novembro, 0 falhas. Código publicado = `dashboard-api/depois/index.ts` (md5 943cc106…). Voltar: publicar `dashboard-api/antes/index.ts` (md5 317d80ae…).
 - Falta: ver a função rodando (Pedro abre a aba Vendas; conferir logs da v61) e a parte "mesmos indicadores/ordem" da Botanika.
+
+## 30/11 · v61 no ar e rodando (logs: boot ok, 2 chamadas 200 às 19:30Z)
+
+## Comparação com o Botanika Dashboard (só leitura)
+Menu Botanika: Vendas · KPIs · Setores (Tráfego, Influenciadores, Atendimento, Social Media, Automações) · Metas (por setor) · Estoque · Cupons · Admin (COGS, Usuários).
+Menu VermeFree: Vendas · Placar · Metas · Estoque · Cupons · Setores (Tráfego, Influenciadores, Atendimento, Automações, Social Media) · Admin (COGS, Usuários, Sync).
+
+| Bloco | Botanika | VermeFree | Falta na VF |
+|---|---|---|---|
+| Vendas · meta | Meta do mês, Realizado, Gap, Projeção de fechamento; Faturamento hoje, Meta de hoje, Falta hoje | — (meta só na página Metas) | bloco de meta no topo de Vendas |
+| Vendas · resultado | Faturamento, Pedidos, Ticket, Lucro bruto (COGS) | Total, Faturamento, Pedidos totais/pagos, Ticket, Lucro bruto "—", Recompra, % cliente novo, Sessões, Conversão | Lucro bruto (COGS já existe no Admin) |
+| Vendas · reembolso | Reembolso total, Taxa, Pedidos reembolsados; status Aprovados/Pendentes/Reembolsados | zerado (compra_aprovada não tem reembolso) | fonte de reembolso (Shopify) |
+| Vendas · tráfego | Investimento, Conversões (Meta), ROAS Meta, ROAS Real, CPA | só na aba Tráfego | resumo de tráfego em Vendas |
+| Vendas · canais | Meta, Google, Orgânico, Direto, WhatsApp, E-mail, Outros, Não atribuído + Cupons de influencer | ✅ mesmos canais desde a v61 (+ Equipe de Vendas, Área de Membros) | "Não atribuído" |
+| KPIs (funil) | Sessões, Adição ao carrinho, Checkout concluído, Conversão, Ticket | Sessões e Conversão dentro de Vendas | página KPIs com funil |
+| Tráfego | Investimento, Conversões (Meta), ROAS Meta, ROAS Real, CPA, Faturamento atribuído | Investimento, ROAS Real, CPA, Faturamento atribuído | Conversões (Meta), ROAS Meta |
+| Metas | por setor: Meta do mês, Realizado, Gap, Meta diária | meta ativa geral: Progresso, Pedidos | metas por setor |
+| Ordem dos setores | … Social Media, Automações | … Automações, Social Media | trocar a ordem |
+| Placar semanal | — | ✅ (só VF) | manter |
