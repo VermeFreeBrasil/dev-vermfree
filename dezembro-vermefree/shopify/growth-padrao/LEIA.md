@@ -16,3 +16,5 @@ Imagens sem alt nas páginas: todas são decorativas (alt="" de propósito: rost
 
 ## Mudança proposta no tema (aguardando ok)
 - `sections/footer.liquid`: tirar o ícone BOLETO das formas de pagamento. antes 4aeee566 → depois 360c85be.
+
+## 30/11 ~15h55 · APLICADO (ok do Pedro): boleto fora do rodapé no ★ PADRÃO. md5 360c85be conferido; prévia: Visa, Mastercard, Pix, Amex (print rodape-sem-boleto.png). Entra no ar 01/12 00h com o ★ PADRÃO.
