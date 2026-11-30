@@ -53,3 +53,10 @@ Menu VermeFree: Vendas · Placar · Metas · Estoque · Cupons · Setores (Tráf
 | Metas | por setor: Meta do mês, Realizado, Gap, Meta diária | meta ativa geral: Progresso, Pedidos | metas por setor |
 | Ordem dos setores | … Social Media, Automações | … Automações, Social Media | trocar a ordem |
 | Placar semanal | — | ✅ (só VF) | manter |
+
+## 30/11 · Etapa 1 no Lovable (rascunho, NÃO publicado)
+Rascunho drft_01m8pzt11bf3f8yhet115aycz1 (commit 692cd635, 5,1 créditos). Prévia: https://id-preview-1--675e7bc9-5e87-4bc8-b2cb-50569f129d75.lovable.app
+- Vendas: bloco "Meta do mês" no topo (fetchMetas + fetchVendasPorPlataforma do mês e de hoje), "Tráfego (Meta Ads)" (fetchCampanhas), Lucro bruto com COGS (fetchCogs) — fica "—" porque nenhum produto tem custo no Admin.
+- Setores › Tráfego: + Conversões (Meta) e ROAS Meta. Social Media antes de Automações (menu e abas).
+- Pendências: CPA da aba (≈R$ 1.017) ≠ CPA real do total (≈R$ 1.173) em nov; "Meta do mês" antigo (M1/M2/M3) repetido mais abaixo; dia em UTC (vira 21h de Brasília); cadastrar COGS.
+- Publicar = aceitar o rascunho (só com ok do Pedro, depois de ver a prévia).
