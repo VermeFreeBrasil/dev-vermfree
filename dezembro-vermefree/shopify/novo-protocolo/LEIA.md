@@ -27,3 +27,12 @@ Ver mensagem ao Pedro de 30/11. Handle não muda (anúncios e links continuam fu
 ## Prévia (30/11 ~14h)
 - Home e PDP no ★ PADRÃO com o nome novo, etiqueta e selo. Judge.me automático: PDP 4,9 (21) e Kids 5–9 5,0 (2), avaliações mais recentes de 28/11.
 - "Adulto" que ainda aparece vem da loja, não do tema: título do produto, menu, legenda do depoimento da Jessika → trocar às 00h com ok.
+
+## 30/11 ~15h · ENGATILHADO (Pedro: "ainda não temos o novo protocolo definido")
+- O ★ PADRÃO volta para o `antes/` (não pode entrar 01/12 00h com "Protocolo VermeFree" e "fórmula aprimorada" sem definição).
+- A versão nova fica pronta em `depois/` para reaplicar quando a definição chegar. Para reaplicar: mesmo caminho (staged → fileCreate → esperar READY → themeFilesUpsert por URL **sem ?v e com um parâmetro novo, ex. ?r=N**; JSON via snippet temporário + themeFilesCopy, um por chamada).
+- Antes de reaplicar: ajustar o texto à definição (nome final, "maior"/"melhor", lista da fórmula, Kit Família) e refazer a prévia.
+
+### Lição nova
+4. Se o upsert por URL for disparado **logo depois do fileCreate**, a Shopify guarda a falha daquele link e as tentativas seguintes com o mesmo link falham em silêncio. Esperar o arquivo ficar READY e, se falhar, trocar o parâmetro (?r=2, ?r=3…).
+5. Jobs de upsert disparados em paralelo se atrapalham: um por vez, conferindo antes do próximo.
