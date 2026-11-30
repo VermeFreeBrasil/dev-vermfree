@@ -31,7 +31,7 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 | 11 | Growth — Dados estruturados | mcp-1792086898750-5-3afb5 | 03/12 | 🟡 já existe (vf-structured-data, mesmo md5 67904ae0 no tema no ar e no ★ PADRÃO) · 30/11: links do teste enviados ao Pedro | Pedro manda os prints → fechar |
 | 12 | Growth — Snippet Judge.me | mcp-1792086896828-4-4acd4 | 03/12 | 🟡 automático confirmado hoje | Validar no Google e fechar |
 | 13 | Growth — Rodapé | mcp-1792086902967-7-26d60 | 03/12 | ✅ boleto removido em 30/11 (★ PADRÃO); sem Reclame Aqui por enquanto (Pedro: ainda não tem); Elo/Hipercard não precisa | Fechar no Alliance (ok) · manifesto entra no rodapé quando publicar (#16) |
-| 14 | Growth — Página Kids "remédio de verme infantil" | mcp-1792086900643-6-c1ebc | 04/12 | 🟡 título SEO já tem a palavra; falta meta/h1/alt/links dos artigos | Proposta de texto (sem promessa de medicamento) |
+| 14 | Growth — Página Kids "remédio de verme infantil" | mcp-1792086900643-6-c1ebc | 04/12 | ✅ conferido e completado em 30/11 (alt das fotos compartilhadas + foto do bloco de compra) | Fechar no Alliance (ok) · foto da oferta depende do P4 |
 | 15 | Growth — LP comparativa | mcp-1792086910707-11-e980c | 09/12 | 🟡 rascunho /pages/remedio-de-verme-ou-natural | 🔒 copy → Vitor → Sintonia; publicar só com ok |
 | 16 | Growth — Manifesto | mcp-1792086908845-10-76679 | 09/12 | 🟡 rascunho /pages/manifesto | 🔒 sócios validam; publicar e linkar no rodapé |
 | — | Growth · Site, SEO e CRO (mãe) | mcp-1792086890297-1-520da | 09/12 | fecha com 10–16 | — |

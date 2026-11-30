@@ -20,3 +20,11 @@ B. 23 imagens do tema sem alt (todas as páginas de produto): embalagens vf-pv2-
 
 ## Alerta
 A foto 6 (oferta) mostra "3 kits −10% · 2 kits −5%" nas duas páginas Kids. Só vale se os descontos de kit voltarem em dezembro (P4, Vitor).
+
+## 30/11 ~15h10 · APLICADO (ok do Pedro)
+**A (cadastro, no ar na hora):** alt das 3 fotos compartilhadas trocado (fileUpdate). Antes:
+- 01-sono: "Sono agitado ou coceira à noite? VermeFree Kids 5 a 9 anos, alternativa natural para verme em criança"
+- 05-vegetal: "Fórmula 100% vegetal com plantas de uso tradicional em dose para crianças de 5 a 9 anos"
+- 06-oferta: "Oferta VermeFree Kids 5 a 9 anos: 2 kits com 5% OFF e 3 kits com 10% OFF"
+
+**B (★ PADRÃO):** ao abrir o código, as 23 imagens estão com alt="" de propósito: rostos da curadoria e barra fixa ficam dentro de aria-hidden; miniaturas, capas dos vídeos e embalagens do "monte o pedido" ficam dentro de botões que já têm nome ("Assistir: …", "Ver imagem …", nome do kit ao lado). Preencher repetiria a leitura no leitor de tela e não ajuda o Google. Única que estava sem descrição e sem rótulo: a foto do bloco de compra → `snippets/vf-pdp-buy-c.liquid` com alt = título do produto. md5 3c8a06bf → acc107f7 (conferido). Prévia 2–4 e 5–9 ok; único erro de JS ("Failed to fetch") é o mesmo no tema no ar.
