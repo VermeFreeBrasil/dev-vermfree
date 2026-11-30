@@ -95,3 +95,15 @@ Só pra referência: são tarefas de campanha de novembro, mesmo com prazo em de
 | 🟡 | qua 09/12 18h | Criar a LP comparativa VermeFree x remédios | `mcp-1792086910707-11-e980c` |  |
 | 🟡 | qua 09/12 18h | Criar a página de manifesto da VermeFree | `mcp-1792086908845-10-76679` |  |
 | ⬜ | qua 09/12 18h | GROWTH · SITE, SEO E CRO **(mãe)** | `mcp-1792086890297-1-520da` |  |
+
+## Arquivadas no Alliance (conferido em 30/11 · todas pelo Vitor)
+
+| Arquivada em | Campanha | Tarefa | Responsável | Leitura |
+|---|---|---|---|---|
+| 26/11 | Dia D | 1º lote universal: 8 roteiros, gravar 8, **editar 8 vídeos e 8 estáticos (Pedro, 04/12)**, subir (Otávio) | vários | Sem lote universal em dezembro |
+| 26/11 | Lua Nova | 3º lote universal: 8 roteiros, gravar 8, **editar 8 vídeos e 8 estáticos (Pedro, 18/12)**, subir (Otávio) | vários | Sem lote universal em dezembro |
+| 26/11 | Lua Nova | Roteiros, gravação, edição dos 20 vídeos e 10 estáticos (cópias) | vários | Duplicatas: as tarefas ativas seguem valendo |
+| 27/11 | Dia D | Conferir se os brindes saíram em todos os pedidos (15/12) | Poly | Sem motivo: P13 |
+| 27/11 | Natal | Conferir se os brindes saíram em todos os pedidos (29/12) | Poly | Sem motivo: P13 |
+
+Dependências dos vídeos (tarefas ativas): Dia D roteiros 04/12 (Ítalo), gravação 07/12 (Mafe, Gabriel e Vitor) · Lua Nova roteiros 08/12, gravação 09/12 · Natal roteiros 15/12, gravação 17/12. Ver P14.
