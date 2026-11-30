@@ -1,54 +1,64 @@
-# Fila de execução · tarefas do Pedro no Alliance (lida em 30/11 ~11h)
+# Fila de execução · v2 (revisada em 30/11 ~14h30)
 
-Uma tarefa por vez. Para cada uma: (1) eu leio o que existe, (2) mostro a proposta ou a prévia, (3) o Pedro dá o ok, (4) eu aplico e confiro, (5) comentário/feito no Alliance com ok.
-Método de cada tipo: `01-plano-de-execucao.md` §4.
+Fonte: Alliance, todas as tarefas da VermeFree com o Pedro como responsável (176; 51 abertas + as "feitas" com prazo a partir de 24/11). **Regra nova (Pedro, 30/11): tudo o que tem entrega de 30/11 em diante é deste chat, mesmo se a tarefa foi cadastrada em novembro.** Substitui a regra de 26/11 ("nenhuma tarefa de novembro").
 
-## 🔴 HOJE 30/11 · entra no ar 01/12 00h
+Uma tarefa por vez: (1) leio o que existe · (2) mostro proposta ou prévia · (3) ok do Pedro · (4) aplico e confiro · (5) comentário/feito no Alliance com ok. Método de cada tipo: `01-plano-de-execucao.md` §4.
 
-| # | Tarefa | Id | Prazo | Situação | O que falta |
+Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar no Alliance) · ⚠️ prazo vencido · 🔒 depende de alguém
+
+---
+
+## A · HOJE 30/11 (entra no ar 01/12 00h)
+
+| # | Tarefa | Id | Prazo | Situação | Próximo passo |
 |---|---|---|---|---|---|
-| 1 | Novo "Protocolo VermeFree" no site: nome do produto ("adulto" sai), banner da home, PDP com a fórmula aprimorada | mcp-1795720034427-4-23526 | 30/11 18h | ⬜ nada feito | **Lista do que mudou na fórmula (Vitor, era até 27/11): não está na tarefa.** Sem ela: troca de nome + layout. Mudanças vão no ★ PADRÃO (entra 01/12 00h). O nome do produto na Shopify não agenda: trocar às 00h com ok |
-| 2 | Estáticos do novo protocolo → Otávio | mcp-1795720034426-2-b27ee | 30/11 18h | ⬜ | Mesma lista da fórmula. Quantas peças? |
-| 3 | Virada 01/12 00h05 + 31 cupons de influenciadora 2% → 5% | — | 01/12 00h05 | ✅ agendado | — |
+| 1 | KPI 26/11 — **Estáticos do novo protocolo** → Otávio | mcp-1795720034426-2-b27ee | **30/11 18h** | ⬜ | Fazer agora: layout + nome "Protocolo VermeFree" + "fórmula aprimorada" (sem detalhe da fórmula até a lista do Vitor). Quantas peças? (proposta: 5, 4:5 + 9:16) |
+| 2 | KPI 26/11 — **Site com o novo protocolo** | mcp-1795720034427-4-23526 | 30/11 18h | 🟡 tema ★ PADRÃO pronto (prévia enviada) | Ok da prévia · ok para trocar às 00h: nome do produto, SEO, menus, legenda/alt · Kit Família? · "maior" ou "melhor"? |
+| — | Mães: KPI · Site e Shopify / KPI · Criativos | mcp-1795720034426-3-33e01 / -1-0fb38 | 30/11 | fecham com 1 e 2 | — |
 
-## Abertas de novembro no seu nome (o chat de novembro encerra hoje)
+## B · Cadastradas em novembro, entrega a partir de 30/11 (agora são nossas)
 
-| Tarefa | Id | Prazo | Proposta |
-|---|---|---|---|
-| Verme Week — Reverter o site e a oferta | mcp-1795715558925-2-c1f4a | 27/11 ⚠️ | Conferido no diário 27/11 (VW EXPIRED, VF entrou). Só fechar com comentário |
-| Dia D dez — Configurar as regras do mês | mcp-1795711341176-10-dd4ef | 27/11 ⚠️ | 12 cupons agendados em 23/11 + influenciadoras 00h05. Conferir às 00h05 e fechar |
-| Verme Week · Pós-campanha (mãe) | mcp-1795108471042-1-3b845 | 30/11 | Fecha depois da filha acima |
-| Free Monday — Reverter site, oferta e regras | mcp-1795715558925-6-bc5a4 | 01/12 12h | Conferência das 00h05 cobre; fechar com comentário |
-| Free Monday · Pós-campanha (mãe) | mcp-1795108471043-3-7fc62 | 02/12 | Depois do sorteio VF (autorização do Vitor) |
+| # | Tarefa | Id | Prazo | Situação | Próximo passo |
+|---|---|---|---|---|---|
+| 3 | Dia D — **Regras do mês na Shopify** | mcp-1795711341176-10-dd4ef | 27/11 ⚠️ | 🟡 12 cupons agendados p/ 01/12 00h (conferido hoje: 5OFF, FRETEGRATIS, ANOVASAUDE10, Presente15, LIVE8, ALUNO12, ALUNO10, QUIZ10/12/15, OBRIGADO10, VOLTA) · 31 influenciadoras 2%→5% agendado 00h05 | Confirmar a **roleta** (qual app/cupom?) · descontos de kit (P4, Vitor) · conferir 00h05 e fechar |
+| 4 | Verme Week — Reverter site e oferta | mcp-1795715558925-2-c1f4a | 27/11 ⚠️ | ✅ conferido 27/11 00h01 (VW EXPIRED, VF entrou) | Fechar com comentário (ok) |
+| 5 | Verme Week · Pós-campanha (mãe) | mcp-1795108471042-1-3b845 | 30/11 | depende da filha da Poly (kit adulto) | Fecha depois |
+| 6 | Free Monday — Reverter site, oferta e regras de nov. | mcp-1795715558925-6-bc5a4 | 01/12 12h | ⏳ conferência 00h05 agendada | 01/12: conferir + brinde FM (> R$ 1.000 com tag) e fechar |
+| 7 | Free Monday · Pós-campanha (mãe) | mcp-1795108471043-3-7fc62 | 02/12 | depende da filha da Poly | Fecha depois |
+| 8 | Verme Friday — **Sorteio** (organizar + fazer) | mcp-1793234832211-5-0f901 / -6-dac04 | 02/12 18h | ⚠️ **marcadas "feito" no Alliance, mas o sorteio não foi feito** | 🔒 autorização do Vitor · 02/12: lista dos 300 primeiros pagos (fora do repo), `sortear.py`, textos p/ Sarah |
+| 9 | 11/11 — Aviso dos números oficiais no site | task-1794511876484-jnirc | 04/12 | ⬜ (em 18/11 o Pedro decidiu "não fazer, passou") | Decidir: fazer (barra/aviso no ★ PADRÃO) ou fechar com comentário |
+| 10 | Growth — Indexação dos 10 artigos | mcp-1792086894828-3-1d3b0 | 01/12 18h | 🟡 | 🔒 Search Console (acesso ou print do Pedro); eu confiro sitemap e links |
+| 11 | Growth — Dados estruturados | mcp-1792086898750-5-3afb5 | 03/12 | 🟡 já existe (vf-structured-data, nota do Judge.me) | Validar no teste de resultados avançados e fechar |
+| 12 | Growth — Snippet Judge.me | mcp-1792086896828-4-4acd4 | 03/12 | 🟡 automático confirmado hoje | Validar no Google e fechar |
+| 13 | Growth — Rodapé | mcp-1792086902967-7-26d60 | 03/12 | 🟡 feito em out.; rodapé mostra boleto (não existe) | Corrigir boleto + links das páginas novas |
+| 14 | Growth — Página Kids "remédio de verme infantil" | mcp-1792086900643-6-c1ebc | 04/12 | 🟡 título SEO já tem a palavra; falta meta/h1/alt/links dos artigos | Proposta de texto (sem promessa de medicamento) |
+| 15 | Growth — LP comparativa | mcp-1792086910707-11-e980c | 09/12 | 🟡 rascunho /pages/remedio-de-verme-ou-natural | 🔒 copy → Vitor → Sintonia; publicar só com ok |
+| 16 | Growth — Manifesto | mcp-1792086908845-10-76679 | 09/12 | 🟡 rascunho /pages/manifesto | 🔒 sócios validam; publicar e linkar no rodapé |
+| — | Growth · Site, SEO e CRO (mãe) | mcp-1792086890297-1-520da | 09/12 | fecha com 10–16 | — |
 
-## Semana 1 · 01 a 06/12
+## C · Rotina e KPI
 
-| # | Tarefa | Id | Prazo | Situação |
+| # | Tarefa | Id | Prazo | Observação |
 |---|---|---|---|---|
-| 4 | Conferir brinde do Free Monday (> R$ 1.000 com tag) | — | 01/12 manhã | só leitura |
-| 5 | Indexação dos 10 artigos | mcp-1792086894828-3-1d3b0 | 01/12 18h | **Precisa do Search Console** (acesso do Pedro ou print). Eu confiro sitemap e links |
-| 6 | Dados estruturados Product/AggregateRating/FAQPage | mcp-1792086898750-5-3afb5 | 03/12 | Já existe (vf-structured-data, levantamento 03/11). Validar no ★ PADRÃO (rich results) e fechar |
-| 7 | Snippet Judge.me nas PDPs | mcp-1792086896828-4-4acd4 | 03/12 | Já existe; achado de 27/11: selo com nota 0.00 no HTML → corrigir |
-| 8 | Rodapé | mcp-1792086902967-7-26d60 | 03/12 | Feito em 28/10; ajuste: rodapé mostra boleto (não existe) e links das páginas novas |
-| 9 | Página Kids "remédio de verme infantil" | mcp-1792086900643-6-c1ebc | 04/12 | Parcial (bloco SEO no Kids 5–9); falta título/meta e links dos artigos |
-| 10 | Aviso dos números oficiais (golpe 11/11) | task-1794511876484-jnirc | 04/12 | Pedro decidiu em 18/11 não fazer → fechar com comentário (com ok) |
-| 11 | 15 estáticos do perpétuo (só VF) | mcp-1795718189694-3-e054a | 04/12 18h | Toda sexta |
-| 12 | Vídeos das UGCs fixas (Anna Luiza) | mcp-1795718189694-1-1b65d | 04/12 18h | Toda sexta; brutos chegam quinta |
-| 13 | Padronizar o dash de resultados | mcp-1795720034427-14-e4026 | 04/12 | Pede comparar com o dash da Botanika: regra nº 1. Fazer só o lado VF com a lista de indicadores que o Pedro/Vitor passar |
-| 14 | Nota fiscal | rec-1794317369663-iv9t8 | 06/12 | Pedro |
+| 17 | 15 estáticos do perpétuo (VF) → Otávio | mcp-1795718189694-3-e054a | toda sexta 18h (1ª: 04/12) | Sem oferta; produto, benefício, chamada |
+| 18 | Vídeos das UGCs fixas (Anna Luiza) → Otávio | mcp-1795718189694-1-1b65d | toda sexta 18h | Brutos chegam quinta no Drive; se faltar, avisar o Vitor |
+| 19 | Padronizar o dash de resultados (+ mãe Dados) | mcp-1795720034427-14-e4026 | 04/12 | Pede comparar com o da Botanika: aqui só o lado VF, com a lista de indicadores que o Pedro/Vitor passar |
+| 20 | Nota fiscal | rec-1794317369663-iv9t8 | 06/12 (antecipar: é domingo → sexta 04/12) | Pedro |
 
-## Semana 2 · 07 a 13/12 (Dia D + montagem da Lua Nova)
+## D · Campanhas de dezembro
 
 | # | Tarefa | Prazo |
 |---|---|---|
-| 15 | Dia D: 5 estáticos + 10 vídeos (bruto 07/12) | 08/12 18h |
-| 16 | Dia D: oferta e frete · tema · brinde óleo (100 primeiros) | 09/12 18h |
-| 17 | LP comparativa (rascunho /pages/remedio-de-verme-ou-natural; Sintonia valida) · manifesto (rascunho /pages/manifesto; sócios validam) · mãe Site/SEO/CRO | 09/12 18h |
-| 18 | Lua Nova: 10 estáticos + 20 vídeos (bruto 09/12) | 10/12 18h |
-| 19 | Lua Nova: oferta e frete · tema · brinde (lista p/ Sarah) | 11/12 18h |
+| 21 | Dia D: 5 estáticos + 10 vídeos (bruto 07/12) | 08/12 18h |
+| 22 | Dia D: oferta e frete · tema · brinde óleo (100 primeiros) | 09/12 18h |
+| 23 | Lua Nova: 10 estáticos + 20 vídeos (bruto 09/12) | 10/12 18h |
+| 24 | Lua Nova: oferta e frete · tema · brinde (PDF, Sarah) | 11/12 18h |
+| 25 | Dia D: reverter ao perpétuo (+ mães Site/Pós) | 14/12 12h · 15/12 |
+| 26 | Natal: 5 estáticos + 10 vídeos | 21/12 12h |
+| 27 | Natal: oferta e frete · tema · brinde | 21/12 18h |
+| 28 | Lua Nova: reverter (+ mães) | 22/12 12h · 23/12 |
+| 29 | Natal: reverter (+ mãe Site) | 26/12 12h |
+| 30 | Regras de janeiro (+ mãe Pós) | 29/12 18h |
 
-## Semana 3 em diante
-- 14/12 12h Dia D: reverter ao perpétuo · 15/12 pós (mãe)
-- 21/12 12h Natal: 5 estáticos + 10 vídeos · 18h oferta, tema, brinde
-- 22/12 12h Lua Nova: reverter · 23/12 pós (mãe)
-- 26/12 12h Natal: reverter · 29/12 regras de janeiro + pós (mãe)
+## Ordem sugerida
+1. **#1 Estáticos do novo protocolo** (vence hoje 18h) → 2. fechar **#2** (ok da prévia + troca às 00h) → 3. **00h05**: virada + cupons + nome (conferências #3 e #6) → 4. **01/12 manhã**: brinde FM, fechar #3/#4/#6 no Alliance (ok), #10 indexação → 5. **02/12**: #8 sorteio (com autorização) → 6. #11–#14 Growth (03–04/12) + #17/#18 rotina (04/12) + #19 dash → 7. campanhas (#21 em diante).

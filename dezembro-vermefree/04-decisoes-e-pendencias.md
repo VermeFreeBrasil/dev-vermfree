@@ -26,6 +26,7 @@
 | 26/11 | Fátima (via Vitor, fichas) | Calendário estratégico de dezembro aprovado: Dia D 12% (era 15%) · Natal com frete grátis sem mínimo |
 | 26/11 | Fátima (via Vitor, fichas) | Regra de cupons nas campanhas pontuais, igual nas 3 marcas: só influenciadora soma (2%); 1ª compra, Nova Saúde, roleta e recompra não somam. Fora das campanhas tudo volta (influenciadora a 5%) |
 | 30/11 | Vitor (arquivamentos de 26–27/11) | Sem lotes universais em dezembro: os lotes 1 (04/12) e 3 (18/12) de 8 vídeos + 8 estáticos foram arquivados em 26/11. Duplicatas da Lua Nova também arquivadas (as ativas seguem). Conferência de brinde da Poly arquivada (P13) |
+| 30/11 | Pedro | **Regra nova:** tudo com entrega de 30/11 em diante é deste chat, mesmo cadastrado em novembro (substitui a regra de 26/11). Plano refeito em `05-fila-de-execucao.md` v2 |
 | 30/11 | Pedro (18/11) | Aviso no site dos números oficiais (golpe do 11/11): não fazer, "passou". A tarefa de 04/12 só precisa ser fechada no Alliance com esse comentário |
 | 30/11 | Pedro (05/11) | DRAVANESSALUDWIG e ANNANICACIO também foram a 2% em novembro: voltam a 5% com os outros 29 (31 no total) |
 | 26/11 | Pedro | Nenhuma tarefa de novembro neste chat: só de 01/12 em diante. Free Monday, Verme Friday, sorteio e regras do mês (prazo 27/11) ficam com o chat de novembro |
