@@ -40,9 +40,9 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 | # | Tarefa | Id | Prazo | Observação |
 |---|---|---|---|---|
-| 17 | 15 estáticos do perpétuo (VF) → Otávio | mcp-1795718189694-3-e054a | toda sexta 18h (1ª: 04/12) | ✅ semana 1 entregue no Drive em 30/11 (`criativos/perpetuo-s1/`); fechar no Alliance com ok |
+| 17 | 15 estáticos do perpétuo (VF) → Otávio | rec-1796065417702-39da4855 (próxima) | toda sexta 18h | ✅ semana 1 entregue e fechada 30/11 (`criativos/perpetuo-s1/`) · semana 2 vence 11/12 |
 | 18 | Vídeos das UGCs fixas (Anna Luiza) → Otávio | mcp-1795718189694-1-1b65d | toda sexta 18h | Brutos chegam quinta no Drive; se faltar, avisar o Vitor |
-| 19 | Padronizar o dash de resultados (+ mãe Dados) | mcp-1795720034427-14-e4026 | 04/12 | Pede comparar com o da Botanika: aqui só o lado VF, com a lista de indicadores que o Pedro/Vitor passar |
+| 19 | Padronizar o dash de resultados (+ mãe Dados) | mcp-1795720034427-14-e4026 | 04/12 | 🔒 onde fica o dash (link) + ok para olhar o da Botanika só como modelo. Exige entrega anexada para fechar. Objetivo: KPI de 10/12 já usar o novo |
 | 20 | Nota fiscal | rec-1794317369663-iv9t8 | 06/12 (antecipar: é domingo → sexta 04/12) | Pedro |
 
 ## D · Campanhas de dezembro
