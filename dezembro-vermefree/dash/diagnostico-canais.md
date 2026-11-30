@@ -28,3 +28,9 @@ Resumo: o tráfego pago do Meta aparece dividido em "Instagram" (misturado com o
 5. Padrão Botanika (indicadores, ordem, formato): falta comparar com o Botanika Dashboard (3db7c3ad-…) — aguardando ok explícito do Pedro para ler (só leitura).
 
 Mexer na função muda o dash de produção: só com ok, testando antes os números de novembro (antes × depois por canal; o total não pode mudar).
+
+## 30/11 ~16h25 · APLICADO (ok do Pedro)
+- Lido o Botanika Dashboard (só leitura, ok do Pedro): `src/lib/shopify-utils.ts` → classifySource com 7 canais (Meta, Google, Orgânico, Direto, WhatsApp, E-mail, Outros); pago = id 120… no medium/campaign.
+- `dashboard-api` v60 → **v61** (Management API, token do Pedro salvo no ambiente). Nova `canalPadrao()` = classifySource da Botanika + extras VF (Equipe de Vendas, Área de Membros, sufixo jLj6…, {{site_source_name}}, ActiveCampaign, medium grupos/api sem source). Só o "Por canal" de Vendas usa; Social/Atendimento/Automações seguem com categoriaCanal.
+- Teste: 31 combinações reais de novembro, 0 falhas. Código publicado = `dashboard-api/depois/index.ts` (md5 943cc106…). Voltar: publicar `dashboard-api/antes/index.ts` (md5 317d80ae…).
+- Falta: ver a função rodando (Pedro abre a aba Vendas; conferir logs da v61) e a parte "mesmos indicadores/ordem" da Botanika.
