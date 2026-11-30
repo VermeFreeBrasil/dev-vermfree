@@ -61,3 +61,4 @@ Rascunho drft_01m8pzt11bf3f8yhet115aycz1 (commit 692cd635, 5,1 créditos). Prév
 - Pendências: CPA da aba (≈R$ 1.017) ≠ CPA real do total (≈R$ 1.173) em nov; "Meta do mês" antigo (M1/M2/M3) repetido mais abaixo; dia em UTC (vira 21h de Brasília); cadastrar COGS.
 - Publicar = aceitar o rascunho (só com ok do Pedro, depois de ver a prévia).
 - Ajustes 1 e 2 no rascunho (commit 822a640f, 1,6 crédito): seção antiga "Meta do mês" (M1/M2/M3) removida + link "Gerenciar metas"; datas no fuso America/Sao_Paulo. Conferido pelo agente do Lovable logado na prévia (um único "Meta do mês", sem M1/M2/M3, "Dia 30 de 30"). Falta: ok do Pedro para publicar (aceitar o rascunho).
+- 30/11 ~17h15: rascunho aceito (main 822a640f) e publicado em https://vermfree-analytics.lovable.app (ok do Pedro). Entrega registrada no Alliance para o Vitor validar (del-1796069670487-9d8f4ad9); tarefa segue aberta (etapa 2 + validação).
