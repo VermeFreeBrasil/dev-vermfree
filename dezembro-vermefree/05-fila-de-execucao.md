@@ -28,9 +28,9 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 | 8 | Verme Friday — **Sorteio** (organizar + fazer) | mcp-1793234832211-5-0f901 / -6-dac04 | 02/12 18h | ⚠️ **marcadas "feito" no Alliance, mas o sorteio não foi feito** | 🔒 autorização do Vitor · 02/12: lista dos 300 primeiros pagos (fora do repo), `sortear.py`, textos p/ Sarah |
 | 9 | 11/11 — Aviso dos números oficiais no site | task-1794511876484-jnirc | 04/12 | ⬜ (em 18/11 o Pedro decidiu "não fazer, passou") | Decidir: fazer (barra/aviso no ★ PADRÃO) ou fechar com comentário |
 | 10 | Growth — Indexação dos 10 artigos | mcp-1792086894828-3-1d3b0 | 01/12 18h | 🟡 | 🔒 Search Console (acesso ou print do Pedro); eu confiro sitemap e links |
-| 11 | Growth — Dados estruturados | mcp-1792086898750-5-3afb5 | 03/12 | 🟡 já existe (vf-structured-data, nota do Judge.me) | Validar no teste de resultados avançados e fechar |
+| 11 | Growth — Dados estruturados | mcp-1792086898750-5-3afb5 | 03/12 | 🟡 já existe (vf-structured-data, mesmo md5 67904ae0 no tema no ar e no ★ PADRÃO) · 30/11: links do teste enviados ao Pedro | Pedro manda os prints → fechar |
 | 12 | Growth — Snippet Judge.me | mcp-1792086896828-4-4acd4 | 03/12 | 🟡 automático confirmado hoje | Validar no Google e fechar |
-| 13 | Growth — Rodapé | mcp-1792086902967-7-26d60 | 03/12 | 🟡 boleto removido em 30/11 (★ PADRÃO); resto já existia | Link do Reclame Aqui (Pedro) · manifesto quando publicar · fechar |
+| 13 | Growth — Rodapé | mcp-1792086902967-7-26d60 | 03/12 | ✅ boleto removido em 30/11 (★ PADRÃO); sem Reclame Aqui por enquanto (Pedro: ainda não tem); Elo/Hipercard não precisa | Fechar no Alliance (ok) · manifesto entra no rodapé quando publicar (#16) |
 | 14 | Growth — Página Kids "remédio de verme infantil" | mcp-1792086900643-6-c1ebc | 04/12 | 🟡 título SEO já tem a palavra; falta meta/h1/alt/links dos artigos | Proposta de texto (sem promessa de medicamento) |
 | 15 | Growth — LP comparativa | mcp-1792086910707-11-e980c | 09/12 | 🟡 rascunho /pages/remedio-de-verme-ou-natural | 🔒 copy → Vitor → Sintonia; publicar só com ok |
 | 16 | Growth — Manifesto | mcp-1792086908845-10-76679 | 09/12 | 🟡 rascunho /pages/manifesto | 🔒 sócios validam; publicar e linkar no rodapé |
