@@ -1,0 +1,287 @@
+{%- comment -%}
+  vf-protocolos-velaris — Seletor de protocolos da home (estilo Seed).
+  Fundo: gradiente animado "Velaris" (WebGL, simplex noise) portado do
+  componente React para JS puro. Pausa fora da tela e respeita
+  prefers-reduced-motion. Sem WebGL, fica o gradiente em CSS.
+  Fotos dos produtos com fundo transparente (PNG) para encaixar no card.
+{%- endcomment -%}
+
+{%- assign uid = section.id | replace: '-', '_' -%}
+
+<section class="vf-pv" id="vf-protocolos" data-vf-pv="{{ uid }}" aria-labelledby="vf-kit-heading"
+  style="--vf-pv-bg: {{ section.settings.bg }};">
+  <div class="vf-pv__wrap">
+    <canvas class="vf-pv__canvas" aria-hidden="true"></canvas>
+
+    <div class="vf-pv__inner">
+      <div class="vf-pv__head">
+        {%- if section.settings.pill != blank -%}
+          <span class="vf-pv__pill">{{ section.settings.pill }}</span>
+        {%- endif -%}
+        <h2 id="vf-kit-heading" class="vf-pv__heading">{{ section.settings.heading }}</h2>
+        {%- if section.settings.subheading != blank -%}
+          <p class="vf-pv__sub">{{ section.settings.subheading }}</p>
+        {%- endif -%}
+      </div>
+
+      <div class="vf-pv__grid" role="list">
+        {%- for block in section.blocks -%}
+          {%- assign product = block.settings.product -%}
+          {%- assign link = '#' -%}
+          {%- if product != blank -%}
+            {%- assign link = product.url -%}
+          {%- elsif block.settings.product_link != blank -%}
+            {%- assign link = block.settings.product_link -%}
+          {%- endif -%}
+
+          <article class="vf-pv__card{% if block.settings.featured %} vf-pv__card--featured{% endif %}" role="listitem" {{ block.shopify_attributes }}>
+            <a href="{{ link }}" class="vf-pv__media" aria-label="{{ block.settings.name | escape }} {{ block.settings.age_label | escape }}">
+              {%- if block.settings.badge != blank -%}
+                <span class="vf-pv__badge">{{ block.settings.badge }}</span>
+              {%- endif -%}
+              {%- if block.settings.image != blank -%}
+                <img
+                  src="{{ block.settings.image | image_url: width: 800 }}"
+                  srcset="{{ block.settings.image | image_url: width: 500 }} 500w, {{ block.settings.image | image_url: width: 800 }} 800w"
+                  sizes="(max-width: 749px) 78vw, 25vw"
+                  alt="{{ block.settings.image.alt | default: block.settings.name | escape }}"
+                  width="{{ block.settings.image.width }}" height="{{ block.settings.image.height }}"
+                  class="vf-pv__img" loading="lazy">
+              {%- elsif product.featured_image != blank -%}
+                <img src="{{ product.featured_image | image_url: width: 800 }}" alt="{{ product.title | escape }}" class="vf-pv__img" loading="lazy">
+              {%- endif -%}
+            </a>
+
+            <div class="vf-pv__body">
+              <div class="vf-pv__title-row">
+                <h3 class="vf-pv__name">{{ block.settings.name }}</h3>
+                {%- if block.settings.age_label != blank -%}
+                  <span class="vf-pv__age">{{ block.settings.age_label }}</span>
+                {%- endif -%}
+              </div>
+              {%- if block.settings.description != blank -%}
+                <p class="vf-pv__desc">{{ block.settings.description }}</p>
+              {%- endif -%}
+
+              <div class="vf-pv__price">
+                {%- if product != blank -%}
+                  {%- assign kp = product.price -%}
+                  {%- assign kcmp = 0 -%}
+                  {%- if product.compare_at_price > product.price -%}
+                    {%- assign kcmp = product.compare_at_price -%}
+                  {%- endif -%}
+                  {%- assign kinst = kp | divided_by: 10 -%}
+                  <span class="vf-pv__inst">10x de {{ kinst | money }}</span>
+                  <span class="vf-pv__cash">ou {% if kcmp > 0 %}<s>{{ kcmp | money }}</s> {% endif %}{{ kp | money }} à vista</span>
+                {%- endif -%}
+              </div>
+
+              <a href="{{ link }}" class="vf-pv__cta">
+                {{ block.settings.cta_label }}
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        {%- endfor -%}
+      </div>
+
+      {%- if section.settings.footnote != blank -%}
+        <p class="vf-pv__foot">{{ section.settings.footnote }}</p>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+<style>
+  .vf-pv { padding: 24px 16px; }
+  .vf-pv__wrap { position: relative; overflow: hidden; border-radius: 32px; max-width: 1440px; margin: 0 auto;
+    background: radial-gradient(120% 90% at 30% 20%, #1E4D2B 0%, #0E2A18 45%, var(--vf-pv-bg) 100%); }
+  .vf-pv__canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; display: block; }
+  .vf-pv__inner { position: relative; z-index: 1; padding: 88px 48px 72px; }
+  .vf-pv__head { text-align: center; max-width: 720px; margin: 0 auto 56px; color: #fff; }
+  .vf-pv__pill { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .02em; padding: 5px 14px; border-radius: 999px;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); color: rgba(255,255,255,.9); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+  .vf-pv__heading { margin: 18px 0 0; color: #fff; font-size: clamp(32px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 400; }
+  .vf-pv__sub { margin: 14px auto 0; max-width: 520px; color: rgba(255,255,255,.75); font-size: clamp(15px, 1.15vw, 17px); line-height: 1.5; }
+
+  .vf-pv__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; max-width: 1240px; margin: 0 auto; }
+  .vf-pv__card { display: flex; flex-direction: column; border-radius: 24px; overflow: hidden;
+    background: rgba(3,12,7,.55); border: 1px solid rgba(255,255,255,.10);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    transition: transform .3s ease, background .3s ease, border-color .3s ease; }
+  .vf-pv__card:hover { transform: translateY(-4px); background: rgba(3,12,7,.65); border-color: rgba(217,242,180,.35); }
+  .vf-pv__card--featured { border-color: rgba(217,242,180,.55); box-shadow: 0 0 0 1px rgba(217,242,180,.25), 0 24px 60px rgba(0,0,0,.25); }
+
+  .vf-pv__media { position: relative; display: block; margin: 10px 10px 0; border-radius: 18px; aspect-ratio: 1 / 1.02; overflow: hidden; text-decoration: none;
+    background: radial-gradient(85% 75% at 50% 38%, #FFFFFF 0%, #F1F6EC 45%, #D3E2C8 100%); }
+  .vf-pv__media::after { content: ""; position: absolute; left: 18%; right: 18%; bottom: 5%; height: 7%; border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(16,36,26,.28), rgba(16,36,26,0)); }
+  .vf-pv__img { position: absolute; z-index: 1; inset: 3% 3% 4%; width: 94%; height: 93%; object-fit: contain; object-position: center bottom;
+    filter: drop-shadow(0 12px 16px rgba(16,36,26,.25)); transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+  .vf-pv__card:hover .vf-pv__img { transform: scale(1.06) translateY(-4px); }
+  .vf-pv__badge { position: absolute; top: 14px; left: 14px; z-index: 1; font-size: 11px; font-weight: 600; letter-spacing: .02em;
+    padding: 4px 10px; border-radius: 999px; background: #D9F2B4; color: #1B3D1A; }
+
+  .vf-pv__body { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 22px; color: #fff; flex: 1; }
+  .vf-pv__title-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .vf-pv__name { margin: 0; color: #fff; font-size: 19px; line-height: 1.2; font-weight: 500; }
+  .vf-pv__age { font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.3); color: rgba(255,255,255,.85); white-space: nowrap; }
+  .vf-pv__desc { margin: 0; font-size: 14px; line-height: 1.45; color: rgba(255,255,255,.72); }
+  .vf-pv__price { display: flex; flex-direction: column; gap: 2px; margin-top: auto; padding-top: 6px; }
+  .vf-pv__inst { font-size: 20px; font-weight: 600; color: #fff; }
+  .vf-pv__cash { font-size: 13px; color: rgba(255,255,255,.7); }
+  .vf-pv__cash s { opacity: .7; margin-right: 2px; }
+  .vf-pv__cta { margin-top: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%;
+    background: #fff; color: #10241A; font-size: 15px; font-weight: 500; padding: 13px 18px; border-radius: 999px; text-decoration: none;
+    transition: background .2s ease, transform .2s ease; }
+  .vf-pv__cta:hover { background: #D9F2B4; }
+  .vf-pv__cta svg { transition: transform .2s ease; }
+  .vf-pv__cta:hover svg { transform: translateX(3px); }
+  .vf-pv__foot { margin: 32px 0 0; text-align: center; font-size: 13px; color: rgba(255,255,255,.65); }
+
+  @media (max-width: 1100px) {
+    .vf-pv__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 749px) {
+    .vf-pv { padding: 16px 0; }
+    .vf-pv__wrap { border-radius: 24px; margin: 0 8px; }
+    .vf-pv__inner { padding: 56px 0 44px; }
+    .vf-pv__head { padding: 0 20px; margin-bottom: 32px; }
+    .vf-pv__grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding: 0 20px 6px; scrollbar-width: none; }
+    .vf-pv__grid::-webkit-scrollbar { display: none; }
+    .vf-pv__card { flex: 0 0 78%; scroll-snap-align: center; }
+    .vf-pv__card:hover { transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .vf-pv__card, .vf-pv__img { transition: none; }
+  }
+</style>
+
+<script>
+(function () {
+  'use strict';
+  var root = document.querySelector('[data-vf-pv="{{ uid }}"]');
+  if (!root || root.dataset.vfPvInit) return;
+  root.dataset.vfPvInit = '1';
+  var wrap = root.querySelector('.vf-pv__wrap');
+  var canvas = root.querySelector('.vf-pv__canvas');
+  var gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'low-power' });
+  if (!gl) { canvas.style.display = 'none'; return; }
+
+  var VS = 'attribute vec2 position;varying vec2 vUv;void main(){vUv=position*0.5+0.5;gl_Position=vec4(position,0.0,1.0);}';
+  var FS = [
+    'precision highp float;varying vec2 vUv;',
+    'uniform vec2 u_resolution;uniform float u_time;uniform float u_grain;uniform vec3 u_colors[4];uniform vec3 u_bg;',
+    'vec3 permute(vec3 x){return mod(((x*34.0)+1.0)*x,289.0);}',
+    'float snoise(vec2 v){const vec4 C=vec4(0.211324865405187,0.366025403784439,-0.577350269189626,0.024390243902439);',
+    'vec2 i=floor(v+dot(v,C.yy));vec2 x0=v-i+dot(i,C.xx);vec2 i1=(x0.x>x0.y)?vec2(1.0,0.0):vec2(0.0,1.0);',
+    'vec4 x12=x0.xyxy+C.xxzz;x12.xy-=i1;i=mod(i,289.0);',
+    'vec3 p=permute(permute(i.y+vec3(0.0,i1.y,1.0))+i.x+vec3(0.0,i1.x,1.0));',
+    'vec3 m=max(0.5-vec3(dot(x0,x0),dot(x12.xy,x12.xy),dot(x12.zw,x12.zw)),0.0);m=m*m;m=m*m;',
+    'vec3 x=2.0*fract(p*C.www)-1.0;vec3 h=abs(x)-0.5;vec3 ox=floor(x+0.5);vec3 a0=x-ox;',
+    'm*=1.79284291400159-0.85373472095314*(a0*a0+h*h);vec3 g;g.x=a0.x*x0.x+h.x*x0.y;g.yz=a0.yz*x12.xz+h.yz*x12.yw;',
+    'return 130.0*dot(m,g);}',
+    'void main(){vec2 uv=vUv;float ratio=u_resolution.x/u_resolution.y;vec2 p=uv-0.5;p.x*=ratio;float t=u_time*0.1;',
+    'float n1=snoise(p*0.4+vec2(t*0.2,-t*0.3));float n2=snoise(p*0.55+vec2(-t*0.15,t*0.25)+n1*0.25);',
+    'float n3=snoise(p*0.75+vec2(t*0.1,-t*0.2)+n2*0.2);vec3 col=u_bg;float dist=length(p)*1.5;',
+    'float vignette=1.0-smoothstep(0.3,1.2,dist);',
+    'col=mix(col,u_colors[0],smoothstep(-0.2,0.5,n1)*0.85);col=mix(col,u_colors[1],smoothstep(-0.1,0.6,n2)*0.7);',
+    'col=mix(col,u_colors[2],smoothstep(-0.3,0.4,n3)*0.6);col=mix(col,u_colors[3],smoothstep(0.0,0.7,n1*n2)*0.5);',
+    'float glow=smoothstep(0.8,0.0,dist)*0.3;col+=u_colors[1]*glow*0.5;col=mix(col*0.2,col,vignette);',
+    'float grain=fract(sin(dot(uv,vec2(12.9898,78.233)))*43758.5453+u_time);col+=(grain-0.5)*u_grain*0.1;',
+    'gl_FragColor=vec4(col,1.0);}'
+  ].join('\n');
+
+  function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
+  var prog = gl.createProgram();
+  gl.attachShader(prog, sh(gl.VERTEX_SHADER, VS));
+  gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, FS));
+  gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { canvas.style.display = 'none'; return; }
+  gl.useProgram(prog);
+
+  var buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+  var pos = gl.getAttribLocation(prog, 'position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+
+  function hex(h) { h = h.replace('#', ''); return [parseInt(h.slice(0, 2), 16) / 255, parseInt(h.slice(2, 4), 16) / 255, parseInt(h.slice(4, 6), 16) / 255]; }
+  var L = {
+    res: gl.getUniformLocation(prog, 'u_resolution'), time: gl.getUniformLocation(prog, 'u_time'),
+    grain: gl.getUniformLocation(prog, 'u_grain'), colors: gl.getUniformLocation(prog, 'u_colors'), bg: gl.getUniformLocation(prog, 'u_bg')
+  };
+  var colors = '{{ section.settings.color_1 }},{{ section.settings.color_2 }},{{ section.settings.color_3 }},{{ section.settings.color_4 }}';
+  gl.uniform3fv(L.colors, new Float32Array(colors.split(',').map(hex).reduce(function (a, b) { return a.concat(b); }, [])));
+  gl.uniform3f.apply(gl, [L.bg].concat(hex('{{ section.settings.bg }}')));
+  gl.uniform1f(L.grain, {{ section.settings.grain | divided_by: 100.0 }});
+  var speed = {{ section.settings.speed | divided_by: 10.0 }};
+
+  function resize() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    canvas.width = Math.max(1, Math.round(wrap.clientWidth * dpr));
+    canvas.height = Math.max(1, Math.round(wrap.clientHeight * dpr));
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl.uniform2f(L.res, canvas.width, canvas.height);
+  }
+  function draw(t) { gl.uniform1f(L.time, t * 0.001 * speed); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var raf = 0, visible = false;
+  function loop(t) { draw(t); raf = visible ? requestAnimationFrame(loop) : 0; }
+
+  if (window.ResizeObserver) { new ResizeObserver(function () { resize(); if (!raf) draw(performance.now()); }).observe(wrap); }
+  else { window.addEventListener('resize', resize); }
+  resize();
+  draw(12000);
+  if (reduce) return;
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      visible = entries[0].isIntersecting;
+      if (visible && !raf) raf = requestAnimationFrame(loop);
+    }, { rootMargin: '100px' }).observe(wrap);
+  } else { visible = true; raf = requestAnimationFrame(loop); }
+})();
+</script>
+
+{% schema %}
+{
+  "name": "VF Protocolos (Velaris)",
+  "tag": "div",
+  "class": "vf-pv-section",
+  "settings": [
+    { "type": "text", "id": "pill", "label": "Selo", "default": "Protocolos de 30 dias" },
+    { "type": "text", "id": "heading", "label": "Título", "default": "Escolha seu protocolo." },
+    { "type": "textarea", "id": "subheading", "label": "Subtítulo", "default": "Uma fórmula para cada fase da vida. A mesma seriedade em todas." },
+    { "type": "text", "id": "footnote", "label": "Nota abaixo dos cards" },
+    { "type": "header", "content": "Fundo animado (Velaris)" },
+    { "type": "color", "id": "bg", "label": "Fundo base", "default": "#030B06" },
+    { "type": "color", "id": "color_1", "label": "Cor 1", "default": "#2F6B3A" },
+    { "type": "color", "id": "color_2", "label": "Cor 2", "default": "#1E4D2B" },
+    { "type": "color", "id": "color_3", "label": "Cor 3", "default": "#123820" },
+    { "type": "color", "id": "color_4", "label": "Cor 4", "default": "#020805" },
+    { "type": "range", "id": "speed", "label": "Velocidade", "min": 5, "max": 40, "step": 1, "default": 20 },
+    { "type": "range", "id": "grain", "label": "Granulado", "min": 0, "max": 100, "step": 5, "default": 30 }
+  ],
+  "blocks": [
+    {
+      "type": "kit",
+      "name": "Protocolo",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Produto (preço automático)" },
+        { "type": "image_picker", "id": "image", "label": "Foto (PNG com fundo transparente)" },
+        { "type": "text", "id": "badge", "label": "Selo" },
+        { "type": "checkbox", "id": "featured", "label": "Destacar card", "default": false },
+        { "type": "text", "id": "name", "label": "Nome", "default": "Protocolo VermeFree" },
+        { "type": "text", "id": "age_label", "label": "Idade", "default": "10 anos +" },
+        { "type": "textarea", "id": "description", "label": "Descrição" },
+        { "type": "url", "id": "product_link", "label": "Link manual (se não tiver produto)" },
+        { "type": "text", "id": "cta_label", "label": "Texto do botão", "default": "Quero esse" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "VF Protocolos (Velaris)" }]
+}
+{% endschema %}

@@ -1,0 +1,379 @@
+{%- comment -%}
+  vf-pdp-economia-familia — Comparativo de economia: separado vs Kit Família
+{%- endcomment -%}
+
+<section class="vf-econ" aria-label="Economia do Kit Família">
+  <div class="vf-econ__container">
+    <header class="vf-econ__header">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="vf-econ__eyebrow">{{ section.settings.eyebrow }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="vf-econ__heading">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+    </header>
+
+    {%- liquid
+      assign e_ad = all_products['protocolo-desparasitacao-adulto-vermefree'].price | times: 2
+      assign e_k24 = all_products['antiparasitario-infantil-natural-vermefree-kids-2-a-4-anos'].price
+      assign e_k59 = all_products['antiparasitario-infantil-natural-vermefree-kids-5-a-9-anos'].price
+      assign e_kit = all_products['kit-familia-vermefree-2-adultos-2-criancas'].price
+      if product.handle == 'kit-familia-vermefree-2-adultos-2-criancas'
+        assign e_kit = product.price
+      endif
+      assign e_sep = e_ad | plus: e_k24 | plus: e_k59
+    -%}
+    {%- liquid
+      comment
+        19/10: coluna "separado" calculada dos preços reais (antes era texto fixo). Frete separado R$ 35.
+      endcomment
+      assign e_frete = 3500
+      assign e_sep_total = e_sep | plus: e_frete
+      assign e_kit_total = 115000
+      assign e_save = e_sep_total | minus: e_kit_total
+    -%}
+    <div class="vf-econ__compare">
+
+      {%- comment -%} COLUNA: SEPARADO {%- endcomment -%}
+      <div class="vf-econ__col vf-econ__col--separado">
+        <span class="vf-econ__col-label">SE COMPRAR SEPARADO</span>
+        <ul class="vf-econ__list">
+          <li>
+            <span>2× Protocolo VermeFree</span>
+            <strong>{{ e_ad | money_without_trailing_zeros }}</strong>
+          </li>
+          <li>
+            <span>Kit Kids 2-4 anos</span>
+            <strong>{{ e_k24 | money_without_trailing_zeros }}</strong>
+          </li>
+          <li>
+            <span>Kit Kids 5-9 anos</span>
+            <strong>{{ e_k59 | money_without_trailing_zeros }}</strong>
+          </li>
+          <li class="vf-econ__list-frete">
+            <span>+ Frete</span>
+            <strong>{% if e_frete > 0 %}{{ e_frete | money_without_trailing_zeros }}{% else %}GRÁTIS{% endif %}</strong>
+          </li>
+        </ul>
+        <div class="vf-econ__total vf-econ__total--separado">
+          <span class="vf-econ__total-label">Total</span>
+          <strong class="vf-econ__total-value">{{ e_sep_total | money_without_trailing_zeros }}</strong>
+        </div>
+      </div>
+
+      {%- comment -%} VS DIVIDER {%- endcomment -%}
+      <div class="vf-econ__vs" aria-hidden="true">VS</div>
+
+      {%- comment -%} COLUNA: KIT FAMÍLIA {%- endcomment -%}
+      <div class="vf-econ__col vf-econ__col--kit">
+        <span class="vf-econ__col-label vf-econ__col-label--kit">COM O KIT FAMÍLIA</span>
+        <ul class="vf-econ__list">
+          <li class="vf-econ__list-bundle">
+            <span>2× Protocolo VermeFree + Kids 2-4 + Kids 5-9</span>
+            <strong>{{ section.settings.price_kit_base }}</strong>
+          </li>
+          <li class="vf-econ__list-desconto">
+            <span>− 15% off no kit</span>
+            <strong>−{{ section.settings.price_desconto }}</strong>
+          </li>
+          <li class="vf-econ__list-frete vf-econ__list-frete--free">
+            <span>+ Frete</span>
+            <strong>GRÁTIS</strong>
+          </li>
+        </ul>
+        <div class="vf-econ__total vf-econ__total--kit">
+          <span class="vf-econ__total-label">Total</span>
+          <strong class="vf-econ__total-value">{{ section.settings.price_total_kit }}</strong>
+        </div>
+        {%- if e_kit > 0 -%}<p class="vf-econ__parc">ou <b>10x de {% render 'vf-parcela', price: e_kit %}</b> no cartão</p>{%- endif -%}
+        <div class="vf-econ__economia">
+          <span>Você economiza</span>
+          <strong>{{ e_save | money_without_trailing_zeros }}</strong>
+        </div>
+      </div>
+
+    </div>
+
+    {%- if section.settings.footnote != blank -%}
+      <p class="vf-econ__footnote">{{ section.settings.footnote }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{% stylesheet %}
+  .vf-econ {
+    background: linear-gradient(180deg, #FFFFFF 0%, #E8F3DA 100%);
+    padding: 72px 0;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  .vf-econ__container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  .vf-econ__header {
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .vf-econ__eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #FBBF24;
+    background: #1B5E20;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  .vf-econ__heading {
+    font-family: 'Caprasimo', Georgia, serif;
+    font-size: clamp(28px, 4vw, 42px);
+    color: #1B5E20;
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+    margin: 0;
+  }
+  .vf-econ__compare {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    align-items: stretch;
+    position: relative;
+  }
+  .vf-econ__col {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 28px 28px 32px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #ECECEC;
+  }
+  .vf-econ__col--kit {
+    background: linear-gradient(135deg, #FCD34D 0%, #FBBF24 100%);
+    border-color: #FBBF24;
+    position: relative;
+  }
+  .vf-econ__col-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #777;
+    margin-bottom: 18px;
+  }
+  .vf-econ__col-label--kit {
+    color: #1B5E20;
+  }
+  .vf-econ__list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+  }
+  .vf-econ__list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14.5px;
+    color: #333;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed rgba(0,0,0,0.08);
+  }
+  .vf-econ__list li:last-child { border-bottom: none; padding-bottom: 0; }
+  .vf-econ__col--kit .vf-econ__list li { color: #1B5E20; border-bottom-color: rgba(27, 94, 32, 0.2); }
+  .vf-econ__list strong {
+    font-family: 'Caprasimo', Georgia, serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #1B5E20;
+  }
+  .vf-econ__list-frete span,
+  .vf-econ__list-frete strong { color: #777; font-size: 13px; }
+  .vf-econ__list-frete--free strong { color: #1B5E20; font-weight: 700; font-family: 'Inter', sans-serif; }
+  .vf-econ__list-desconto span,
+  .vf-econ__list-desconto strong { color: #1B5E20; font-weight: 700; }
+  .vf-econ__total {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-top: 14px;
+    border-top: 2px solid rgba(0,0,0,0.1);
+  }
+  .vf-econ__col--kit .vf-econ__total { border-top-color: rgba(27, 94, 32, 0.3); }
+  .vf-econ__total-label {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #1B5E20;
+  }
+  .vf-econ__total-value {
+    font-family: 'Caprasimo', Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(28px, 4vw, 38px);
+    color: #1B5E20;
+    letter-spacing: -0.01em;
+  }
+  .vf-econ__total--separado .vf-econ__total-value { color: #777; text-decoration: line-through; text-decoration-thickness: 2px; }
+  .vf-econ__parc { margin: 6px 0 0; text-align: right; font-size: 13px; color: #555; }
+  .vf-econ__parc b { color: #1B5E20; font-size: 15px; }
+  .vf-econ__economia {
+    margin-top: 18px;
+    background: #1B5E20;
+    color: #FCD34D;
+    padding: 14px 18px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+  }
+  .vf-econ__economia span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .vf-econ__economia strong {
+    font-family: 'Caprasimo', Georgia, serif;
+    font-size: clamp(26px, 3.4vw, 34px);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  .vf-econ__vs {
+    align-self: center;
+    background: #1B5E20;
+    color: #FCD34D;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Caprasimo', Georgia, serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    z-index: 2;
+    margin: -10px auto;
+  }
+  .vf-econ__footnote {
+    text-align: center;
+    margin: 32px 0 0;
+    font-size: 13.5px;
+    color: #555;
+    font-style: italic;
+  }
+  @media (min-width: 820px) {
+    .vf-econ__compare {
+      grid-template-columns: 1fr auto 1fr;
+      gap: 24px;
+    }
+    .vf-econ__vs { margin: 0; }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "VF Família · Economia",
+  "tag": "section",
+  "class": "vf-econ-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "QUANTO VOCÊ ECONOMIZA"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título",
+      "default": "Compra junto, paga menos."
+    },
+    {
+      "type": "header",
+      "content": "Coluna · Comprar separado"
+    },
+    {
+      "type": "text",
+      "id": "price_adulto",
+      "label": "Preço 2x Protocolo VermeFree",
+      "default": "R$ 694"
+    },
+    {
+      "type": "text",
+      "id": "price_kids24",
+      "label": "Preço Kids 2-4",
+      "default": "R$ 270"
+    },
+    {
+      "type": "text",
+      "id": "price_kids59",
+      "label": "Preço Kids 5-9",
+      "default": "R$ 389"
+    },
+    {
+      "type": "text",
+      "id": "price_frete",
+      "label": "Preço frete (separado)",
+      "default": "R$ 35"
+    },
+    {
+      "type": "text",
+      "id": "price_total_separado",
+      "label": "Total separado",
+      "default": "R$ 1.388"
+    },
+    {
+      "type": "header",
+      "content": "Coluna · Kit Família"
+    },
+    {
+      "type": "text",
+      "id": "price_kit_base",
+      "label": "Preço base do kit (sem desconto)",
+      "default": "R$ 1.353"
+    },
+    {
+      "type": "text",
+      "id": "price_desconto",
+      "label": "Valor do desconto",
+      "default": "R$ 203"
+    },
+    {
+      "type": "text",
+      "id": "price_total_kit",
+      "label": "Total final do kit",
+      "default": "R$ 1.150"
+    },
+    {
+      "type": "text",
+      "id": "price_economia",
+      "label": "Valor economizado",
+      "default": "R$ 238"
+    },
+    {
+      "type": "text",
+      "id": "footnote",
+      "label": "Rodapé",
+      "default": "Preço final no checkout pode variar conforme cupom e parcelamento. Frete grátis pra todo o Brasil."
+    }
+  ],
+  "presets": [
+    { "name": "VF Família · Economia" }
+  ]
+}
+{% endschema %}

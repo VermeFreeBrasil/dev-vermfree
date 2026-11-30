@@ -1,0 +1,154 @@
+{%- comment -%}
+  VermeFree — Ingredientes ("Mapa das plantas")
+  Números no topo (plantas · aminoácido · química pesada) e um card por planta: foto, nome, nome
+  científico, papel tradicional e em qual protocolo ela está (Adulto, Kids ou os dois).
+  Celular: cards em rolagem horizontal. Desktop: grade de 4 colunas.
+  Composição: siga o rótulo. Texto de uso tradicional, sem promessa de tratamento.
+{%- endcomment -%}
+
+<section
+  class="vf-ing"
+  style="--vf-ing-bg: {{ section.settings.background_color }};"
+  aria-labelledby="vf-ing-heading-{{ section.id }}"
+>
+  <div class="vf-ing__container">
+    <header class="vf-ing__head">
+      {%- if section.settings.eyebrow != blank -%}<p class="vf-ing__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 id="vf-ing-heading-{{ section.id }}" class="vf-ing__heading">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <p class="vf-ing__sub">{{ section.settings.subheading }}</p>
+      {%- endif -%}
+    </header>
+
+    {%- if section.settings.stat_1_n != blank -%}
+      <ul class="vf-ing__stats">
+        {%- for i in (1..3) -%}
+          {%- assign kn = 'stat_' | append: i | append: '_n' -%}
+          {%- assign kl = 'stat_' | append: i | append: '_label' -%}
+          {%- if section.settings[kn] != blank -%}
+            <li><b>{{ section.settings[kn] }}</b><span>{{ section.settings[kl] }}</span></li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+
+    <ul class="vf-ing__grid">
+      {%- for block in section.blocks -%}
+        <li class="vf-ing__card" {{ block.shopify_attributes }}>
+          <div class="vf-ing__media">
+            {%- if block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '(min-width: 990px) 260px, 170px', alt: block.settings.name, loading: 'lazy', class: 'vf-ing__img' }}
+            {%- else -%}
+              <div class="vf-ing__img vf-ing__img--placeholder"></div>
+            {%- endif -%}
+          </div>
+          <div class="vf-ing__body">
+            {%- if block.settings.name != blank -%}<h3 class="vf-ing__name">{{ block.settings.name }}</h3>{%- endif -%}
+            {%- if block.settings.latin != blank -%}<p class="vf-ing__latin">{{ block.settings.latin }}</p>{%- endif -%}
+            {%- if block.settings.description != blank -%}<p class="vf-ing__desc">{{ block.settings.description }}</p>{%- endif -%}
+            {%- if block.settings.in_adulto or block.settings.in_kids -%}
+              <p class="vf-ing__where">
+                {%- if block.settings.in_adulto -%}<span>Adulto</span>{%- endif -%}
+                {%- if block.settings.in_kids -%}<span>Kids</span>{%- endif -%}
+              </p>
+            {%- endif -%}
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+
+    {%- if section.settings.footnote != blank -%}
+      <p class="vf-ing__note">{{ section.settings.footnote }}</p>
+    {%- endif -%}
+    {%- if section.settings.button_label != blank -%}
+      <p class="vf-ing__cta"><a href="{{ section.settings.button_link | default: '/#vf-protocolos' }}">{{ section.settings.button_label }} <span aria-hidden="true">→</span></a></p>
+    {%- endif -%}
+  </div>
+</section>
+
+{% stylesheet %}
+  .vf-ing { background: var(--vf-ing-bg, #FFFFFF); padding: 48px 0; font-family: Inter, system-ui, sans-serif; }
+  .vf-ing__container { width: min(1160px, calc(100% - 32px)); margin: 0 auto; }
+  .vf-ing__head { text-align: center; }
+  .vf-ing__eyebrow { margin: 0 0 10px; font: 700 12px/1.3 Inter, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #3E8E2E; }
+  .vf-ing__heading { margin: 0; font-family: Caprasimo, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -.01em; color: #153C2C; }
+  .vf-ing__sub { margin: 10px auto 0; max-width: 560px; font-size: 16px; line-height: 1.5; color: #4F6357; }
+  .vf-ing__stats { list-style: none; margin: 18px auto 0; padding: 0; display: flex; justify-content: center; gap: 26px; }
+  .vf-ing__stats li { display: flex; flex-direction: column; align-items: center; }
+  .vf-ing__stats b { font: 400 32px/1 Caprasimo, Georgia, serif; color: #153C2C; }
+  .vf-ing__stats span { margin-top: 4px; font-size: 12.5px; color: #4F6357; }
+  .vf-ing__grid { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .vf-ing__card { display: flex; flex-direction: column; border: 1px solid #E3EBDD; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 8px 22px rgba(21, 60, 44, .06); }
+  .vf-ing__media { aspect-ratio: 5 / 4; background: #1b211d; overflow: hidden; }
+  .vf-ing__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .vf-ing__img--placeholder { background: #F3F8EC; }
+  .vf-ing__body { display: flex; flex-direction: column; flex: 1; padding: 12px 14px 14px; }
+  .vf-ing__name { margin: 0; font: 800 16px/1.2 Inter, system-ui, sans-serif; color: #153C2C; }
+  .vf-ing__latin { margin: 2px 0 0; font-size: 12px; font-style: italic; color: #6B7C70; }
+  .vf-ing__desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.45; color: #4F6357; }
+  .vf-ing__where { display: flex; gap: 5px; margin: auto 0 0; padding-top: 10px; }
+  .vf-ing__where span { padding: 3px 8px; border-radius: 99px; background: #153C2C; color: #C0DE96; font: 800 10px/1.2 Inter, system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+  .vf-ing__note { margin: 18px auto 0; max-width: 620px; text-align: center; font-size: 13px; line-height: 1.5; color: #4F6357; }
+  .vf-ing__cta { margin: 14px 0 0; text-align: center; }
+  .vf-ing__cta a { font-size: 15px; font-weight: 700; color: #3E8E2E; text-decoration: underline; text-underline-offset: 4px; }
+  @media (min-width: 990px) {
+    .vf-ing { padding: 88px 0; }
+    .vf-ing__heading { font-size: 44px; }
+    .vf-ing__sub { font-size: 17px; }
+    .vf-ing__stats { margin-top: 26px; gap: 48px; }
+    .vf-ing__stats b { font-size: 40px; }
+    .vf-ing__grid { margin-top: 36px; gap: 20px; }
+  }
+  @media (max-width: 749px) {
+    .vf-ing__container { width: 100%; }
+    .vf-ing__head, .vf-ing__note { padding: 0 16px; }
+    .vf-ing__grid { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 16px 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .vf-ing__grid::-webkit-scrollbar { display: none; }
+    .vf-ing__card { flex: 0 0 172px; scroll-snap-align: start; }
+    .vf-ing__name { font-size: 15px; }
+    .vf-ing__desc { font-size: 12.5px; line-height: 1.4; }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "VF Ingredientes",
+  "tag": "section",
+  "class": "vf-ing-section",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Chamada pequena", "default": "O que tem dentro" },
+    { "type": "text", "id": "heading", "label": "Título", "default": "7 plantas. Nada escondido." },
+    { "type": "text", "id": "subheading", "label": "Subtítulo", "default": "Cada uma com um papel na fórmula, em dose de adulto ou de criança." },
+    { "type": "header", "content": "Números do topo" },
+    { "type": "text", "id": "stat_1_n", "label": "Número 1", "default": "7", "info": "Vazio esconde os números." },
+    { "type": "text", "id": "stat_1_label", "label": "Texto 1", "default": "plantas" },
+    { "type": "text", "id": "stat_2_n", "label": "Número 2", "default": "1" },
+    { "type": "text", "id": "stat_2_label", "label": "Texto 2", "default": "aminoácido" },
+    { "type": "text", "id": "stat_3_n", "label": "Número 3", "default": "0" },
+    { "type": "text", "id": "stat_3_label", "label": "Texto 3", "default": "química pesada" },
+    { "type": "header", "content": "Embaixo" },
+    { "type": "textarea", "id": "footnote", "label": "Nota", "info": "Ex.: o aminoácido e o detalhe das doses." },
+    { "type": "text", "id": "button_label", "label": "Link", "default": "Ver os protocolos" },
+    { "type": "text", "id": "button_link", "label": "Destino do link", "default": "/#vf-protocolos" },
+    { "type": "color", "id": "background_color", "label": "Cor de fundo", "default": "#FFFFFF" }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient",
+      "name": "Planta",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Foto" },
+        { "type": "text", "id": "name", "label": "Nome" },
+        { "type": "text", "id": "latin", "label": "Nome científico" },
+        { "type": "textarea", "id": "description", "label": "Papel tradicional", "info": "Uso tradicional, sem promessa de tratamento." },
+        { "type": "checkbox", "id": "in_adulto", "label": "Está no protocolo Adulto", "default": true },
+        { "type": "checkbox", "id": "in_kids", "label": "Está no protocolo Kids", "default": false }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [{ "name": "VF Ingredientes" }]
+}
+{% endschema %}

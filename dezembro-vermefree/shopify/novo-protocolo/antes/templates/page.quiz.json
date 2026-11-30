@@ -1,0 +1,64 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "vf-quiz-embed",
+      "settings": {
+        "quiz_url": "https://teste.vermefree.com.br/",
+        "mode": "embed",
+        "heading": "Teste gratuito de parasitose infantil",
+        "eyebrow": "Gratuito · 2 minutos",
+        "text": "Responda algumas perguntas rápidas sobre a rotina do seu filho e veja o protocolo indicado para a idade.",
+        "button_label": "Fazer o teste agora"
+      }
+    },
+    "faq": {
+      "type": "vf-faq-pais",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "O quiz faz diagnóstico?",
+            "answer": "<p>Não. O quiz só recomenda o protocolo mais adequado pelo que você contou. Ele não substitui a avaliação de um profissional de saúde.</p>"
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Qual a diferença entre os protocolos?",
+            "answer": "<p>O <a href='/products/protocolo-desparasitacao-adulto-vermefree'>Protocolo Adulto</a> é a partir de 10 anos. Para crianças, há o <a href='/products/antiparasitario-infantil-natural-vermefree-kids-2-a-4-anos'>Kids 2 a 4 anos</a> e o <a href='/products/antiparasitario-infantil-natural-vermefree-kids-5-a-9-anos'>Kids 5 a 9 anos</a>, com dose por idade. O <a href='/products/kit-familia-vermefree-2-adultos-2-criancas'>Kit Família</a> junta 2 adultos e 2 crianças no mesmo ciclo.</p>"
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Ainda fiquei em dúvida. Com quem eu falo?",
+            "answer": "<p>Chama a gente no <a href='https://api.whatsapp.com/send/?phone=553131573845&text=Ol%C3%A1,%20preciso%20de%20ajuda!&type=phone_number&app_absent=0'>WhatsApp</a>. Pessoa de verdade, resposta rápida.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3"
+      ],
+      "settings": {
+        "eyebrow": "Dúvidas",
+        "heading": "Perguntas sobre o quiz",
+        "subheading": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq"
+  ]
+}

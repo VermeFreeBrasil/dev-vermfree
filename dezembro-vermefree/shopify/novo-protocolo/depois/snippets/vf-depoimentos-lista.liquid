@@ -1,0 +1,342 @@
+{%- comment -%}
+  vf-depoimentos-lista — fila de vídeos "Quem fez, conta" lida da lista única de depoimentos
+  (metaobjeto vf_depoimento, em Conteúdo > Metaobjetos). Usada pela seção VF Depoimentos (Home) e
+  pelo VF UGC Carrossel nas páginas de produto, para os dois mostrarem a mesma lista.
+
+  Parâmetros: sid (id da seção), heading, eyebrow, subheading, tipos ("Cliente,Especialista,Produto"),
+  max, pdp_mode ("first" ou "only"), show_filter, show_tag, cta_label, stories_assets, stories_title.
+
+  - Ordem: campo "ordem" (menor primeiro).
+  - Página de produto: primeiro os ligados ao produto aberto, depois os outros (ou só os dele).
+  - Filtro Todos · Protocolo VermeFree · Kids: sai dos produtos ligados (Kit Família conta nos dois).
+  - Tocar abre em tela cheia com o cartão de compra (snippet vf-stories-viewer).
+{%- endcomment -%}
+
+{%- liquid
+  assign tipos = tipos | default: 'Cliente' | downcase | replace: ' ', ''
+  assign tipos = ',' | append: tipos | append: ','
+  assign na_pdp = false
+  if template.name == 'product' and product != blank
+    assign na_pdp = true
+  endif
+  assign max = max | default: 10
+
+  comment
+    Ordena pelo campo "ordem": monta chaves "0007-3" (ordem com 4 dígitos + posição), ordena e lê a posição.
+  endcomment
+  assign todos = shop.metaobjects.vf_depoimento.values
+  assign chaves = ''
+  for m in todos
+    assign o = m.ordem.value | default: 999 | plus: 10000 | append: ''
+    assign o = o | slice: 1, 4
+    assign chaves = chaves | append: o | append: '-' | append: forloop.index0 | append: ','
+  endfor
+  assign chaves = chaves | split: ',' | sort
+
+  comment
+    Duas passadas: 1) ligados ao produto da página (ou todos, fora da PDP); 2) os demais, na PDP em modo "primeiro".
+    Guarda as posições escolhidas em "sel".
+  endcomment
+  assign sel = ''
+  assign n = 0
+  for passada in (1..2)
+    if passada == 2
+      unless na_pdp and pdp_mode != 'only'
+        break
+      endunless
+    endif
+    for k in chaves
+      if n >= max
+        break
+      endif
+      assign pos = k | split: '-' | last | plus: 0
+      for m in todos
+        if forloop.index0 != pos
+          continue
+        endif
+        assign tipo = m.tipo.value | default: 'Cliente' | downcase
+        assign tipo_k = ',' | append: tipo | append: ','
+        unless tipos contains tipo_k
+          break
+        endunless
+        if m.video.value == blank and m.foto.value == blank
+          break
+        endif
+        assign ligado = false
+        if na_pdp
+          for p in m.produtos.value
+            if p.id == product.id
+              assign ligado = true
+            endif
+          endfor
+        else
+          assign ligado = true
+        endif
+        if passada == 1 and ligado
+          assign sel = sel | append: pos | append: ','
+          assign n = n | plus: 1
+        elsif passada == 2 and ligado == false
+          assign sel = sel | append: pos | append: ','
+          assign n = n | plus: 1
+        endif
+      endfor
+    endfor
+  endfor
+  assign sel = sel | split: ','
+
+  assign compravel = false
+  if template.name == 'index' or template.name == 'product'
+    assign compravel = true
+  endif
+-%}
+
+{%- if sel.size > 0 -%}
+<section class="vf-dep" data-vf-dep="{{ sid }}" aria-labelledby="vf-dep-h-{{ sid }}">
+  <header class="vf-dep__head">
+    {%- if eyebrow != blank -%}<p class="vf-dep__eyebrow">{{ eyebrow }}</p>{%- endif -%}
+    <h2 id="vf-dep-h-{{ sid }}" class="vf-dep__title">{{ heading }}</h2>
+    {%- if subheading != blank -%}<p class="vf-dep__sub">{{ subheading }}</p>{%- endif -%}
+  </header>
+
+  {%- if show_filter and na_pdp == false -%}
+    <div class="vf-dep__chips" role="group" aria-label="Filtrar depoimentos">
+      <button type="button" class="is-on" data-vf-dep-f="all" aria-pressed="true">Todos</button>
+      <button type="button" data-vf-dep-f="adulto" aria-pressed="false">Protocolo VermeFree</button>
+      <button type="button" data-vf-dep-f="kids" aria-pressed="false">Kids</button>
+    </div>
+  {%- endif -%}
+
+  <div class="vf-dep__wrap">
+    <ul class="vf-dep__track" data-vf-dep-track>
+      {%- assign iv = 0 -%}
+      {%- for s in sel -%}
+        {%- assign pos = s | plus: 0 -%}
+        {%- for m in todos -%}
+          {%- if forloop.index0 != pos -%}{%- continue -%}{%- endif -%}
+          {%- liquid
+            assign grupo = ''
+            for p in m.produtos.value
+              if p.handle contains 'kit-familia'
+                assign grupo = grupo | append: ' adulto kids'
+              elsif p.handle contains 'infantil' or p.handle contains 'kids'
+                assign grupo = grupo | append: ' kids'
+              else
+                assign grupo = grupo | append: ' adulto'
+              endif
+            endfor
+            assign pc = m.produto_compra.value
+            assign tag = 'Protocolo VermeFree'
+            if pc.handle contains 'kit-familia'
+              assign tag = 'Família'
+            elsif pc.handle contains 'infantil' or pc.handle contains 'kids'
+              assign tag = 'Kids'
+            endif
+            assign v = m.video.value
+            assign menor = blank
+            assign menor_h = 99999
+            if v != blank
+              for src in v.sources
+                if src.format == 'mp4' and src.height < menor_h
+                  assign menor_h = src.height
+                  assign menor = src
+                endif
+              endfor
+            endif
+            assign legenda = m.legenda.value | default: m.nome.value
+          -%}
+          <li class="vf-dep__card" data-grupo="{{ grupo | strip }}">
+            {%- if v != blank and menor != blank -%}
+              <video class="vf-dep__vid" data-vf-dep-video muted loop playsinline webkit-playsinline preload="none" tabindex="-1" aria-hidden="true"
+                {%- if v.preview_image != blank %} poster="{{ v.preview_image | image_url: width: 480 }}"{% endif %}>
+                <source src="{{ menor.url }}" type="{{ menor.mime_type }}">
+              </video>
+              <span class="vf-dep__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+              {%- if compravel -%}
+                <button type="button" class="vf-dep__tap" data-vf-dep-open="{{ iv }}" aria-label="Assistir: {{ legenda | escape }}"></button>
+              {%- endif -%}
+              {%- assign iv = iv | plus: 1 -%}
+            {%- elsif m.foto.value != blank -%}
+              {{ m.foto.value | image_url: width: 480 | image_tag: alt: legenda, loading: 'lazy', class: 'vf-dep__img' }}
+            {%- endif -%}
+            <span class="vf-dep__cap">{{ legenda }}{% if show_tag %}<i>{{ tag }}</i>{% endif %}</span>
+          </li>
+        {%- endfor -%}
+      {%- endfor -%}
+    </ul>
+  </div>
+
+  {%- assign stories = stories_assets | default: '' | split: ',' -%}
+  {%- if stories.size > 0 -%}
+    <div class="vf-dep__stories">
+      {%- if stories_title != blank -%}<p class="vf-dep__st-title">{{ stories_title }}</p>{%- endif -%}
+      <ul>
+        {%- for f in stories -%}
+          {%- assign fn = f | strip -%}
+          {%- if fn != blank -%}<li><img src="{{ fn | asset_img_url: '480x' }}" alt="Story de cliente marcando a VermeFree" width="480" height="853" loading="lazy"></li>{%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </div>
+  {%- endif -%}
+</section>
+
+{%- if compravel and iv > 0 -%}
+  {% render 'vf-stories-viewer' %}
+  {%- capture dados -%}
+    {%- assign primeiro = true -%}
+    {%- for s in sel -%}
+      {%- assign pos = s | plus: 0 -%}
+      {%- for m in todos -%}
+        {%- if forloop.index0 != pos -%}{%- continue -%}{%- endif -%}
+        {%- assign v = m.video.value -%}
+        {%- if v == blank -%}{%- continue -%}{%- endif -%}
+        {%- liquid
+          assign menor = blank
+          assign menor_h = 99999
+          assign melhor = blank
+          assign melhor_h = 0
+          for src in v.sources
+            if src.format == 'mp4'
+              if src.height < menor_h
+                assign menor_h = src.height
+                assign menor = src
+              endif
+              if src.height <= 720 and src.height > melhor_h
+                assign melhor_h = src.height
+                assign melhor = src
+              endif
+            endif
+          endfor
+          if melhor == blank
+            assign melhor = menor
+          endif
+          assign p = m.produto_compra.value
+          assign modo_item = 'home'
+          if na_pdp and p != blank and p.id == product.id
+            assign modo_item = 'pdp'
+          endif
+        -%}
+        {%- if melhor == blank -%}{%- continue -%}{%- endif -%}
+        {%- unless primeiro -%},{%- endunless -%}
+        {%- assign primeiro = false -%}
+        {
+          "sources": [{"src": {{ melhor.url | json }}, "type": {{ melhor.mime_type | json }}}],
+          "eyebrow": {{ m.nome.value | default: '' | json }},
+          "offer": "",
+          "badge": "",
+          "cta": {{ cta_label | default: 'Adicionar ao carrinho' | json }},
+          "mode": {{ modo_item | json }}
+          {%- if p != blank -%}
+            ,"product": {
+              "title": {{ p.title | json }},
+              "url": {{ p.url | json }},
+              "image": {{ p.featured_image | image_url: width: 200 | json }},
+              {%- capture vf_pr -%}3x de {{ p.price | divided_by: 3 | money }} sem juros · ou {{ p.price | money }} à vista{%- endcapture -%}
+              "price": {{ vf_pr | json }},
+              "variants": {{ p.variants.size }},
+              "vid": {{ p.selected_or_first_available_variant.id | json }},
+              "available": {{ p.available | json }}
+            }
+          {%- else -%}
+            ,"product": null
+          {%- endif -%}
+        }
+      {%- endfor -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/json" data-vf-dep-data="{{ sid }}">[{{ dados | strip }}]</script>
+{%- endif -%}
+{%- endif -%}
+
+<script>
+  (function () {
+    var raiz = document.querySelector('[data-vf-dep="{{ sid }}"]');
+    if (!raiz) return;
+    var videos = [].slice.call(raiz.querySelectorAll('video[data-vf-dep-video]'));
+    var congelado = false;
+
+    // play() só depois de carregar: chamado logo após load() o navegador cancela (AbortError).
+    function tocar(v) {
+      if (v.getAttribute('data-armed')) { var r = v.play(); if (r && r.catch) r.catch(function () {}); return; }
+      v.setAttribute('data-armed', '1');
+      var foi = false;
+      var vai = function () { if (foi) return; foi = true; var t = v.play(); if (t && t.catch) t.catch(function () { foi = false; }); };
+      v.addEventListener('loadeddata', vai);
+      v.addEventListener('canplay', vai);
+      if (v.preload !== 'auto') { v.preload = 'auto'; v.load(); }
+      if (v.readyState >= 2) vai();
+    }
+    if ('IntersectionObserver' in window) {
+      var obs = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          var card = e.target.closest('.vf-dep__card');
+          if (e.isIntersecting && !congelado && !(card && card.hidden)) tocar(e.target); else e.target.pause();
+        });
+      }, { threshold: 0.6 });
+      videos.forEach(function (v) { obs.observe(v); });
+    }
+
+    // Filtro Todos · Protocolo VermeFree · Kids
+    raiz.addEventListener('click', function (e) {
+      var f = e.target.closest('[data-vf-dep-f]');
+      if (!f) return;
+      var val = f.getAttribute('data-vf-dep-f');
+      raiz.querySelectorAll('[data-vf-dep-f]').forEach(function (b) { var on = b === f; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      raiz.querySelectorAll('.vf-dep__card').forEach(function (c) {
+        var g = ' ' + (c.getAttribute('data-grupo') || '') + ' ';
+        c.hidden = !(val === 'all' || g.indexOf(' ' + val + ' ') > -1);
+        if (c.hidden) { var v = c.querySelector('video'); if (v) v.pause(); }
+      });
+      raiz.querySelector('[data-vf-dep-track]').scrollTo({ left: 0, behavior: 'smooth' });
+    });
+
+    // Tela cheia com cartão de compra (mesmo visualizador do carrossel antigo)
+    var dados = document.querySelector('[data-vf-dep-data="{{ sid }}"]');
+    if (!dados || !window.VFStories) return;
+    var itens = [];
+    try { itens = JSON.parse(dados.textContent) || []; } catch (err) { itens = []; }
+    if (!itens.length) return;
+    window.VFStories.register('dep-{{ sid }}', itens);
+    raiz.addEventListener('click', function (e) {
+      var alvo = e.target.closest('[data-vf-dep-open]');
+      if (alvo) window.VFStories.open('dep-{{ sid }}', parseInt(alvo.getAttribute('data-vf-dep-open'), 10) || 0, alvo);
+    });
+    document.addEventListener('vfstories:open', function () { congelado = true; videos.forEach(function (v) { v.pause(); }); });
+    document.addEventListener('vfstories:close', function () { congelado = false; });
+  })();
+</script>
+
+<style>
+  .vf-dep { padding: 48px 0 8px; background: #F3F8EC; font-family: Inter, system-ui, sans-serif; overflow: hidden; }
+  .vf-dep__head { max-width: 720px; margin: 0 auto; padding: 0 16px; text-align: center; }
+  .vf-dep__eyebrow { margin: 0 0 10px; font: 700 12px/1.3 Inter, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #3E8E2E; }
+  .vf-dep__title { margin: 0; font-family: Caprasimo, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; color: #153C2C; }
+  .vf-dep__sub { margin: 10px auto 0; font-size: 16px; line-height: 1.5; color: #4F6357; }
+  .vf-dep__chips { display: flex; justify-content: center; gap: 8px; margin: 18px 0 4px; }
+  .vf-dep__chips button { height: 36px; padding: 0 16px; border-radius: 999px; border: 1px solid #DDE8D3; background: #fff; color: #153C2C; font: 700 13.5px/1 Inter, system-ui, sans-serif; cursor: pointer; }
+  .vf-dep__chips button.is-on { background: #153C2C; border-color: #153C2C; color: #fff; }
+  .vf-dep__wrap { margin-top: 14px; }
+  .vf-dep__track { list-style: none; margin: 0; display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 4px 16px 6px; scrollbar-width: none; }
+  .vf-dep__track::-webkit-scrollbar { display: none; }
+  .vf-dep__card { position: relative; flex: 0 0 auto; width: calc((100vw - 32px - 20px) / 2.4); max-width: 220px; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: #DCE8D2; scroll-snap-align: start; box-shadow: 0 6px 18px rgba(21, 60, 44, .12); }
+  .vf-dep__card[hidden] { display: none; }
+  .vf-dep__vid, .vf-dep__img { display: block; width: 100%; height: 100%; object-fit: cover; background: #DCE8D2; pointer-events: none; }
+  .vf-dep__play { position: absolute; top: 8px; right: 8px; z-index: 2; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(255, 255, 255, .92); color: #153C2C; pointer-events: none; }
+  .vf-dep__play svg { width: 13px; height: 13px; margin-left: 2px; }
+  .vf-dep__tap { position: absolute; inset: 0; z-index: 3; border: 0; padding: 0; background: transparent; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .vf-dep__tap:focus-visible { outline: 3px solid #5EBC43; outline-offset: -3px; }
+  .vf-dep__cap { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 30px 10px 10px; background: linear-gradient(transparent, rgba(0, 0, 0, .78)); color: #fff; font-size: 12.5px; font-weight: 700; line-height: 1.25; pointer-events: none; }
+  .vf-dep__cap i { display: table; margin-top: 5px; padding: 2px 7px; border-radius: 99px; background: #C0DE96; color: #153C2C; font-style: normal; font-size: 10px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+  .vf-dep__stories { width: min(720px, calc(100% - 32px)); margin: 22px auto 0; }
+  .vf-dep__st-title { margin: 0 0 12px; text-align: center; font: 700 15px/1.3 Inter, system-ui, sans-serif; color: #153C2C; }
+  .vf-dep__stories ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .vf-dep__stories li { aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; background: #DCE8D2; border: 1px solid #E3EBDD; }
+  .vf-dep__stories img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  @media (min-width: 990px) {
+    .vf-dep { padding-top: 88px; }
+    .vf-dep__title { font-size: 44px; }
+    .vf-dep__sub { font-size: 17px; }
+    .vf-dep__track { justify-content: safe center; padding-left: max(16px, calc((100vw - 1200px) / 2)); padding-right: max(16px, calc((100vw - 1200px) / 2)); gap: 14px; }
+    .vf-dep__card { width: 210px; }
+    .vf-dep__stories { margin-top: 40px; max-width: 600px; }
+  }
+</style>

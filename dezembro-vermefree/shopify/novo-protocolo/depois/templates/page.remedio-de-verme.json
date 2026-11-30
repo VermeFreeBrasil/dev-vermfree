@@ -1,0 +1,136 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "faq": {
+      "type": "vf-faq-pais",
+      "blocks": {
+        "pergunta_1": {
+          "type": "question",
+          "settings": {
+            "question": "O VermeFree substitui o remédio de verme?",
+            "answer": "<p>Não. O VermeFree é um suplemento natural para a rotina. Se houver sintomas ou um diagnóstico, siga a orientação do médico.</p>"
+          }
+        },
+        "pergunta_2": {
+          "type": "question",
+          "settings": {
+            "question": "Posso usar o VermeFree junto com um remédio de verme?",
+            "answer": "<p>Converse com seu médico ou farmacêutico antes de combinar os dois.</p>"
+          }
+        },
+        "pergunta_3": {
+          "type": "question",
+          "settings": {
+            "question": "Qual remédio de verme é o melhor?",
+            "answer": "<p>Depende do parasita e da pessoa. Por isso a escolha do medicamento é do médico ou do farmacêutico.</p>"
+          }
+        },
+        "pergunta_4": {
+          "type": "question",
+          "settings": {
+            "question": "Criança pode usar o VermeFree?",
+            "answer": "<p>Sim, a partir de 2 anos, com as fórmulas <a href='/products/antiparasitario-infantil-natural-vermefree-kids-2-a-4-anos'>Kids 2 a 4</a> e <a href='/products/antiparasitario-infantil-natural-vermefree-kids-5-a-9-anos'>Kids 5 a 9</a>, cada uma com dose para a idade.</p>"
+          }
+        },
+        "pergunta_5": {
+          "type": "question",
+          "settings": {
+            "question": "Quanto tempo dura o protocolo?",
+            "answer": "<p><strong>30 dias</strong>, começando na Lua Nova. O cronograma completo chega por e-mail no dia da compra.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "pergunta_1",
+        "pergunta_2",
+        "pergunta_3",
+        "pergunta_4",
+        "pergunta_5"
+      ],
+      "settings": {
+        "eyebrow": "Dúvidas comuns",
+        "heading": "Remédio de verme e VermeFree",
+        "subheading": ""
+      }
+    },
+    "cta": {
+      "type": "vf-cta-final",
+      "settings": {
+        "heading": "Quer começar a rotina natural?",
+        "subheading": "Garantia de 7 dias · 3x sem juros · App em toda compra",
+        "button_label": "Adicionar ao carrinho",
+        "background_color": "#5ebc43",
+        "text_color": "#ffffff",
+        "layout": "home",
+        "product": "protocolo-desparasitacao-adulto-vermefree",
+        "deadline_tpl": "Peça até {prazo} para começar no ciclo de {lua}.",
+        "deadline_fallback": "Comece no próximo ciclo da lua nova.",
+        "capture_text": "Ainda não vai comprar? Receba o lembrete da próxima lua nova.",
+        "capture_button": "Me avisar",
+        "capture_tags": "newsletter,lp-comparativa-cta",
+        "capture_success": "Pronto! Você vai receber o lembrete da próxima lua nova.",
+        "button_link": "/#vf-protocolos",
+        "add_tpl": "Adicionar ao carrinho · {nome}",
+        "more_label": "Quer mais de um? Monte o protocolo da casa"
+      },
+      "blocks": {
+        "k_adulto": {
+          "type": "kit",
+          "settings": {
+            "product": "protocolo-desparasitacao-adulto-vermefree",
+            "name": "Protocolo VermeFree",
+            "image": "shopify://shop_images/vf-pv2-adulto.png"
+          }
+        },
+        "k_familia": {
+          "type": "kit",
+          "settings": {
+            "product": "kit-familia-vermefree-2-adultos-2-criancas",
+            "name": "Kit Família",
+            "image": "shopify://shop_images/vf-pv2-kit-familia.png",
+            "discount_pct": 0
+          }
+        },
+        "k_kids24": {
+          "type": "kit",
+          "settings": {
+            "product": "antiparasitario-infantil-natural-vermefree-kids-2-a-4-anos",
+            "name": "Kids 2 a 4",
+            "image": "shopify://shop_images/vf-pv2-kids-2a4.png"
+          }
+        },
+        "k_kids59": {
+          "type": "kit",
+          "settings": {
+            "product": "antiparasitario-infantil-natural-vermefree-kids-5-a-9-anos",
+            "name": "Kids 5 a 9",
+            "image": "shopify://shop_images/vf-pv2-kids-5a9.png"
+          }
+        }
+      },
+      "block_order": [
+        "k_adulto",
+        "k_kids24",
+        "k_kids59",
+        "k_familia"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "faq",
+    "cta"
+  ]
+}

@@ -1,0 +1,30 @@
+{%- comment -%}
+  vf-home-ds — sistema visual da Home (página de vendas do Protocolo VermeFree).
+  Fundos: branco #FFFFFF e verde-claro #F3F8EC alternando; um bloco escuro #153C2C no CTA final.
+  Títulos H2: Caprasimo #153C2C (30px celular / 44px desktop). Eyebrow: Inter 700 12px #3E8E2E.
+  Botão único: pílula #5EBC43 com texto branco (52–56px). Card: branco, raio 18px, borda #E3EBDD.
+  Renderizado pelas seções da Home (banner, sinais, como funciona, CTA final). Repetir não quebra nada.
+{%- endcomment -%}
+<style>
+  :root { --vfx-ink: #153C2C; --vfx-green: #5EBC43; --vfx-green-d: #3E8E2E; --vfx-soft: #F3F8EC; --vfx-line: #E3EBDD; --vfx-muted: #4F6357; --vfx-star: #F5B301; }
+  .vfx { font-family: Inter, system-ui, sans-serif; color: var(--vfx-ink); padding: 48px 0; }
+  .vfx *, .vfx *::before, .vfx *::after { box-sizing: border-box; }
+  .vfx--white { background: #FFFFFF; }
+  .vfx--soft { background: var(--vfx-soft); }
+  .vfx__wrap { width: min(1160px, calc(100% - 32px)); margin: 0 auto; }
+  .vfx__head { text-align: center; max-width: 720px; margin: 0 auto 24px; }
+  .vfx__eyebrow { margin: 0 0 10px; font: 700 12px/1.3 Inter, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--vfx-green-d); }
+  .vfx__h2 { margin: 0; font-family: Caprasimo, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -.01em; color: var(--vfx-ink); }
+  .vfx__sub { margin: 10px auto 0; max-width: 560px; font-size: 16px; line-height: 1.5; color: var(--vfx-muted); }
+  .vfx__btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 30px; border-radius: 999px; background: var(--vfx-green); color: #fff !important; font: 700 16px/1.2 Inter, system-ui, sans-serif; text-decoration: none; box-shadow: 0 8px 22px rgba(62, 142, 46, .28); transition: transform .2s ease, background .2s ease; border: 0; cursor: pointer; }
+  .vfx__btn:hover { background: #52A93A; transform: translateY(-1px); }
+  .vfx__card { background: #fff; border: 1px solid var(--vfx-line); border-radius: 18px; box-shadow: 0 6px 18px rgba(21, 60, 44, .06); }
+  .vfx__ico { display: inline-grid; place-items: center; flex: 0 0 auto; width: 40px; height: 40px; border-radius: 12px; background: var(--vfx-soft); color: var(--vfx-green-d); }
+  .vfx__ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  @media (min-width: 990px) {
+    .vfx { padding: 88px 0; }
+    .vfx__head { margin-bottom: 40px; }
+    .vfx__h2 { font-size: 44px; }
+    .vfx__sub { font-size: 17px; }
+  }
+</style>

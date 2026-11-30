@@ -1,0 +1,72 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-article",
+      "blocks": {
+        "cta_kids": {
+          "type": "cta",
+          "settings": {
+            "tag": "VermeFree Kids",
+            "eyebrow": "Protocolo VermeFree Kids",
+            "title": "Desparasitação natural com dose certa para a idade do seu filho",
+            "text": "<p>5 ativos vegetais, doses separadas para 2 a 4 anos e 5 a 9 anos, laudo de ausência de metais pesados por lote e cronograma de 30 dias.</p>",
+            "button_label": "Kids 2 a 4 anos",
+            "button_url": "shopify://products/antiparasitario-infantil-natural-vermefree-kids-2-a-4-anos",
+            "button2_label": "Kids 5 a 9 anos",
+            "button2_url": "shopify://products/antiparasitario-infantil-natural-vermefree-kids-5-a-9-anos"
+          }
+        },
+        "cta_familia": {
+          "type": "cta",
+          "settings": {
+            "tag": "Kit Família",
+            "eyebrow": "Kit Família VermeFree",
+            "title": "Cuide da família toda no mesmo ciclo",
+            "text": "<p>Protocolos para adultos e crianças juntos, com condições especiais.</p>",
+            "button_label": "Conhecer o Kit Família",
+            "button_url": "shopify://products/kit-familia-vermefree-2-adultos-2-criancas"
+          }
+        },
+        "cta_padrao": {
+          "type": "cta",
+          "settings": {
+            "tag": "",
+            "eyebrow": "Protocolo VermeFree",
+            "title": "Conheça o protocolo natural de desparasitação VermeFree",
+            "text": "<p>Fitoterapia com 5 ativos vegetais, laudo por lote e cronograma guiado de 30 dias.</p>",
+            "button_label": "Protocolo Adulto",
+            "button_url": "shopify://products/protocolo-desparasitacao-adulto-vermefree",
+            "button2_label": "Kit Família",
+            "button2_url": "shopify://products/kit-familia-vermefree-2-adultos-2-criancas"
+          }
+        }
+      },
+      "block_order": [
+        "cta_kids",
+        "cta_familia",
+        "cta_padrao"
+      ],
+      "settings": {
+        "blog_label": "Blog",
+        "show_tag": true,
+        "show_author": true,
+        "show_share": true,
+        "disclaimer": "<p>Este conteúdo é informativo e não substitui a avaliação de um médico ou pediatra. Em caso de sintomas, procure orientação profissional.</p>",
+        "show_related": true,
+        "related_title": "Continue lendo"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

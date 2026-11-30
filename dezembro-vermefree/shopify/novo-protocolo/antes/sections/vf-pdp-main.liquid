@@ -1,0 +1,850 @@
+{% include 'vf-pdp-main-p1' %}{% include 'vf-pdp-main-p2' %}{% include 'vf-pdp-main-p3' %}{% include 'vf-pdp-main-p4' %}{% include 'vf-pdp-main-p5' %}{% include 'vf-pdp-main-p6' %}
+{%- comment -%} 28/10: quiz do carrinho (Adulto, Kids 2-4, Kids 5-9). O snippet so renderiza nesses 3 produtos. {%- endcomment -%}
+{% render 'vf-quiz-carrinho', product: product %}
+{% schema %}
+{
+  "name": "VF PDP Main",
+  "tag": "section",
+  "class": "vf-pdp-section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "main_image",
+      "label": "Foto principal (só neste tema)",
+      "info": "Aparece primeiro na galeria, nas opções de kit e na barra fixa. Vazio = foto principal do produto."
+    },
+    {
+      "type": "text",
+      "id": "main_image_product",
+      "label": "Produto da foto principal (handle)",
+      "info": "Se preenchido, a foto só aparece para esse produto."
+    },
+    {
+      "type": "header",
+      "content": "Complemento Óleo de Alho"
+    },
+    {
+      "type": "checkbox",
+      "id": "oleo_addon_enabled",
+      "label": "Mostrar o Óleo de Alho como complemento",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "oleo_addon_title",
+      "label": "Título",
+      "default": "Adicionar o Óleo de Alho"
+    },
+    {
+      "type": "text",
+      "id": "oleo_addon_text",
+      "label": "Texto",
+      "default": "O complemento para os dias depois do protocolo. 1 frasco, 500 mg."
+    },
+    {
+      "type": "header",
+      "content": "Configurações gerais"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_vendor",
+      "label": "Mostrar nome da marca acima do título",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "fallback_title",
+      "label": "Título de fallback (se não tiver produto cadastrado)",
+      "default": "Protocolo Adulto VermeFree"
+    },
+    {
+      "type": "textarea",
+      "id": "short_desc",
+      "label": "Descrição curta (fallback)",
+      "default": "Protocolo fitoterápico completo em 30 dias. A combinação que combate mais de 100 tipos de parasitas, sem efeitos que derrubam."
+    },
+    {
+      "type": "header",
+      "content": "Parcelamento em destaque"
+    },
+    {
+      "type": "number",
+      "id": "installment_10x_value",
+      "label": "Parcela 10x em CENTAVOS (ex: 4093 = R$ 40,93)",
+      "info": "Adulto: 4093 · Kids 2-4: 3185 · Kids 5-9: 4589 · Família: 13565",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Aviso de idade"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_age_badge",
+      "label": "Mostrar badge de idade sob o título",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "age_badge_text",
+      "label": "Texto do badge",
+      "default": "Indicado a partir de 10 anos"
+    },
+    {
+      "type": "header",
+      "content": "Sticky CTA"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sticky_cta",
+      "label": "Mostrar barra sticky fixa de CTA após scroll",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Avaliações"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_rating",
+      "label": "Mostrar estrelas e número de avaliações",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "rating_source",
+      "label": "De onde vem a nota",
+      "options": [
+        {
+          "value": "judgeme",
+          "label": "Judge.me (avaliações reais)"
+        },
+        {
+          "value": "manual",
+          "label": "Manual (campos abaixo)"
+        }
+      ],
+      "default": "judgeme",
+      "info": "No modo Judge.me as estrelas só aparecem quando o produto tem avaliação publicada. Clicar leva até a seção de avaliações."
+    },
+    {
+      "type": "text",
+      "id": "rating_score",
+      "label": "Nota (só no modo manual)",
+      "default": "4.9"
+    },
+    {
+      "type": "text",
+      "id": "rating_count",
+      "label": "Número de avaliações (só no modo manual)",
+      "default": "218"
+    },
+    {
+      "type": "header",
+      "content": "Accordions de informação"
+    },
+    {
+      "type": "richtext",
+      "id": "how_to_take",
+      "label": "Como tomar",
+      "default": "<p><strong>Protocolo de 30 dias em 2 fases:</strong></p><p><strong>Fase 1 — Preparação hepática · 15 dias antes da Lua Nova:</strong> Silimarina, 2x ao dia (manhã e noite).</p><p><strong>Fase 2 — Início na Lua Nova · 15 dias:</strong> Tintura (3ml, 3x ao dia, antes do café, almoço e jantar), Óleo de Orégano (1 cápsula, 3x ao dia, junto com a tintura) e Ornitina (1 cápsula, 1x ao dia, meia hora antes de deitar).</p><p>Cronograma completo enviado junto com o kit escolhido.</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "composition",
+      "label": "Composição",
+      "default": "<p><strong>Tintura Antiparasitária 150ml:</strong> Nogueira Negra, Cravo, Erva-Santa-Maria, Absinto e Berberis.</p><p><strong>Cápsula Óleo de Orégano 200mg:</strong> Origanum vulgare padronizado em 70% de carvacrol.</p><p><strong>Cápsula Ornitina 550mg:</strong> Aminoácido de apoio hepático.</p><p><strong>Cápsula Silimarina 200mg:</strong> Cardo Mariano para proteção do fígado.</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "benefits",
+      "label": "Benefícios do VermeFree",
+      "default": "<p><strong>Energia que volta.</strong> Sem aquele cansaço que parece não ter explicação.</p><p><strong>Sono inteiro.</strong> Dorme e só acorda de manhã — sem bruxismo, sem agitação noturna.</p><p><strong>Digestão leve.</strong> Comer sem inchaço, sem peso, sem desconforto após as refeições.</p><p><strong>Pele e cabelo com viço.</strong> O brilho volta quando o sistema interno está em ordem.</p><p><strong>Foco e humor estáveis.</strong> O eixo intestino-cérebro responde quando o intestino está limpo.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Seletor de kits (estilo Botanika)"
+    },
+    {
+      "type": "checkbox",
+      "id": "kits_enabled",
+      "label": "Mostrar seletor de kits em cards",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "kits_socialproof_enabled",
+      "label": "Mostrar prova social acima dos cards",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "kits_socialproof_text",
+      "label": "Texto da prova social",
+      "default": "+3 mil protocolos vendidos"
+    },
+    {
+      "type": "text",
+      "id": "kits_legend",
+      "label": "Texto acima dos cards",
+      "default": "Escolha a quantidade:"
+    },
+    {
+      "type": "header",
+      "content": "Kit — Tier 1"
+    },
+    {
+      "type": "checkbox",
+      "id": "tier1_enabled",
+      "label": "Ativar",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "tier1_title",
+      "label": "Título",
+      "default": "1 Kit"
+    },
+    {
+      "type": "image_picker",
+      "id": "tier1_image",
+      "label": "Imagem (opcional, usa a foto principal do produto se vazio)"
+    },
+    {
+      "type": "range",
+      "id": "tier1_quantity",
+      "label": "Quantidade",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "default": 1
+    },
+    {
+      "type": "range",
+      "id": "tier1_discount",
+      "label": "Desconto %",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "%",
+      "default": 0
+    },
+    {
+      "type": "text",
+      "id": "tier1_badge1",
+      "label": "Badge 1"
+    },
+    {
+      "type": "text",
+      "id": "tier1_badge2",
+      "label": "Badge 2"
+    },
+    {
+      "type": "text",
+      "id": "tier1_message",
+      "label": "Mensagem extra"
+    },
+    {
+      "type": "header",
+      "content": "Kit — Tier 2"
+    },
+    {
+      "type": "checkbox",
+      "id": "tier2_enabled",
+      "label": "Ativar",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "tier2_title",
+      "label": "Título",
+      "default": "3 Kits"
+    },
+    {
+      "type": "image_picker",
+      "id": "tier2_image",
+      "label": "Imagem (opcional, usa a foto principal do produto se vazio)"
+    },
+    {
+      "type": "range",
+      "id": "tier2_quantity",
+      "label": "Quantidade",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "range",
+      "id": "tier2_discount",
+      "label": "Desconto %",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "%",
+      "default": 10
+    },
+    {
+      "type": "text",
+      "id": "tier2_badge1",
+      "label": "Badge 1",
+      "default": "Mais vendido"
+    },
+    {
+      "type": "text",
+      "id": "tier2_badge2",
+      "label": "Badge 2",
+      "default": "Frete grátis"
+    },
+    {
+      "type": "text",
+      "id": "tier2_message",
+      "label": "Mensagem extra"
+    },
+    {
+      "type": "header",
+      "content": "Kit — Tier 3"
+    },
+    {
+      "type": "checkbox",
+      "id": "tier3_enabled",
+      "label": "Ativar",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "tier3_title",
+      "label": "Título",
+      "default": "5 Kits"
+    },
+    {
+      "type": "image_picker",
+      "id": "tier3_image",
+      "label": "Imagem (opcional, usa a foto principal do produto se vazio)"
+    },
+    {
+      "type": "range",
+      "id": "tier3_quantity",
+      "label": "Quantidade",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "type": "range",
+      "id": "tier3_discount",
+      "label": "Desconto %",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "%",
+      "default": 15
+    },
+    {
+      "type": "text",
+      "id": "tier3_badge1",
+      "label": "Badge 1",
+      "default": "Menor preço"
+    },
+    {
+      "type": "text",
+      "id": "tier3_badge2",
+      "label": "Badge 2",
+      "default": "Frete grátis"
+    },
+    {
+      "type": "text",
+      "id": "tier3_message",
+      "label": "Mensagem extra",
+      "default": "Frete grátis + brinde surpresa"
+    },
+    {
+      "type": "header",
+      "content": "Kit — Tier 4"
+    },
+    {
+      "type": "checkbox",
+      "id": "tier4_enabled",
+      "label": "Ativar",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "tier4_title",
+      "label": "Título",
+      "default": "8 Kits"
+    },
+    {
+      "type": "image_picker",
+      "id": "tier4_image",
+      "label": "Imagem (opcional, usa a foto principal do produto se vazio)"
+    },
+    {
+      "type": "range",
+      "id": "tier4_quantity",
+      "label": "Quantidade",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "tier4_discount",
+      "label": "Desconto %",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "%",
+      "default": 20
+    },
+    {
+      "type": "text",
+      "id": "tier4_badge1",
+      "label": "Badge 1",
+      "default": "Menor preço"
+    },
+    {
+      "type": "text",
+      "id": "tier4_badge2",
+      "label": "Badge 2",
+      "default": "Frete grátis"
+    },
+    {
+      "type": "text",
+      "id": "tier4_message",
+      "label": "Mensagem extra",
+      "default": "Frete grátis + brinde surpresa"
+    },
+    {
+      "type": "header",
+      "content": "Depoimentos (carrossel de fotos)"
+    },
+    {
+      "type": "text",
+      "id": "depoimentos_heading",
+      "label": "Título",
+      "default": "O que dizem nossos clientes"
+    },
+    {
+      "type": "text",
+      "id": "depoimentos_subheading",
+      "label": "Subtítulo",
+      "default": "Histórias reais de quem já eliminou os parasitas com a VermeFree."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "component",
+      "name": "Componente do protocolo",
+      "settings": [
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Nome do componente",
+          "default": "Tintura Antiparasitária"
+        },
+        {
+          "type": "text",
+          "id": "spec",
+          "label": "Especificação (volume/dosagem)",
+          "default": "150ml · 5 ervas em sinergia"
+        }
+      ]
+    },
+    {
+      "type": "depoimento",
+      "name": "Depoimento (foto)",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "photo",
+          "label": "Foto do cliente"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Nome (opcional)"
+        },
+        {
+          "type": "textarea",
+          "id": "quote",
+          "label": "Frase (opcional)"
+        }
+      ]
+    },
+    {
+      "type": "stories",
+      "name": "Stories em vídeo",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Régua de círculos estilo Stories, dentro da coluna de informações. Cada destaque é um vídeo vertical que toca sozinho, mudo, só enquanto está visível. Ao tocar, abre em tela cheia com o cartão de compra deste produto."
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Título da régua (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "only_handles",
+          "label": "Mostrar só nestes produtos",
+          "info": "Handles separados por vírgula. Vazio = todos os produtos que usam este template."
+        },
+        {
+          "type": "text",
+          "id": "exclude_handles",
+          "label": "Não mostrar nestes produtos",
+          "info": "Handles separados por vírgula."
+        },
+        {
+          "type": "header",
+          "content": "Cartão de compra dentro da tela cheia"
+        },
+        {
+          "type": "text",
+          "id": "eyebrow",
+          "label": "Linha de cima",
+          "info": "Ex.: MAIS VENDIDO. Vazio esconde."
+        },
+        {
+          "type": "text",
+          "id": "offer",
+          "label": "Linha de oferta",
+          "info": "Vazio mostra o preço do produto."
+        },
+        {
+          "type": "text",
+          "id": "badge",
+          "label": "Selo do canto",
+          "info": "Ex.: NOVO. Vazio esconde."
+        },
+        {
+          "type": "text",
+          "id": "cta_label",
+          "label": "Texto do botão",
+          "default": "Adicionar ao carrinho",
+          "info": "Produto com mais de uma opção mostra 'Escolher opção' e fecha o story."
+        },
+        {
+          "type": "header",
+          "content": "Destaque 1"
+        },
+        {
+          "type": "video",
+          "id": "story1_video",
+          "label": "Vídeo 1"
+        },
+        {
+          "type": "image_picker",
+          "id": "story1_cover",
+          "label": "Capa 1 (opcional)",
+          "info": "Sem capa, o próprio vídeo mostra um quadro real."
+        },
+        {
+          "type": "text",
+          "id": "story1_label",
+          "label": "Legenda 1"
+        },
+        {
+          "type": "header",
+          "content": "Destaque 2"
+        },
+        {
+          "type": "video",
+          "id": "story2_video",
+          "label": "Vídeo 2"
+        },
+        {
+          "type": "image_picker",
+          "id": "story2_cover",
+          "label": "Capa 2 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story2_label",
+          "label": "Legenda 2"
+        },
+        {
+          "type": "header",
+          "content": "Destaque 3"
+        },
+        {
+          "type": "video",
+          "id": "story3_video",
+          "label": "Vídeo 3"
+        },
+        {
+          "type": "image_picker",
+          "id": "story3_cover",
+          "label": "Capa 3 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story3_label",
+          "label": "Legenda 3"
+        },
+        {
+          "type": "header",
+          "content": "Destaque 4"
+        },
+        {
+          "type": "video",
+          "id": "story4_video",
+          "label": "Vídeo 4"
+        },
+        {
+          "type": "image_picker",
+          "id": "story4_cover",
+          "label": "Capa 4 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story4_label",
+          "label": "Legenda 4"
+        },
+        {
+          "type": "header",
+          "content": "Destaque 5"
+        },
+        {
+          "type": "video",
+          "id": "story5_video",
+          "label": "Vídeo 5"
+        },
+        {
+          "type": "image_picker",
+          "id": "story5_cover",
+          "label": "Capa 5 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story5_label",
+          "label": "Legenda 5"
+        },
+        {
+          "type": "header",
+          "content": "Destaque 6"
+        },
+        {
+          "type": "video",
+          "id": "story6_video",
+          "label": "Vídeo 6"
+        },
+        {
+          "type": "image_picker",
+          "id": "story6_cover",
+          "label": "Capa 6 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story6_label",
+          "label": "Legenda 6"
+        },
+        {
+          "type": "header",
+          "content": "Destaque 7"
+        },
+        {
+          "type": "video",
+          "id": "story7_video",
+          "label": "Vídeo 7"
+        },
+        {
+          "type": "image_picker",
+          "id": "story7_cover",
+          "label": "Capa 7 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story7_label",
+          "label": "Legenda 7"
+        },
+        {
+          "type": "header",
+          "content": "Destaque 8"
+        },
+        {
+          "type": "video",
+          "id": "story8_video",
+          "label": "Vídeo 8"
+        },
+        {
+          "type": "image_picker",
+          "id": "story8_cover",
+          "label": "Capa 8 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story8_label",
+          "label": "Legenda 8"
+        },
+        {
+          "type": "video",
+          "id": "story9_video",
+          "label": "Vídeo 9"
+        },
+        {
+          "type": "image_picker",
+          "id": "story9_cover",
+          "label": "Capa 9 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story9_label",
+          "label": "Legenda 9"
+        },
+        {
+          "type": "video",
+          "id": "story10_video",
+          "label": "Vídeo 10"
+        },
+        {
+          "type": "image_picker",
+          "id": "story10_cover",
+          "label": "Capa 10 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story10_label",
+          "label": "Legenda 10"
+        },
+        {
+          "type": "video",
+          "id": "story11_video",
+          "label": "Vídeo 11"
+        },
+        {
+          "type": "image_picker",
+          "id": "story11_cover",
+          "label": "Capa 11 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story11_label",
+          "label": "Legenda 11"
+        },
+        {
+          "type": "video",
+          "id": "story12_video",
+          "label": "Vídeo 12"
+        },
+        {
+          "type": "image_picker",
+          "id": "story12_cover",
+          "label": "Capa 12 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story12_label",
+          "label": "Legenda 12"
+        },
+        {
+          "type": "video",
+          "id": "story13_video",
+          "label": "Vídeo 13"
+        },
+        {
+          "type": "image_picker",
+          "id": "story13_cover",
+          "label": "Capa 13 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story13_label",
+          "label": "Legenda 13"
+        },
+        {
+          "type": "video",
+          "id": "story14_video",
+          "label": "Vídeo 14"
+        },
+        {
+          "type": "image_picker",
+          "id": "story14_cover",
+          "label": "Capa 14 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story14_label",
+          "label": "Legenda 14"
+        },
+        {
+          "type": "video",
+          "id": "story15_video",
+          "label": "Vídeo 15"
+        },
+        {
+          "type": "image_picker",
+          "id": "story15_cover",
+          "label": "Capa 15 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story15_label",
+          "label": "Legenda 15"
+        },
+        {
+          "type": "video",
+          "id": "story16_video",
+          "label": "Vídeo 16"
+        },
+        {
+          "type": "image_picker",
+          "id": "story16_cover",
+          "label": "Capa 16 (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "story16_label",
+          "label": "Legenda 16"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 20,
+  "presets": [
+    {
+      "name": "VF PDP Main",
+      "blocks": [
+        {
+          "type": "component",
+          "settings": {
+            "name": "Tintura Antiparasitária",
+            "spec": "150ml · 5 ervas em sinergia"
+          }
+        },
+        {
+          "type": "component",
+          "settings": {
+            "name": "Cápsula Óleo de Orégano",
+            "spec": "200mg · 70% carvacrol"
+          }
+        },
+        {
+          "type": "component",
+          "settings": {
+            "name": "Cápsula Ornitina",
+            "spec": "550mg · apoio hepático"
+          }
+        },
+        {
+          "type": "component",
+          "settings": {
+            "name": "Cápsula Silimarina",
+            "spec": "200mg · cardo mariano"
+          }
+        }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  }
+}
+{% endschema %}
+

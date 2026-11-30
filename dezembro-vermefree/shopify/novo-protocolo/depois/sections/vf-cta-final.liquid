@@ -1,0 +1,381 @@
+{%- comment -%}
+  VermeFree — CTA Final
+  Faixa final full-width com headline gigante + botao.
+  Imagem de fundo opcional.
+{%- endcomment -%}
+
+{%- if section.settings.layout == 'home' -%}
+  {%- comment -%}
+    Variante da Home: bloco verde-escuro com efeito vidro (mesma linguagem da seção do App),
+    prazo do próximo ciclo da lua nova ([data-vf-moon-line], script do banner) e captura de e-mail
+    (cliente Shopify com tags newsletter,home-cta). Com blocos "Protocolo", a pessoa escolhe o
+    protocolo ali mesmo e o botão põe 1 no carrinho (/cart/add.js) e abre o carrinho, como o montador.
+    Sem blocos, o botão é um link (button_link ou o produto).
+  {%- endcomment -%}
+  {%- liquid
+    assign p = section.settings.product
+    assign url = section.settings.button_link | default: p.url | default: '#vf-protocolos'
+  -%}
+  <section class="vf-ctah" aria-labelledby="vf-cta-heading">
+    <div class="vf-ctah__wrap">
+      <div class="vf-ctah__glass">
+        {%- if section.settings.heading != blank -%}<h2 id="vf-cta-heading" class="vf-ctah__h">{{ section.settings.heading }}</h2>{%- endif -%}
+        {%- if section.settings.deadline_fallback != blank -%}
+          <p class="vf-ctah__deadline"><span aria-hidden="true">🌙</span> <b data-vf-moon-line data-tpl="{{ section.settings.deadline_tpl | escape }}">{{ section.settings.deadline_fallback }}</b></p>
+        {%- endif -%}
+        {%- if section.blocks.size > 0 -%}
+          <div class="vf-ctah__pick" role="radiogroup" aria-label="Escolha o protocolo" data-vf-ctah data-add="{{ routes.cart_add_url }}" data-cart="{{ routes.cart_url }}" data-tpl="{{ section.settings.add_tpl | escape }}">
+            {%- assign primeiro = true -%}
+            {%- for block in section.blocks -%}
+              {%- assign kp = block.settings.product -%}
+              {%- if kp == blank -%}{%- continue -%}{%- endif -%}
+              {%- assign kv = kp.selected_or_first_available_variant -%}
+              {%- assign kn = block.settings.name | default: kp.title -%}
+              {%- assign kpct = block.settings.discount_pct | default: 0 -%}
+              {%- assign kpreco = 100 | minus: kpct | times: kv.price | divided_by: 100 -%}
+              {%- assign klist = 0 -%}{%- if kpct == 0 and kv.compare_at_price > kv.price -%}{%- assign klist = kv.compare_at_price -%}{%- endif -%}
+              <button type="button" role="radio" class="vf-ctah__pk{% if primeiro %} is-on{% endif %}" aria-checked="{% if primeiro %}true{% else %}false{% endif %}" data-id="{{ kv.id }}" data-price="{{ kpreco }}" data-list="{{ klist }}" data-name="{{ kn | escape }}"{% unless kv.available %} disabled{% endunless %} {{ block.shopify_attributes }}>
+                {%- if block.settings.image != blank -%}
+                  {{ block.settings.image | image_url: width: 240 | image_tag: widths: '120, 240', sizes: '96px', alt: '', loading: 'lazy', class: 'vf-ctah__pkimg' }}
+                {%- elsif kp.featured_image != blank -%}
+                  {{ kp.featured_image | image_url: width: 240 | image_tag: widths: '120, 240', sizes: '96px', alt: '', loading: 'lazy', class: 'vf-ctah__pkimg' }}
+                {%- endif -%}
+                <b>{{ kn }}</b>
+                <small>3x {{ kpreco | divided_by: 3 | money }}</small>
+              </button>
+              {%- assign primeiro = false -%}
+            {%- endfor -%}
+          </div>
+          <p class="vf-ctah__price" data-vf-ctah-price aria-live="polite"></p>
+          <button type="button" class="vf-ctah__btn" data-vf-ctah-add>{{ section.settings.button_label }} <span aria-hidden="true">→</span></button>
+          <p class="vf-ctah__err2" data-vf-ctah-err hidden>Não conseguimos adicionar agora. Tente de novo.</p>
+          {%- if section.settings.more_label != blank -%}<a class="vf-ctah__more" href="{{ url }}">{{ section.settings.more_label }}</a>{%- endif -%}
+        {%- elsif section.settings.button_label != blank -%}
+          <a class="vf-ctah__btn" href="{{ url }}">{{ section.settings.button_label }} <span aria-hidden="true">→</span></a>
+        {%- endif -%}
+        {%- if section.settings.subheading != blank -%}<p class="vf-ctah__trust">{{ section.settings.subheading }}</p>{%- endif -%}
+      </div>
+
+      {%- if section.settings.capture_text != blank -%}
+        <div class="vf-ctah__cap">
+          {%- form 'customer', id: 'vf-ctah-form', class: 'vf-ctah__form' -%}
+            <input type="hidden" name="contact[tags]" value="{{ section.settings.capture_tags | escape }}">
+            {%- if form.posted_successfully? -%}
+              <p class="vf-ctah__ok" role="status">{{ section.settings.capture_success }}</p>
+            {%- else -%}
+              <label class="vf-ctah__lbl" for="vf-ctah-email">{{ section.settings.capture_text }}</label>
+              <div class="vf-ctah__row">
+                <input id="vf-ctah-email" class="vf-ctah__in" type="email" name="contact[email]" required autocomplete="email" placeholder="Seu melhor e-mail" aria-label="E-mail">
+                <button type="submit" class="vf-ctah__send">{{ section.settings.capture_button }}</button>
+              </div>
+              {%- if form.errors -%}<p class="vf-ctah__err" role="alert">Confira o e-mail e tente de novo.</p>{%- endif -%}
+            {%- endif -%}
+          {%- endform -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </section>
+  {%- if section.blocks.size > 0 -%}
+  <script>
+    (function () {
+      var root = document.currentScript.previousElementSibling;
+      root = root && root.querySelector('[data-vf-ctah]');
+      if (!root || root.hasAttribute('data-ok')) return;
+      root.setAttribute('data-ok', '');
+      var box = root.parentNode, pks = [].slice.call(root.querySelectorAll('.vf-ctah__pk'));
+      var btn = box.querySelector('[data-vf-ctah-add]'), price = box.querySelector('[data-vf-ctah-price]'), err = box.querySelector('[data-vf-ctah-err]');
+      var tpl = root.getAttribute('data-tpl') || '';
+      var money = function (c) { return 'R$ ' + (c / 100).toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
+      function sel() { return pks.filter(function (b) { return b.classList.contains('is-on'); })[0]; }
+      function pintar() {
+        var s = sel(); if (!s) return;
+        var c = parseInt(s.getAttribute('data-price'), 10), l = parseInt(s.getAttribute('data-list'), 10) || 0;
+        price.innerHTML = (l > c ? '<s>de ' + money(l) + '</s> ' : '') + '<b>3x ' + money(Math.floor(c / 3)) + '</b> sem juros · ou ' + money(c) + ' à vista';
+        if (tpl) btn.firstChild.nodeValue = tpl.replace('{nome}', s.getAttribute('data-name')) + ' ';
+      }
+      function escolher(b) {
+        pks.forEach(function (x) { var on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-checked', on ? 'true' : 'false'); x.tabIndex = on ? 0 : -1; });
+        pintar();
+      }
+      pks.forEach(function (b, i) {
+        b.tabIndex = b.classList.contains('is-on') ? 0 : -1;
+        b.addEventListener('click', function () { escolher(b); });
+        b.addEventListener('keydown', function (e) {
+          var d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+          if (!d) return; e.preventDefault();
+          var n = pks[(i + d + pks.length) % pks.length]; escolher(n); n.focus();
+        });
+      });
+      btn.addEventListener('click', function () {
+        var s = sel(); if (!s) return;
+        btn.disabled = true; btn.classList.add('is-busy'); err.hidden = true;
+        fetch(root.getAttribute('data-add') + '.js', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ items: [{ id: parseInt(s.getAttribute('data-id'), 10), quantity: 1 }] }) })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); window.location.href = root.getAttribute('data-cart'); })
+          .catch(function () { btn.disabled = false; btn.classList.remove('is-busy'); err.hidden = false; });
+      });
+      pintar();
+    })();
+  </script>
+  {%- endif -%}
+  <style>
+    .vf-ctah { position: relative; overflow: hidden; padding: 48px 16px; font-family: Inter, system-ui, sans-serif; color: #fff;
+      background: radial-gradient(120% 80% at 85% 10%, rgba(94, 188, 67, .26) 0%, rgba(94, 188, 67, 0) 60%), #153C2C; }
+    .vf-ctah *, .vf-ctah *::before, .vf-ctah *::after { box-sizing: border-box; }
+    .vf-ctah__wrap { max-width: 760px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .vf-ctah__glass { padding: 28px 20px; border-radius: 18px; text-align: center; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); }
+    .vf-ctah__h { margin: 0; font-family: Caprasimo, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; color: #fff; }
+    .vf-ctah__deadline { margin: 12px 0 0; font-size: 15px; line-height: 1.4; color: rgba(255, 255, 255, .9); }
+    .vf-ctah__deadline b { color: #C0DE96; font-weight: 700; }
+    .vf-ctah__btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; margin: 20px auto 0; padding: 0 30px; max-width: 380px; border-radius: 999px; background: #5EBC43; color: #fff !important; font-weight: 700; font-size: 16px; text-decoration: none; box-shadow: 0 10px 26px rgba(0, 0, 0, .25); transition: transform .2s ease, background .2s ease; }
+    .vf-ctah__btn:hover { background: #52A93A; transform: translateY(-1px); }
+    .vf-ctah__pick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 18px 0 0; }
+    .vf-ctah__pk { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 8px 12px; border-radius: 14px; border: 1.5px solid rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .06); color: #fff; font: inherit; cursor: pointer; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+    .vf-ctah__pk:hover { border-color: rgba(255, 255, 255, .4); }
+    .vf-ctah__pk:focus-visible { outline: 2px solid #C0DE96; outline-offset: 2px; }
+    .vf-ctah__pk[disabled] { opacity: .45; cursor: not-allowed; }
+    .vf-ctah__pkimg { display: block; width: 76px; height: 76px; object-fit: contain; margin-bottom: 2px; }
+    .vf-ctah__pk b { font-size: 14px; font-weight: 800; line-height: 1.2; }
+    .vf-ctah__pk small { font-size: 12px; font-weight: 600; color: #C0DE96; }
+    .vf-ctah__pk.is-on { background: #fff; border-color: #5EBC43; color: #153C2C; box-shadow: 0 8px 20px rgba(0, 0, 0, .2); }
+    .vf-ctah__pk.is-on small { color: #3E8E2E; }
+    .vf-ctah__price { margin: 14px 0 0; min-height: 20px; font-size: 14px; color: rgba(255, 255, 255, .85); }
+    .vf-ctah__price b { color: #fff; font-size: 16px; }
+    .vf-ctah__price s { opacity: .75; margin-right: 2px; }
+    button.vf-ctah__btn { width: 100%; border: 0; font-family: inherit; cursor: pointer; margin-top: 10px; }
+    .vf-ctah__btn.is-busy { opacity: .7; pointer-events: none; }
+    .vf-ctah__err2 { margin: 8px 0 0; font-size: 13px; color: #FFD8D8; }
+    .vf-ctah__more { display: inline-block; margin-top: 12px; font-size: 13.5px; font-weight: 600; color: #C0DE96; text-decoration: underline; text-underline-offset: 3px; }
+    .vf-ctah__trust { margin: 14px 0 0; font-size: 12.5px; line-height: 1.5; color: rgba(255, 255, 255, .72); }
+    .vf-ctah__cap { padding: 18px 20px; border-radius: 18px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); }
+    .vf-ctah__form { margin: 0; }
+    .vf-ctah__lbl { display: block; margin: 0 0 10px; font-size: 14px; font-weight: 600; line-height: 1.4; color: #fff; text-align: center; }
+    .vf-ctah__row { display: flex; gap: 8px; }
+    .vf-ctah__in { flex: 1; min-width: 0; height: 48px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .25); background: rgba(255, 255, 255, .95); color: #153C2C; font: 500 15px Inter, system-ui, sans-serif; }
+    .vf-ctah__send { flex: 0 0 auto; height: 48px; padding: 0 20px; border-radius: 999px; border: 1.5px solid rgba(255, 255, 255, .5); background: transparent; color: #fff; font: 700 15px Inter, system-ui, sans-serif; cursor: pointer; }
+    .vf-ctah__send:hover { border-color: #fff; background: rgba(255, 255, 255, .08); }
+    .vf-ctah__ok { margin: 0; text-align: center; font-size: 15px; font-weight: 600; color: #C0DE96; }
+    .vf-ctah__err { margin: 8px 0 0; text-align: center; font-size: 13px; color: #FFD8D8; }
+    @media (min-width: 990px) {
+      .vf-ctah { padding: 88px 16px; }
+      .vf-ctah__glass { padding: 44px 40px; }
+      .vf-ctah__h { font-size: 44px; }
+      .vf-ctah__deadline { font-size: 17px; }
+      .vf-ctah__pick { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 26px; }
+      .vf-ctah__pkimg { width: 96px; height: 96px; }
+      button.vf-ctah__btn { width: auto; min-width: 380px; }
+      .vf-ctah__cap { display: flex; align-items: center; gap: 18px; padding: 18px 24px; }
+      .vf-ctah__form { display: flex; align-items: center; gap: 18px; width: 100%; }
+      .vf-ctah__lbl { margin: 0; text-align: left; flex: 1; }
+      .vf-ctah__row { flex: 0 0 380px; }
+    }
+  </style>
+{%- else -%}
+<section
+  class="vf-cta{% if section.settings.background_image != blank %} vf-cta--has-image{% endif %}"
+  style="--vf-cta-bg: {{ section.settings.background_color }}; --vf-cta-color: {{ section.settings.text_color }};"
+  aria-labelledby="vf-cta-heading"
+>
+  {%- if section.settings.background_image != blank -%}
+    <img
+      src="{{ section.settings.background_image | image_url: width: 2000 }}"
+      srcset="{{ section.settings.background_image | image_url: width: 1000 }} 1000w, {{ section.settings.background_image | image_url: width: 2000 }} 2000w"
+      sizes="100vw"
+      alt=""
+      class="vf-cta__bg"
+      loading="lazy"
+    >
+    <div class="vf-cta__overlay"></div>
+  {%- endif -%}
+
+  {%- liquid
+    assign cta_link = section.settings.button_link
+    if request.page_type == 'product'
+      assign cta_link = '#vf-comprar'
+    endif
+  -%}
+  <div class="vf-cta__container">
+    {%- if section.settings.heading != blank -%}
+      <h2 id="vf-cta-heading" class="vf-cta__heading">{{ section.settings.heading }}</h2>
+    {%- endif -%}
+    {%- if section.settings.subheading != blank -%}
+      <p class="vf-cta__sub">{{ section.settings.subheading }}</p>
+    {%- endif -%}
+    {%- if section.settings.button_label != blank and cta_link != blank -%}
+      <a
+        href="{{ cta_link }}"
+        class="vf-cta__btn"
+        aria-label="{{ section.settings.button_label | escape }}"
+      >
+        {{ section.settings.button_label }}
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+    {%- endif -%}
+  </div>
+</section>
+{%- endif -%}
+
+{% stylesheet %}
+  .vf-cta {
+    position: relative;
+    background: var(--vf-cta-bg, #5EBC43);
+    color: var(--vf-cta-color, #FFFFFF);
+    padding: clamp(64px, 10vw, 120px) 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow: hidden;
+  }
+
+  .vf-cta__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    z-index: 0;
+  }
+
+  .vf-cta__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+    z-index: 1;
+  }
+
+  .vf-cta__container {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .vf-cta__heading {
+    font-family: 'Caprasimo', Georgia, serif;
+    font-size: clamp(40px, 7vw, 72px);
+    line-height: 1.05;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+
+  .vf-cta__sub {
+    font-size: clamp(15px, 1.6vw, 19px);
+    line-height: 1.5;
+    margin: 0 0 12px 0;
+    max-width: 580px;
+    opacity: 0.95;
+  }
+
+  .vf-cta__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    color: #009933;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 18px 36px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .vf-cta__btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+  }
+  .vf-cta__btn span { transition: transform 0.2s ease; }
+  .vf-cta__btn:hover span { transform: translateX(4px); }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "VF CTA Final",
+  "tag": "section",
+  "class": "vf-cta-section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Visual",
+      "options": [
+        { "value": "classic", "label": "Faixa colorida (padrão)" },
+        { "value": "home", "label": "Home: bloco verde-escuro + captura" }
+      ],
+      "default": "classic"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Titulo",
+      "default": "Desparasite agora."
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subtitulo",
+      "default": "Frete pra todo o Brasil. 3x sem juros ou até 10x no cartão."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Texto do botao",
+      "default": "Garantir meu protocolo"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Link do botao (checkout direto do Protocolo VermeFree)",
+      "info": "Use /products/SLUG-DO-ADULTO ou /cart/VARIANT_ID:1 para ir direto ao checkout"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Cor de fundo",
+      "default": "#5EBC43"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Cor do texto",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Imagem de fundo (opcional)"
+    },
+    { "type": "header", "content": "Visual Home" },
+    { "type": "product", "id": "product", "label": "Produto do botão (se o link estiver vazio)" },
+    { "type": "text", "id": "deadline_tpl", "label": "Prazo do próximo ciclo", "info": "{prazo} = último dia para pedir; {lua} = data da lua nova. Usa as datas do banner.", "default": "Peça até {prazo} para começar no ciclo de {lua}." },
+    { "type": "text", "id": "deadline_fallback", "label": "Texto do prazo sem JavaScript (vazio esconde)", "default": "Comece no próximo ciclo da lua nova." },
+    { "type": "text", "id": "capture_text", "label": "Captura de e-mail: chamada (vazio esconde)", "default": "Ainda não vai comprar? Receba o lembrete da próxima lua nova." },
+    { "type": "text", "id": "capture_button", "label": "Captura: botão", "default": "Me avisar" },
+    { "type": "text", "id": "capture_tags", "label": "Captura: tags do cliente", "default": "newsletter,home-cta" },
+    { "type": "text", "id": "capture_success", "label": "Captura: mensagem de sucesso", "default": "Pronto! Você vai receber o lembrete da próxima lua nova." },
+    { "type": "header", "content": "Home: escolher e comprar", "info": "Com protocolos adicionados (blocos), a pessoa escolhe aqui e o botão põe no carrinho." },
+    { "type": "text", "id": "add_tpl", "label": "Texto do botão com o escolhido", "default": "Adicionar {nome}", "info": "{nome} = nome do protocolo escolhido." },
+    { "type": "text", "id": "more_label", "label": "Link para montar com mais de um (vazio esconde)", "default": "Quer mais de um? Monte o protocolo da casa" }
+  ],
+  "blocks": [
+    {
+      "type": "kit",
+      "name": "Protocolo",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Produto" },
+        { "type": "text", "id": "name", "label": "Nome curto", "info": "Ex.: Protocolo VermeFree, Kids 2 a 4." },
+        { "type": "image_picker", "id": "image", "label": "Foto (sem fundo)" },
+        { "type": "range", "id": "discount_pct", "label": "Desconto automático do produto (%)", "min": 0, "max": 50, "step": 1, "default": 0, "info": "Só se existir na loja (ex.: Kit Família 15%). O preço mostrado já sai com ele." }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [
+    { "name": "VF CTA Final" }
+  ]
+}
+{% endschema %}

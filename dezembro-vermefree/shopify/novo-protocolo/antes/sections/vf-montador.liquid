@@ -1,0 +1,423 @@
+{%- comment -%}
+  vf-montador — "Monte o protocolo da sua casa": cada protocolo numa linha com − / + e preço com foco na parcela
+  (3x sem juros), preço cheio riscado e % OFF. Resumo com total, escada de benefícios (App · frete grátis · Manual,
+  igual ao quiz do carrinho), prazo da próxima lua nova (datas do banner), dica do kit e um botão que coloca tudo
+  no carrinho de uma vez (/cart/add.js). Uma barra fixa embaixo aparece quando a pessoa passa da seção.
+  Foto, nome e o botão "Conhecer o protocolo" levam à página de vendas de cada produto; tocar no resto da linha escolhe 1.
+  Preço riscado: só quando o produto tem desconto automático na loja (discount_pct, ex.: FAMILIA20 no Kit Família).
+  Faixas por quantidade (tiers) e discount_pct: só use se o desconto existir de verdade na loja. As faixas valem só para os kits sem desconto próprio.
+  É a âncora #vf-protocolos dos botões da Home.
+{%- endcomment -%}
+{%- liquid
+  assign more_label = section.settings.more_label
+  if more_label == blank or more_label == 'ver detalhes'
+    assign more_label = 'Conhecer o protocolo'
+  endif
+-%}
+<section class="vfx vf-mt" id="vf-protocolos" aria-labelledby="vf-mt-h-{{ section.id }}" data-vf-mt data-ship="{{ section.settings.ship_threshold | times: 100 }}" data-tiers="{{ section.settings.tiers | escape }}" data-cart="{{ routes.cart_url }}" data-add="{{ routes.cart_add_url }}" data-one="{{ section.settings.button_one | escape }}" data-many="{{ section.settings.button_many | escape }}" data-gift="{{ section.settings.gift_qty }}" data-moon="{{ section.settings.moon_tpl | escape }}">
+  <div class="vfx__wrap">
+    <header class="vfx__head">
+      {%- if section.settings.eyebrow != blank -%}<p class="vfx__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 id="vf-mt-h-{{ section.id }}" class="vfx__h2">{{ section.settings.heading }}</h2>
+      {%- if section.settings.text != blank -%}<p class="vf-mt__sub">{{ section.settings.text }}</p>{%- endif -%}
+    </header>
+
+    <div class="vf-mt__grid">
+      <ul class="vf-mt__list">
+        {%- for block in section.blocks -%}
+          {%- assign product = block.settings.product -%}
+          {%- if product == blank -%}{%- continue -%}{%- endif -%}
+          {%- assign v = product.selected_or_first_available_variant -%}
+          {%- liquid
+            assign sep_total = 0
+            assign combo = ''
+            if block.settings.save_items != blank
+              assign pairs = block.settings.save_items | split: ','
+              for pr in pairs
+                assign pp = pr | split: ':'
+                assign ph = pp[0] | strip
+                assign pq = pp[1] | default: 1 | plus: 0
+                if all_products[ph] != blank
+                  assign sep_total = all_products[ph].price | times: pq | plus: sep_total
+                endif
+              endfor
+              assign combo = block.settings.save_items | remove: ' '
+            endif
+            assign pct = block.settings.discount_pct | default: 0
+            assign fp = 100 | minus: pct | times: v.price | divided_by: 100
+            assign listp = fp
+            if pct > 0
+              assign listp = v.price
+            elsif v.compare_at_price > v.price
+              assign listp = v.compare_at_price
+            endif
+            assign off = listp | minus: fp | times: 100 | divided_by: listp
+            assign save = sep_total | minus: fp
+            assign parcela = fp | divided_by: 3
+          -%}
+          <li class="vf-mt__row{% if block.settings.qty > 0 %} is-on{% endif %}" data-vf-mt-row data-id="{{ v.id }}" data-handle="{{ product.handle }}" data-price="{{ fp }}" data-list="{{ listp }}" data-name="{{ block.settings.name | escape }}"{% if combo != blank %} data-combo="{{ combo }}"{% endif %} {{ block.shopify_attributes }}>
+            <a class="vf-mt__im" href="{{ product.url }}" tabindex="-1" aria-hidden="true">
+              {%- if block.settings.badge != blank -%}<span class="vf-mt__tag">{{ block.settings.badge }}</span>{%- endif -%}
+              {%- if block.settings.image != blank -%}
+                {{ block.settings.image | image_url: width: 480 | image_tag: widths: '240, 480', sizes: '(min-width: 990px) 190px, 124px', alt: '', loading: 'lazy' }}
+              {%- elsif product.featured_image != blank -%}
+                {{ product.featured_image | image_url: width: 480 | image_tag: widths: '240, 480', sizes: '190px', alt: '', loading: 'lazy' }}
+              {%- endif -%}
+            </a>
+            <div class="vf-mt__info">
+              {%- if block.settings.age != blank -%}<p class="vf-mt__age">{{ block.settings.age }}</p>{%- endif -%}
+              <h3 class="vf-mt__n"><a href="{{ product.url }}">{{ block.settings.name }}<span aria-hidden="true">›</span></a></h3>
+              {%- if block.settings.text != blank -%}<p class="vf-mt__t">{{ block.settings.text }}</p>{%- endif -%}
+              <div class="vf-mt__pr">
+                {%- if listp > fp -%}<p class="vf-mt__was"><s>{{ listp | money }}</s> <i>-{{ off }}%</i></p>{%- endif -%}
+                <p class="vf-mt__3x"><small>3x</small> {{ parcela | money }}</p>
+                <p class="vf-mt__pix"><span>sem juros</span> · ou <b>{{ fp | money }}</b> à vista</p>
+                {%- if save > 0 -%}<p class="vf-mt__save">✓ {{ save | money }} mais barato que separado</p>{%- endif -%}
+              </div>
+            </div>
+            <a class="vf-mt__more" href="{{ product.url }}">{{ more_label }}<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            {%- if v.available -%}
+              <div class="vf-mt__q" role="group" aria-label="Quantidade de {{ block.settings.name | escape }}">
+                <button type="button" data-vf-mt-step="-1" aria-label="Menos {{ block.settings.name | escape }}">−</button>
+                <output data-vf-mt-qty aria-live="polite">{{ block.settings.qty }}</output>
+                <button type="button" data-vf-mt-step="1" aria-label="Mais {{ block.settings.name | escape }}">+</button>
+              </div>
+            {%- else -%}
+              <p class="vf-mt__off">Esgotado</p>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+
+      <div class="vf-mt__sum">
+        <ol class="vf-mt__lad" aria-label="Benefícios do pedido">
+          <li data-vf-mt-lad="1"><span>📱</span><b>{{ section.settings.lad_1 }}</b><small>1 kit</small></li>
+          <li data-vf-mt-lad="ship"><span>🚚</span><b>{{ section.settings.lad_2 }}</b><small>acima de R$ {{ section.settings.ship_threshold }}</small></li>
+          <li data-vf-mt-lad="gift"><span>📘</span><b>{{ section.settings.lad_3 }}</b><small>{{ section.settings.gift_qty }} kits</small></li>
+        </ol>
+        <p class="vf-mt__next" data-vf-mt-next></p>
+        <div class="vf-mt__tiers" data-vf-mt-tiers hidden></div>
+        <div class="vf-mt__tot">
+          <p class="vf-mt__tl"><span data-vf-mt-count>—</span><s data-vf-mt-was></s></p>
+          <p class="vf-mt__big"><small>3x</small> <b data-vf-mt-3x>—</b> <span>sem juros</span></p>
+          <p class="vf-mt__pixt" data-vf-mt-pix></p>
+        </div>
+        <p class="vf-mt__tip" data-vf-mt-tip hidden></p>
+        <button type="button" class="vf-mt__btn" data-vf-mt-add>{{ section.settings.button_one }}</button>
+        <p class="vf-mt__err" data-vf-mt-err hidden>Não deu para adicionar agora. Tente de novo.</p>
+        <p class="vf-mt__moon" data-vf-mt-moon hidden></p>
+        {%- if section.settings.note != blank -%}<p class="vf-mt__note">{{ section.settings.note }}</p>{%- endif -%}
+      </div>
+    </div>
+  </div>
+
+  <div class="vf-mt__bar" data-vf-mt-sticky aria-hidden="true">
+    <div class="vf-mt__bar-in">
+      <p><small data-vf-mt-bcount></small><b data-vf-mt-b3x></b></p>
+      <button type="button" data-vf-mt-add tabindex="-1">{{ section.settings.bar_label }}</button>
+    </div>
+  </div>
+</section>
+{% render 'vf-home-ds' %}
+
+<script>
+  (function () {
+    var root = document.currentScript.previousElementSibling;
+    while (root && !root.hasAttribute('data-vf-mt')) root = root.previousElementSibling;
+    if (!root) return;
+    var rows = [].slice.call(root.querySelectorAll('[data-vf-mt-row]'));
+    var ship = parseInt(root.getAttribute('data-ship'), 10) || 0;
+    var gift = parseInt(root.getAttribute('data-gift'), 10) || 0;
+    var tiers = (root.getAttribute('data-tiers') || '').split(',').map(function (t) { var p = t.split(':'); return { q: parseInt(p[0], 10), pct: parseFloat(p[1]) }; }).filter(function (t) { return t.q > 0 && t.pct > 0; }).sort(function (a, b) { return a.q - b.q; });
+    var $ = function (s) { return root.querySelector(s); };
+    var money = function (c) { return 'R$ ' + (c / 100).toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
+    var qty = function (r) { var o = r.querySelector('[data-vf-mt-qty]'); return o ? parseInt(o.textContent, 10) || 0 : 0; };
+    var setQty = function (r, n) { var o = r.querySelector('[data-vf-mt-qty]'); if (!o) return; n = Math.max(0, Math.min(10, n)); o.textContent = n; r.classList.toggle('is-on', n > 0); };
+    var byHandle = function (h) { for (var i = 0; i < rows.length; i++) if (rows[i].getAttribute('data-handle') === h) return rows[i]; return null; };
+    var num = function (r, a) { return parseInt(r.getAttribute(a), 10) || 0; };
+    if (tiers.length) {
+      var tb = $('[data-vf-mt-tiers]');
+      tb.innerHTML = tiers.map(function (t) { return '<span data-q="' + t.q + '">' + t.q + '+ · ' + t.pct + '%</span>'; }).join('');
+      tb.hidden = false;
+    }
+    /* Prazo da próxima lua nova: mesmas datas e regra do banner ([data-vf-moon-line][data-dates]). */
+    (function moon() {
+      var tpl = root.getAttribute('data-moon'), src = document.querySelector('[data-vf-moon-line][data-dates]');
+      if (!tpl || !src) return;
+      var lead = parseInt(src.getAttribute('data-lead'), 10); if (isNaN(lead)) lead = 12;
+      var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+      var fmt = function (d) { return ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2); };
+      var next = null;
+      src.getAttribute('data-dates').split(/[\s,]+/).filter(Boolean).map(function (x) {
+        var p = x.split('|'), l = p[0].split('-'), q = (p[1] || p[0]).split('-');
+        var lua = new Date(+l[0], +l[1] - 1, +l[2]), prazo = new Date(+q[0], +q[1] - 1, +q[2]); prazo.setDate(prazo.getDate() - lead);
+        return { lua: lua, prazo: prazo };
+      }).filter(function (c) { return !isNaN(c.lua) && !isNaN(c.prazo); }).sort(function (a, b) { return a.lua - b.lua; })
+        .some(function (c) { if (c.prazo >= hoje) { next = c; return true; } return false; });
+      if (!next) return;
+      var el = $('[data-vf-mt-moon]');
+      el.innerHTML = tpl.replace('{prazo}', '<b>' + fmt(next.prazo) + '</b>').replace('{lua}', '<b>' + fmt(next.lua) + '</b>');
+      el.hidden = false;
+    })();
+    /* Faixas por quantidade valem só para os protocolos sem desconto próprio (o Kit Família já tem o dele),
+       como o desconto automático da loja. A melhor faixa vale; não acumula. */
+    var semDesc = function (r) { return num(r, 'data-list') <= num(r, 'data-price'); };
+    function faixa(q) {
+      var tn = 0; rows.forEach(function (r) { if (semDesc(r)) tn += q(r); });
+      var f = { q: 0, pct: 0 }; tiers.forEach(function (t) { if (tn >= t.q) f = t; }); return f;
+    }
+    function total(q) {
+      var pct = faixa(q).pct, sub = 0;
+      rows.forEach(function (r) { var v = q(r) * num(r, 'data-price'); sub += semDesc(r) ? Math.round(v * (1 - pct / 100)) : v; });
+      return sub;
+    }
+    function swapTip() {
+      for (var i = 0; i < rows.length; i++) {
+        var combo = rows[i].getAttribute('data-combo'); if (!combo) continue;
+        var need = combo.split(',').map(function (x) { var p = x.split(':'); return { r: byHandle(p[0]), n: parseInt(p[1] || 1, 10) }; });
+        if (!need.every(function (x) { return x.r && qty(x.r) >= x.n; })) continue;
+        var antes = total(function (r) { return qty(r); });
+        var depois = total(function (r) { var q = qty(r); need.forEach(function (x) { if (x.r === r) q -= x.n; }); if (r === rows[i]) q += 1; return q; });
+        var diff = antes - depois;
+        if (diff > 0) return { kit: rows[i], need: need, diff: diff };
+      }
+      return null;
+    }
+    var state = { n: 0 };
+    function update() {
+      var n = 0, list = 0;
+      rows.forEach(function (r) { var q = qty(r); n += q; list += q * num(r, 'data-list'); });
+      var act = faixa(function (r) { return qty(r); }).q;
+      var tot = total(function (r) { return qty(r); });
+      state.n = n;
+      root.querySelectorAll('[data-vf-mt-tiers] span').forEach(function (s) { s.classList.toggle('is-on', parseInt(s.getAttribute('data-q'), 10) === act); });
+      var label = n === 0 ? 'Nenhum protocolo escolhido' : n + (n === 1 ? ' protocolo' : ' protocolos');
+      $('[data-vf-mt-count]').textContent = label;
+      $('[data-vf-mt-was]').textContent = list > tot ? money(list) : '';
+      $('[data-vf-mt-3x]').textContent = money(Math.floor(tot / 3));
+      var econ = list - tot;
+      $('[data-vf-mt-pix]').innerHTML = n === 0 ? 'Escolha acima quantos de cada' : 'ou <b>' + money(tot) + '</b> à vista' + (econ > 0 ? ' · <em>você economiza ' + money(econ) + '</em>' : '');
+      var shipOk = ship > 0 && tot >= ship, giftOk = gift > 0 && n >= gift;
+      root.querySelector('[data-vf-mt-lad="1"]').classList.toggle('is-on', n >= 1);
+      root.querySelector('[data-vf-mt-lad="ship"]').classList.toggle('is-on', shipOk);
+      root.querySelector('[data-vf-mt-lad="gift"]').classList.toggle('is-on', giftOk);
+      var nx = $('[data-vf-mt-next]');
+      if (n === 0) nx.innerHTML = 'Todo protocolo vem com o App.';
+      else if (ship > 0 && !shipOk) nx.innerHTML = 'Faltam <b>' + money(ship - tot) + '</b> para o <b>frete grátis</b>';
+      else if (gift > 0 && !giftOk) nx.innerHTML = '🚚 Frete grátis liberado · mais <b>' + (gift - n) + (gift - n === 1 ? ' kit' : ' kits') + '</b> e ganhe o <b>Manual</b>';
+      else nx.innerHTML = '🎉 <b>App, frete grátis e Manual</b> liberados';
+      var tip = $('[data-vf-mt-tip]'), s = swapTip();
+      if (s) { tip.innerHTML = '💡 Com essa combinação, o <b>' + s.kit.getAttribute('data-name') + '</b> sai <b>' + money(s.diff) + '</b> mais barato. <button type="button" data-vf-mt-swap>Trocar pelo kit</button>'; tip.hidden = false; tip._swap = s; }
+      else { tip.hidden = true; tip._swap = null; }
+      var btnTxt = n <= 1 ? root.getAttribute('data-one') : root.getAttribute('data-many').replace('{n}', n);
+      root.querySelectorAll('[data-vf-mt-add]').forEach(function (b, i) { b.disabled = n === 0; if (i === 0) b.innerHTML = btnTxt + ' <span aria-hidden="true">→</span>'; });
+      $('[data-vf-mt-bcount]').textContent = n === 0 ? '' : label + ' · ' + money(tot) + ' à vista';
+      $('[data-vf-mt-b3x]').textContent = n === 0 ? '' : '3x ' + money(Math.floor(tot / 3)) + ' sem juros';
+      sticky();
+    }
+    /* Barra fixa: aparece quando a pessoa já passou da seção e tem algo escolhido. */
+    var bar = $('[data-vf-mt-sticky]');
+    function sticky() {
+      var r = root.querySelector('.vf-mt__grid').getBoundingClientRect();
+      var on = state.n > 0 && r.bottom < 0;
+      bar.classList.toggle('is-on', on);
+      document.body.classList.toggle('vf-mt-bar-on', on);
+    }
+    window.addEventListener('scroll', sticky, { passive: true });
+    root.addEventListener('click', function (e) {
+      var st = e.target.closest('[data-vf-mt-step]');
+      if (st) { var r = st.closest('[data-vf-mt-row]'); setQty(r, qty(r) + parseInt(st.getAttribute('data-vf-mt-step'), 10)); update(); return; }
+      if (e.target.closest('[data-vf-mt-swap]')) {
+        var s = $('[data-vf-mt-tip]')._swap; if (!s) return;
+        s.need.forEach(function (x) { setQty(x.r, qty(x.r) - x.n); }); setQty(s.kit, qty(s.kit) + 1); update(); return;
+      }
+      var add = e.target.closest('[data-vf-mt-add]');
+      if (add) {
+        var items = rows.filter(function (r) { return qty(r) > 0; }).map(function (r) { return { id: num(r, 'data-id'), quantity: qty(r) }; });
+        if (!items.length) return;
+        root.querySelectorAll('[data-vf-mt-add]').forEach(function (b) { b.disabled = true; b.classList.add('is-busy'); });
+        $('[data-vf-mt-err]').hidden = true;
+        fetch(root.getAttribute('data-add') + '.js', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ items: items }) })
+          .then(function (res) { if (!res.ok) throw new Error(res.status); window.location.href = root.getAttribute('data-cart'); })
+          .catch(function () { root.querySelectorAll('[data-vf-mt-add]').forEach(function (b) { b.disabled = false; b.classList.remove('is-busy'); }); $('[data-vf-mt-err]').hidden = false; });
+        return;
+      }
+      /* Tocar na linha (fora dos botões e links) escolhe 1 se ainda estiver em 0. */
+      var row = e.target.closest('[data-vf-mt-row]');
+      if (row && !e.target.closest('a, button') && qty(row) === 0) { setQty(row, 1); update(); }
+    });
+    update();
+  })();
+</script>
+
+{% stylesheet %}
+  .vf-mt { background: #fff; scroll-margin-top: 70px; }
+  .vf-mt .vfx__head { margin-bottom: 20px; }
+  .vf-mt__sub { margin: 10px auto 0; max-width: 540px; font-size: 15px; line-height: 1.5; color: #4F6357; }
+  .vf-mt__grid { max-width: 720px; margin: 0 auto; border: 1px solid #E3EBDD; border-radius: 22px; overflow: hidden; box-shadow: 0 14px 34px rgba(19, 74, 24, .1); background: #fff; }
+  .vf-mt__list { list-style: none; margin: 0; padding: 0; }
+  /* Celular: foto à esquerda; à direita, informações, quantidade e o botão da página, um embaixo do outro. */
+  .vf-mt__row { position: relative; display: grid; grid-template-columns: 124px minmax(0, 1fr); grid-template-areas: "im info" "im q" "im more"; column-gap: 14px; row-gap: 10px; align-items: start; padding: 20px 14px 20px 12px; border-bottom: 1px solid #EDF2E8; cursor: pointer; transition: background .2s ease; }
+  .vf-mt__row::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: transparent; transition: background .2s ease; }
+  .vf-mt__row.is-on { background: #F7FCF2; }
+  .vf-mt__row.is-on::before { background: #5EBC43; }
+  .vf-mt__im { grid-area: im; align-self: center; position: relative; display: grid; place-items: center; width: 124px; height: 124px; border-radius: 18px; background: #F3F8EC; border: 1px solid #E3EEDA; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+  .vf-mt__im:hover { transform: translateY(-2px); border-color: #BFDDA8; box-shadow: 0 8px 18px rgba(19, 74, 24, .14); }
+  .vf-mt__im img { width: 96%; height: 96%; object-fit: contain; }
+  .vf-mt__tag { position: absolute; z-index: 1; top: -8px; left: -6px; max-width: 96px; padding: 3px 7px; border-radius: 99px; background: #153C2C; color: #C0DE96; font: 800 9px/1.15 Inter, system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+  .vf-mt__info { grid-area: info; min-width: 0; }
+  .vf-mt__age { margin: 0; font: 700 10.5px/1.3 Inter, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #3E8E2E; }
+  .vf-mt__n { margin: 1px 0 4px; font: 800 18px/1.2 Inter, system-ui, sans-serif; color: #153C2C; }
+  .vf-mt__n a { color: inherit !important; text-decoration: none; }
+  .vf-mt__n a span { margin-left: 5px; color: #5EBC43; font-weight: 800; transition: margin-left .2s ease; }
+  .vf-mt__n a:hover { text-decoration: underline; text-decoration-color: #5EBC43; text-underline-offset: 3px; }
+  .vf-mt__n a:hover span { margin-left: 8px; }
+  .vf-mt__t { display: none; margin: 0 0 6px; font-size: 13.5px; line-height: 1.4; color: #4F6357; }
+  .vf-mt__pr p { margin: 0; }
+  .vf-mt__was { font-size: 12px; color: #8A978E; line-height: 1.2; }
+  .vf-mt__was i { margin-left: 2px; padding: 1px 6px; border-radius: 99px; background: #E0F0D3; color: #2E6B22; font-style: normal; font-size: 10.5px; font-weight: 800; }
+  .vf-mt__3x { font: 800 22px/1.15 Inter, system-ui, sans-serif; color: #153C2C; letter-spacing: -.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .vf-mt__3x small { font-size: 13px; font-weight: 800; color: #2E8B3E; }
+  .vf-mt__pix span { font-weight: 700; color: #2E8B3E; }
+  .vf-mt__pix { font-size: 12.5px; color: #5A6E61; line-height: 1.35; }
+  .vf-mt__pix b { color: #153C2C; font-weight: 700; white-space: nowrap; }
+  .vf-mt__save { margin-top: 3px !important; font-size: 11.5px; font-weight: 700; color: #2E6B22; }
+  .vf-mt__more { grid-area: more; justify-self: start; display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border: 1.5px solid #CFE3C0; border-radius: 999px; background: #fff; font: 800 12.5px/1.2 Inter, system-ui, sans-serif; color: #2E8B3E !important; text-decoration: none; white-space: nowrap; transition: background .2s ease, border-color .2s ease; }
+  .vf-mt__more svg { display: block; flex: 0 0 14px; width: 14px !important; height: 14px !important; transition: transform .2s ease; }
+  .vf-mt__more:hover { background: #F3F8EC; border-color: #5EBC43; }
+  .vf-mt__more:hover svg { transform: translateX(3px); }
+  .vf-mt__q { grid-area: q; justify-self: start; display: flex; align-items: center; height: 44px; border: 1.5px solid #DDE8D3; border-radius: 999px; background: #fff; }
+  .vf-mt__row.is-on .vf-mt__q { border-color: #5EBC43; box-shadow: 0 4px 12px rgba(62, 142, 46, .18); }
+  .vf-mt__q button { width: 40px; height: 100%; padding: 0; border: 0; background: none; font: 800 20px/1 Inter, system-ui, sans-serif; color: #2E8B3E; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .vf-mt__q output { min-width: 22px; text-align: center; font: 800 16px/1 Inter, system-ui, sans-serif; color: #153C2C; font-variant-numeric: tabular-nums; }
+  .vf-mt__off { grid-area: q; margin: 0; font-size: 12px; font-weight: 700; color: #9AA89F; }
+
+  .vf-mt__sum { padding: 16px 14px 16px; background: #153C2C; color: #fff; }
+  .vf-mt__lad { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .vf-mt__lad li { display: flex; flex-direction: column; align-items: center; padding: 8px 4px 7px; border-radius: 12px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .12); text-align: center; color: rgba(255, 255, 255, .6); transition: background .25s ease, color .25s ease; }
+  .vf-mt__lad li span { font-size: 16px; line-height: 1; filter: grayscale(1); opacity: .6; }
+  .vf-mt__lad li b { margin-top: 3px; font-size: 12px; line-height: 1.15; }
+  .vf-mt__lad li small { font-size: 10px; opacity: .8; }
+  .vf-mt__lad li.is-on { background: #C0DE96; border-color: #C0DE96; color: #153C2C; }
+  .vf-mt__lad li.is-on span { filter: none; opacity: 1; }
+  .vf-mt__next { margin: 8px 0 0; min-height: 1.35em; text-align: center; font-size: 12.5px; line-height: 1.35; color: rgba(255, 255, 255, .88); }
+  .vf-mt__next b { color: #C0DE96; }
+  .vf-mt__tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 4px; margin-top: 10px; }
+  .vf-mt__tiers[hidden] { display: none; }
+  .vf-mt__tiers span { padding: 6px 2px; border-radius: 9px; background: rgba(255, 255, 255, .08); color: rgba(255, 255, 255, .7); text-align: center; font-size: 11px; font-weight: 700; }
+  .vf-mt__tiers span.is-on { background: #C0DE96; color: #153C2C; }
+  .vf-mt__tot { margin: 12px 0 0; padding: 12px 0 0; border-top: 1px solid rgba(255, 255, 255, .12); }
+  .vf-mt__tot p { margin: 0; }
+  .vf-mt__tl { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; color: rgba(255, 255, 255, .85); }
+  .vf-mt__tl s { font-size: 13px; color: rgba(255, 255, 255, .55); }
+  .vf-mt__big { margin-top: 2px !important; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .vf-mt__big small { font-size: 16px; font-weight: 800; color: #C0DE96; }
+  .vf-mt__big b { font-size: 30px; font-weight: 800; letter-spacing: -.02em; }
+  .vf-mt__big span { font-size: 13px; font-weight: 700; color: #C0DE96; }
+  .vf-mt__pixt { font-size: 12.5px; color: rgba(255, 255, 255, .85); }
+  .vf-mt__pixt b { color: #fff; }
+  .vf-mt__pixt em { font-style: normal; font-weight: 700; color: #C0DE96; }
+  .vf-mt__tip { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: rgba(192, 222, 150, .14); border: 1px dashed rgba(192, 222, 150, .6); font-size: 13px; line-height: 1.4; }
+  .vf-mt__tip[hidden] { display: none; }
+  .vf-mt__tip b { color: #C0DE96; }
+  .vf-mt__tip button { margin-left: 4px; padding: 3px 10px; border: 0; border-radius: 99px; background: #C0DE96; color: #153C2C; font: 800 12px/1.4 Inter, system-ui, sans-serif; cursor: pointer; }
+  .vf-mt__btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 56px; margin: 14px 0 0; border: 0; border-radius: 999px; background: #5EBC43; color: #fff; font: 800 16.5px/1.2 Inter, system-ui, sans-serif; cursor: pointer; box-shadow: 0 10px 24px rgba(0, 0, 0, .25); transition: transform .2s ease, opacity .2s ease, background .2s ease; }
+  .vf-mt__btn:hover { background: #6BCB4F; transform: translateY(-1px); }
+  .vf-mt__btn:disabled { opacity: .45; cursor: default; transform: none; box-shadow: none; }
+  .vf-mt__btn.is-busy { opacity: .7; }
+  .vf-mt__err { margin: 8px 0 0; font-size: 12.5px; color: #FFD9D0; text-align: center; }
+  .vf-mt__err[hidden], .vf-mt__moon[hidden] { display: none; }
+  .vf-mt__moon { margin: 10px 0 0; text-align: center; font-size: 12.5px; color: rgba(255, 255, 255, .9); }
+  .vf-mt__moon b { color: #C0DE96; }
+  .vf-mt__note { margin: 6px 0 0; font-size: 11.5px; color: rgba(255, 255, 255, .65); text-align: center; }
+
+  .vf-mt__bar { position: fixed; z-index: 9997; left: 0; right: 0; bottom: 0; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: #153C2C; box-shadow: 0 -8px 24px rgba(0, 0, 0, .2); transform: translateY(110%); transition: transform .3s ease; }
+  .vf-mt__bar.is-on { transform: none; }
+  .vf-mt__bar-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 760px; margin: 0 auto; }
+  .vf-mt__bar p { margin: 0; display: flex; flex-direction: column; min-width: 0; color: #fff; }
+  .vf-mt__bar small { font-size: 11.5px; color: rgba(255, 255, 255, .75); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .vf-mt__bar b { font-size: 16px; font-weight: 800; white-space: nowrap; }
+  .vf-mt__bar button { flex: 0 0 auto; height: 46px; padding: 0 20px; border: 0; border-radius: 999px; background: #5EBC43; color: #fff; font: 800 15px/1 Inter, system-ui, sans-serif; cursor: pointer; }
+  body.vf-mt-bar-on .vf-wafloat { bottom: 86px; transition: bottom .3s ease; }
+
+  @media (max-width: 370px) {
+    .vf-mt__row { grid-template-columns: 96px minmax(0, 1fr); column-gap: 10px; padding: 16px 10px; }
+    .vf-mt__im { width: 96px; height: 96px; }
+    .vf-mt__3x { font-size: 19px; }
+    .vf-mt__more { padding: 6px 10px; font-size: 11.5px; }
+    .vf-mt__big b { font-size: 26px; }
+  }
+  /* Computador: foto | informações e botão da página | quantidade. Mais largo que o padrão das seções (1160px). */
+  @media (min-width: 990px) {
+    .vf-mt .vfx__wrap { width: min(1300px, 100% - 48px); }
+    .vf-mt__sub { font-size: 17px; }
+    .vf-mt__grid { max-width: none; display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); border-radius: 26px; }
+    .vf-mt__list { border-right: 1px solid #EDF2E8; }
+    .vf-mt__list li:last-child { border-bottom: 0; }
+    .vf-mt__row { grid-template-columns: 190px minmax(0, 1fr) auto; grid-template-areas: "im info q" "im more q"; column-gap: 28px; row-gap: 0; padding: 28px 30px 28px 26px; }
+    .vf-mt__info { align-self: end; }
+    .vf-mt__more { align-self: start; margin-top: 12px; font-size: 14px; padding: 9px 17px; }
+    .vf-mt__q, .vf-mt__off { align-self: center; }
+    .vf-mt__im { width: 190px; height: 190px; border-radius: 22px; }
+    .vf-mt__tag { font-size: 10px; padding: 4px 9px; max-width: 120px; }
+    .vf-mt__t { display: block; font-size: 15px; margin-bottom: 8px; }
+    .vf-mt__n { font-size: 22px; margin-bottom: 6px; }
+    .vf-mt__age { font-size: 11.5px; }
+    .vf-mt__3x { font-size: 26px; }
+    .vf-mt__3x small { font-size: 15px; }
+    .vf-mt__was { font-size: 13px; }
+    .vf-mt__pix { font-size: 13.5px; }
+    .vf-mt__q { height: 52px; }
+    .vf-mt__q button { width: 44px; font-size: 22px; }
+    .vf-mt__q output { font-size: 17px; min-width: 22px; }
+    .vf-mt__sum { padding: 36px 34px; display: flex; flex-direction: column; justify-content: center; }
+    .vf-mt__lad li { padding: 11px 6px 10px; }
+    .vf-mt__lad li b { font-size: 13.5px; }
+    .vf-mt__lad li small { font-size: 11px; }
+    .vf-mt__next, .vf-mt__pixt, .vf-mt__moon { font-size: 14px; }
+    .vf-mt__tl { font-size: 14.5px; }
+    .vf-mt__big b { font-size: 42px; }
+    .vf-mt__btn { min-height: 62px; font-size: 18px; }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "VF Montador",
+  "tag": "div",
+  "class": "section-vf-montador",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Chamada pequena", "default": "Escolha seu protocolo" },
+    { "type": "text", "id": "heading", "label": "Título", "default": "Monte o protocolo da sua casa." },
+    { "type": "textarea", "id": "text", "label": "Frase abaixo do título", "default": "Escolha quantos de cada. Cada idade tem sua dose e todos chegam com o cronograma no app." },
+    { "type": "text", "id": "more_label", "label": "Botão para a página do produto", "default": "Conhecer o protocolo" },
+    { "type": "text", "id": "button_one", "label": "Botão (1 protocolo)", "default": "Garantir meu protocolo" },
+    { "type": "text", "id": "button_many", "label": "Botão (2 ou mais)", "info": "{n} = quantidade.", "default": "Garantir meus {n} protocolos" },
+    { "type": "text", "id": "bar_label", "label": "Botão da barra fixa", "default": "Garantir" },
+    { "type": "text", "id": "moon_tpl", "label": "Prazo da lua nova (embaixo do botão)", "info": "{prazo} e {lua}. Usa as datas do banner. Vazio esconde.", "default": "🌙 Peça até {prazo} para começar na lua nova de {lua}" },
+    { "type": "text", "id": "note", "label": "Nota embaixo", "default": "🔒 Compra segura · Garantia de 7 dias · Entrega em 5 a 9 dias úteis" },
+    { "type": "header", "content": "Escada de benefícios (igual ao quiz do carrinho)" },
+    { "type": "text", "id": "lad_1", "label": "Benefício 1 (1 kit)", "default": "App" },
+    { "type": "text", "id": "lad_2", "label": "Benefício 2 (frete)", "default": "Frete grátis" },
+    { "type": "text", "id": "lad_3", "label": "Benefício 3 (brinde)", "default": "Manual" },
+    { "type": "number", "id": "ship_threshold", "label": "Frete grátis a partir de (R$)", "default": 399, "info": "0 desliga." },
+    { "type": "number", "id": "gift_qty", "label": "Kits para ganhar o brinde", "default": 3, "info": "0 desliga." },
+    { "type": "text", "id": "tiers", "label": "Faixas de desconto por quantidade (opcional)", "info": "Formato quantidade:% separados por vírgula. Ex.: 3:10,5:15,8:20. Só preencha se o desconto automático estiver ativo na loja." }
+  ],
+  "blocks": [
+    { "type": "kit", "name": "Protocolo", "settings": [
+      { "type": "product", "id": "product", "label": "Produto (preço automático)" },
+      { "type": "image_picker", "id": "image", "label": "Foto (PNG sem fundo)" },
+      { "type": "text", "id": "badge", "label": "Selo (opcional)" },
+      { "type": "text", "id": "age", "label": "Faixa etária", "default": "A partir de 10 anos" },
+      { "type": "text", "id": "name", "label": "Nome", "default": "Protocolo Adulto" },
+      { "type": "text", "id": "text", "label": "Descrição curta (desktop)" },
+      { "type": "range", "id": "discount_pct", "label": "Desconto automático da loja neste produto (%)", "min": 0, "max": 50, "step": 1, "default": 0, "info": "Use o mesmo % do desconto automático ativo na Shopify (ex.: FAMILIA20 = 20). Mostra o preço riscado e o preço final." },
+      { "type": "range", "id": "qty", "label": "Quantidade inicial", "min": 0, "max": 3, "step": 1, "default": 0 },
+      { "type": "text", "id": "save_items", "label": "Composição do kit (opcional)", "info": "handle:quantidade separados por vírgula. Mostra a economia e sugere trocar pelo kit quando a pessoa monta a mesma combinação." }
+    ] }
+  ],
+  "max_blocks": 8,
+  "presets": [{ "name": "VF Montador" }]
+}
+{% endschema %}

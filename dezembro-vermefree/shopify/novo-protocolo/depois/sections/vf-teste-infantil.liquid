@@ -1,0 +1,1299 @@
+{%- comment -%}
+  vf-teste-infantil — "Teste gratuito de parasitose infantil", réplica do quiz de
+  teste.vermefree.com.br dentro da loja (/pages/teste-infantil, layout vf-funil).
+  Mesmas etapas, textos, vídeo (vturb), CRM (Supabase quiz-crm) e Pixel.
+  No fim leva ao carrinho com o cupom QUIZ10/12/15 na mesma janela.
+  Imagens e áudio em assets/vf-ti-*. Copiado em 27/10/2026.
+{%- endcomment -%}
+{%- raw -%}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+  :root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+  body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#F7FAF8}
+  img{max-width:100%}
+  [hidden]{display:none!important}
+
+
+
+/* oferta liberada dentro da VSL */
+.oferta-vsl{margin-top:22px}
+.oferta-vsl.chegou{animation:sobe .6s ease-out both}
+@keyframes sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.oferta-vsl.chegou{animation:none}}
+.vsl-status.ok{font-weight:700}
+/* oferta v2 (07/10): compra em 1 toque + bloco personalizado */
+.pl-btn{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:14px;background:var(--v500);color:var(--on);
+  border-radius:12px;padding:13px 10px;font-weight:800;font-size:15.5px;letter-spacing:.01em}
+.plano:not([aria-pressed="true"]) .pl-btn{background:var(--sup);color:var(--v700);border:2px solid var(--v500)}
+.rodape.fixo{position:sticky;bottom:0;z-index:9;margin-top:6px;padding:14px 0 calc(12px + env(safe-area-inset-bottom,0px));
+  background:linear-gradient(to bottom,transparent,var(--bg) 28%)}
+.pra-voce{background:var(--sup);border:1.5px solid var(--v300);border-radius:16px;padding:16px 16px 6px;margin:16px 0 4px}
+.pra-voce .pv-t{font-family:var(--disp);font-size:18px;font-weight:700;color:var(--v900);margin:0 0 10px;line-height:1.25}
+.pra-voce ul{list-style:none;margin:0;padding:0}
+.pra-voce li{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;color:var(--ink2);margin:0 0 11px}
+.pra-voce li .pv-i{flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--v50);display:grid;place-items:center;font-size:13px}
+.pra-voce li b{color:var(--ink)}
+/* abertura v2 */
+.abre h1{font-size:clamp(21px,5.6vw,26px);margin-bottom:10px}
+.abre .chips{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.abre .chips span{background:var(--sup);border:1px solid var(--linha);border-radius:999px;padding:5px 10px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.abre .pergunta-idade{text-align:center;font-weight:800;font-size:16px;color:var(--ink);margin:0 0 10px}
+.abre .op{padding:15px 16px;font-size:16px;font-weight:700}
+.abre .op .seta{margin-left:auto;font-size:26px;line-height:1;color:var(--v500);font-weight:700}
+.abre .op[aria-pressed="true"]{background:var(--v500);color:var(--on);border-color:var(--v500)}
+.abre .op[aria-pressed="true"] .seta{color:var(--on)}
+.hero.hero-mini{margin:16px 0 4px;border-radius:14px;max-height:230px;object-fit:cover}
+</style>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --v900:#0C3325; --v700:#14532D; --v500:#16A34A; --v300:#4ADE80; --v100:#DCFCE7; --v50:#F0F9F3;
+  --ink:#16241D; --ink2:#4A6154; --ink3:#7D9287; --linha:#DDE8E1;
+  --bg:#F7FAF8; --sup:#FFFFFF;
+  --vermelho:#DC2626; --vermelho-bg:#FEF2F2;
+  --ambar:#B45309; --ambar-bg:#FEF6E7;
+  --on:#FFFFFF;
+  --sombra:0 1px 2px rgba(12,51,37,.05),0 8px 24px -12px rgba(12,51,37,.18);
+  --disp:"Fraunces",Georgia,serif;
+  --corpo:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --v900:#4ADE80; --v700:#86EFAC; --v500:#4ADE80; --v300:#4ADE80; --v100:#132A1E; --v50:#111F18;
+  --ink:#E7EFE9; --ink2:#A9BDB1; --ink3:#7E9388; --linha:#26352C;
+  --bg:#0B1410; --sup:#131F19;
+  --vermelho:#F87171; --vermelho-bg:#2A1414;
+  --ambar:#FBBF24; --ambar-bg:#241B0C;
+  --on:#0B1410;
+  --sombra:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.6);
+}}
+:root[data-theme="dark"]{
+  --v900:#4ADE80; --v700:#86EFAC; --v500:#4ADE80; --v300:#4ADE80; --v100:#132A1E; --v50:#111F18;
+  --ink:#E7EFE9; --ink2:#A9BDB1; --ink3:#7E9388; --linha:#26352C;
+  --bg:#0B1410; --sup:#131F19;
+  --vermelho:#F87171; --vermelho-bg:#2A1414;
+  --ambar:#FBBF24; --ambar-bg:#241B0C;
+  --on:#0B1410;
+  --sombra:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--corpo);font-size:16px;
+  line-height:1.55;-webkit-font-smoothing:antialiased}
+.tela{max-width:440px;margin:0 auto;padding:0 18px calc(28px + env(safe-area-inset-bottom,0px))}
+
+.topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);
+  padding:14px 0 12px;margin:0 -18px;padding-inline:18px}
+.logo{display:block;height:34px;width:auto;margin:0 auto 12px}
+.barra{height:6px;background:var(--linha);border-radius:99px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--v500);border-radius:99px;width:0;
+  transition:width .5s cubic-bezier(.4,0,.2,1)}
+
+section{display:none;animation:e .35s ease both}
+section.on{display:block}
+@keyframes e{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){section{animation:none}.barra i{transition:none}}
+
+.eyebrow{display:inline-flex;align-items:center;gap:7px;background:var(--v700);color:var(--on);
+  font-size:clamp(10px,2.8vw,11.5px);font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  padding:7px 13px;border-radius:99px;margin-top:18px;line-height:1.3}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--v300);flex-shrink:0;
+  animation:p 2s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){.eyebrow .dot{animation:none}}
+
+h1{font-family:var(--disp);font-size:clamp(24px,6.6vw,31px);line-height:1.12;font-weight:700;
+  color:var(--ink);margin:14px 0 8px;letter-spacing:-.02em;text-wrap:balance;text-align:center}
+h1 .vm{color:var(--vermelho)}
+h1 .vd{color:var(--v500)}
+h2{font-family:var(--disp);font-size:clamp(20px,5.5vw,25px);line-height:1.18;font-weight:700;
+  color:var(--ink);margin:20px 0 8px;letter-spacing:-.018em;text-wrap:balance;text-align:center}
+h2 .vd{color:var(--v500)}
+.sub{color:var(--ink2);font-size:clamp(13.5px,3.7vw,15px);margin:0 0 16px;text-align:center}
+.dica{font-size:12.5px;color:var(--ink3);margin:0 0 12px;text-align:center}
+.destaque{display:inline-block;background:var(--v700);color:var(--on);font-weight:700;
+  padding:3px 10px;border-radius:6px;font-size:clamp(13px,3.6vw,15px)}
+
+.hero{width:100%;height:auto;display:block;border-radius:16px;margin:14px 0}
+
+.ops{display:flex;flex-direction:column;gap:9px}
+.ops.duas{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.op{display:flex;align-items:center;gap:11px;background:var(--sup);border:1.5px solid var(--linha);
+  border-radius:14px;padding:14px;cursor:pointer;transition:border-color .15s,background .15s;
+  text-align:left;font:inherit;color:var(--ink);width:100%;min-height:44px;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.ops.duas .op{padding:12px;gap:8px;align-items:flex-start}
+.op:hover{border-color:var(--v500)}
+.op:focus-visible{outline:2px solid var(--v500);outline-offset:2px}
+.op .ico{font-size:clamp(18px,5vw,22px);flex-shrink:0;line-height:1.1}
+.op .txt{font-size:clamp(13.5px,3.6vw,15px);line-height:1.32;font-weight:500}
+.ops.duas .op .txt{font-size:clamp(12.5px,3.3vw,13.5px)}
+.op .mk{width:21px;height:21px;border:2px solid var(--linha);border-radius:50%;flex-shrink:0;
+  margin-left:auto;display:grid;place-items:center;transition:all .15s}
+.ops.duas .op .mk{display:none}
+.op[aria-pressed="true"]{border-color:var(--v500);background:var(--v50)}
+.op[aria-pressed="true"] .mk{background:var(--v500);border-color:var(--v500)}
+.op[aria-pressed="true"] .mk::after{content:"✓";color:var(--on);font-size:13px;font-weight:700}
+.ops.duas .op[aria-pressed="true"]{border-color:var(--v500);background:var(--v50)}
+.op .bolinha{width:18px;height:18px;border-radius:50%;background:var(--vermelho);flex-shrink:0;
+  margin-top:2px}
+.op[aria-pressed="true"] .bolinha{background:var(--v500)}
+
+.rodape{margin-top:18px;padding-bottom:10px}
+.cta{width:100%;background:var(--v500);color:var(--on);border:none;border-radius:14px;
+  padding:17px;font:inherit;font-size:clamp(15px,4.1vw,16.5px);font-weight:700;cursor:pointer;
+  box-shadow:0 8px 20px -8px rgba(22,163,74,.5);min-height:44px;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.cta:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}
+.cta:focus-visible{outline:2px solid var(--v700);outline-offset:3px}
+
+.nota{background:var(--v50);border:1px solid var(--v100);border-radius:12px;padding:13px 15px;
+  font-size:13.5px;color:var(--ink2);margin:14px 0;line-height:1.5;text-align:center}
+.nota b{color:var(--v700)}
+.alerta{background:var(--ambar-bg);border-left:3px solid var(--ambar);border-radius:10px;
+  padding:13px 15px;font-size:13px;color:var(--ink2);margin:14px 0;line-height:1.5}
+.alerta b{color:var(--ambar)}
+.aviso-vm{background:var(--vermelho-bg);border:1px solid var(--vermelho);border-radius:12px;
+  padding:14px;font-size:clamp(13px,3.6vw,14.5px);color:var(--vermelho);margin:14px 0;
+  line-height:1.4;text-align:center;font-weight:600}
+.tempo{text-align:center;font-size:13px;color:var(--ink3);margin:14px 0 0}
+
+/* notícia G1 */
+.g1{border-radius:12px;overflow:hidden;border:1px solid var(--linha);margin:14px 0;
+  background:#fff;box-shadow:var(--sombra)}
+.g1-top{background:#C4170C;padding:11px 14px;display:flex;align-items:center;gap:12px}
+.g1-marca{background:#fff;color:#C4170C;font-weight:800;font-size:13px;padding:2px 7px;
+  border-radius:3px;letter-spacing:-.02em}
+.g1-jn{color:#fff;font-size:12px;letter-spacing:.08em;flex:1;text-align:center;
+  padding-right:30px}
+.g1-corpo{padding:14px;background:#fff}
+.g1-data{font-size:9.5px;color:#888;margin-bottom:7px;line-height:1.4}
+.g1-tit{font-family:Georgia,serif;font-size:clamp(17px,4.7vw,20px);font-weight:700;color:#111;
+  line-height:1.2;margin:0 0 8px}
+.g1-ld{font-size:12.5px;color:#666;line-height:1.4;margin:0 0 12px}
+.g1-social{display:flex;gap:5px;margin-bottom:12px}
+.g1-social span{width:26px;height:22px;border-radius:3px;display:grid;place-items:center;
+  font-size:11px;color:#fff;font-weight:700}
+.g1-fim{font-size:11px;color:#555;line-height:1.5}
+
+/* comparativo */
+.comp{border-radius:14px;overflow:hidden;border:1px solid var(--linha);margin:14px 0;
+  box-shadow:var(--sombra)}
+.comp table{width:100%;border-collapse:collapse;font-size:clamp(11.5px,3.2vw,13px)}
+.comp th{padding:12px 8px;font-weight:700;text-align:center;font-size:clamp(12px,3.3vw,13.5px)}
+.comp th.ruim{background:#FCA5A5;color:#7F1D1D}
+.comp th.bom{background:#86EFAC;color:#14532D}
+.comp td{padding:11px 8px;text-align:center;font-weight:600;line-height:1.3}
+.comp td.ruim{background:#EF4444;color:#fff}
+.comp td.bom{background:#22C55E;color:#fff}
+
+/* processando */
+.proc{text-align:center;padding:30px 0 10px}
+.proc .anel{width:78px;height:78px;margin:0 auto 20px;border-radius:50%;
+  border:6px solid var(--linha);border-top-color:var(--v500);animation:gira .9s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.proc .anel{animation:none;border-top-color:var(--v500)}}
+.proc .pct{font-family:var(--disp);font-size:40px;font-weight:700;color:var(--v500);
+  font-variant-numeric:tabular-nums;line-height:1}
+.proc .lbl{font-size:14px;color:var(--ink2);margin-top:6px}
+.proc-barra{height:8px;background:var(--linha);border-radius:99px;overflow:hidden;margin:18px 0 0}
+.proc-barra i{display:block;height:100%;background:var(--v500);border-radius:99px;width:0;
+  transition:width .3s linear}
+
+/* depoimento */
+.dep{width:100%;height:auto;display:block;border-radius:14px;margin:14px 0;
+  border:1px solid var(--linha);box-shadow:var(--sombra)}
+.dep-rot{font-size:11.5px;color:var(--ink3);text-align:center;margin:-6px 0 14px}
+
+/* áudio */
+.audio{background:#0B141A;border-radius:14px;padding:14px;margin:14px 0}
+.audio-in{display:flex;align-items:center;gap:12px;background:#1F2C33;border-radius:10px;
+  padding:11px 13px}
+.audio .play{width:40px;height:40px;border-radius:50%;background:var(--v500);border:none;
+  color:#fff;font-size:15px;cursor:pointer;flex-shrink:0;display:grid;place-items:center;
+  padding:0;padding-left:2px;min-height:40px}
+.audio .meio{flex:1;min-width:0}
+.audio .nome-a{font-size:12.5px;color:#8FA6B2;margin-bottom:5px;font-weight:500}
+.onda{display:flex;align-items:center;gap:2px;height:22px;cursor:pointer}
+.onda i{flex:1;background:#5C7482;border-radius:2px;min-width:2px}
+.onda i.ativo{background:var(--v300)}
+.audio .vel{flex-shrink:0;min-width:46px;height:30px;border-radius:15px;border:none;background:#3B4A54;color:#E9EDEF;
+  font-weight:800;font-size:13px;cursor:pointer;padding:0 10px;font-variant-numeric:tabular-nums}
+.audio .vel.rapido{background:var(--v500);color:#fff}
+.audio .play.chama{animation:chama 1.4s ease-in-out infinite}
+@keyframes chama{0%,100%{box-shadow:0 0 0 0 rgba(94,188,67,.55)}50%{box-shadow:0 0 0 9px rgba(94,188,67,0)}}
+@media (prefers-reduced-motion:reduce){.audio .play.chama{animation:none}}
+.audio .dur{font-size:11px;color:#8FA6B2;margin-top:5px;font-variant-numeric:tabular-nums}
+
+/* resultado */
+.selo-ok{background:var(--v500);color:var(--on);text-align:center;padding:14px;
+  border-radius:12px;font-weight:800;font-size:clamp(13px,3.6vw,15px);letter-spacing:.04em;
+  margin:18px 0 12px}
+.aneis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.anelc{background:var(--sup);border:1px solid var(--linha);border-radius:14px;padding:16px 10px;
+  text-align:center;box-shadow:var(--sombra)}
+.anelc svg{width:82px;height:82px;margin:0 auto;display:block}
+.anelc .vlr{font-family:var(--disp);font-size:20px;font-weight:700;fill:var(--ink)}
+.anelc .cap{font-size:11.5px;color:var(--ink2);margin-top:8px;line-height:1.35}
+
+.oferta{background:var(--sup);border:2px solid var(--v500);border-radius:18px;padding:20px;
+  margin:16px 0;box-shadow:var(--sombra)}
+.oferta .nm{font-family:var(--disp);font-size:clamp(18px,5vw,22px);font-weight:700;
+  color:var(--v700);margin-bottom:3px}
+.oferta .fx{font-size:12.5px;color:var(--ink3);margin-bottom:14px}
+.oferta ul{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:8px}
+.oferta li{font-size:13.5px;color:var(--ink2);display:flex;gap:9px;line-height:1.4}
+.oferta li::before{content:"✓";color:var(--v500);font-weight:700;flex-shrink:0}
+.preco{display:flex;align-items:baseline;gap:9px;padding-top:14px;border-top:1px solid var(--linha)}
+.preco .v{font-family:var(--disp);font-size:clamp(26px,7.2vw,33px);font-weight:700;
+  color:var(--ink);font-variant-numeric:tabular-nums}
+.preco .p{font-size:12.5px;color:var(--ink3)}
+
+label{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin:14px 0 6px}
+input{width:100%;padding:15px;border:1.5px solid var(--linha);border-radius:12px;font:inherit;
+  font-size:16px;background:var(--sup);color:var(--ink)}
+input:focus{outline:none;border-color:var(--v500)}
+.privacidade{font-size:11.5px;color:var(--ink3);margin-top:12px;line-height:1.45}
+.legal{font-size:10.5px;color:var(--ink3);text-align:center;margin-top:20px;line-height:1.5}
+.med{width:100%;height:auto;display:block;border-radius:14px;margin:12px 0;background:var(--v700)}
+
+
+/* ═══ OFERTA ═══ */
+.of-topo{background:linear-gradient(135deg,var(--v700),var(--v900));border-radius:18px;
+  padding:22px 20px;text-align:center;margin:16px 0}
+.of-topo .tag{display:inline-block;background:var(--v300);color:var(--v900);font-size:10.5px;
+  font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:99px;
+  margin-bottom:10px}
+.of-topo h3{font-family:var(--disp);font-size:clamp(20px,5.5vw,25px);color:#fff;margin:0 0 8px;
+  line-height:1.18;font-weight:700}
+.of-topo p{color:#BCD9C8;font-size:13.5px;margin:0;line-height:1.5}
+
+.planos{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+.plano{background:var(--sup);border:2px solid var(--linha);border-radius:16px;padding:18px;
+  cursor:pointer;transition:border-color .18s,transform .18s;position:relative;
+  -webkit-tap-highlight-color:transparent;text-align:left;width:100%;font:inherit;color:var(--ink)}
+.plano:hover{border-color:var(--v300)}
+.plano[aria-pressed="true"]{border-color:var(--v500);background:var(--v50)}
+.plano.destaque{border-color:var(--v500)}
+.fita{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--v500);
+  color:var(--on);font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;
+  padding:4px 13px;border-radius:99px;white-space:nowrap}
+.pl-topo{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.pl-qtd{font-family:var(--disp);font-size:clamp(17px,4.7vw,20px);font-weight:700;color:var(--ink);
+  line-height:1.2}
+.pl-off{background:var(--vermelho);color:#fff;font-size:12px;font-weight:800;padding:4px 10px;
+  border-radius:7px;flex-shrink:0}
+.pl-preco{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.pl-de{font-size:13.5px;color:var(--ink3);text-decoration:line-through}
+.pl-por{font-family:var(--disp);font-size:clamp(25px,7vw,31px);font-weight:700;color:var(--v700);
+  font-variant-numeric:tabular-nums;line-height:1}
+.pl-parc{font-size:12.5px;color:var(--ink2);margin-bottom:10px}
+.pl-parc b{color:var(--ink);font-weight:700}
+.pl-eco{display:inline-flex;align-items:center;gap:6px;background:var(--v100);color:var(--v700);
+  font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:7px}
+.pl-un{font-size:11.5px;color:var(--ink3);margin-top:8px}
+
+.of-bloco{background:var(--sup);border:1px solid var(--linha);border-radius:16px;padding:18px;
+  margin:16px 0;box-shadow:var(--sombra)}
+.of-bloco h4{font-family:var(--disp);font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.of-lista{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.of-lista li{display:flex;gap:10px;font-size:13.5px;color:var(--ink2);line-height:1.45}
+.of-lista li .ck{color:var(--v500);font-weight:700;flex-shrink:0}
+
+.garantia{display:flex;gap:14px;align-items:flex-start;background:var(--v50);
+  border:1px solid var(--v100);border-radius:16px;padding:18px;margin:16px 0}
+.garantia .gi{font-size:28px;flex-shrink:0;line-height:1}
+.garantia .gt{font-weight:700;color:var(--v700);font-size:15px;margin-bottom:4px}
+.garantia .gd{font-size:13px;color:var(--ink2);line-height:1.5}
+
+.deps-of{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+.deps-of img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--linha)}
+
+.faq{display:flex;flex-direction:column;gap:2px;margin:16px 0}
+.faq details{background:var(--sup);border:1px solid var(--linha);border-radius:12px;
+  padding:14px 16px}
+.faq summary{font-weight:650;font-size:14px;color:var(--ink);cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;gap:10px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--v500);font-size:19px;font-weight:700;flex-shrink:0}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:10px 0 0;font-size:13px;color:var(--ink2);line-height:1.55}
+
+.urg{background:var(--ambar-bg);border:1px solid var(--ambar);border-radius:12px;padding:13px;
+  text-align:center;font-size:13px;color:var(--ambar);font-weight:600;margin:14px 0;line-height:1.45}
+.selos{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:18px 0 6px;
+  font-size:11.5px;color:var(--ink3)}
+.selos span{display:flex;align-items:center;gap:5px}
+
+
+/* rótulo destacado dos depoimentos */
+.rot-dest{display:flex;align-items:center;gap:13px;background:var(--v700);border-radius:14px;
+  padding:15px 17px;margin:16px 0}
+.rot-ico{font-size:24px;flex-shrink:0;line-height:1}
+.rot-t{color:#fff;font-weight:700;font-size:clamp(14px,3.9vw,16px);line-height:1.25}
+.rot-s{color:#BCD9C8;font-size:12px;margin-top:3px;line-height:1.35}
+
+/* card do produto no resultado */
+.prod-card{background:var(--sup);border:2px solid var(--v500);border-radius:18px;padding:20px;
+  margin:14px 0;box-shadow:var(--sombra)}
+.prod-img{width:100%;max-width:230px;height:auto;display:block;margin:0 auto 14px;
+  border-radius:12px}
+.prod-card .nm{font-family:var(--disp);font-size:clamp(18px,5vw,22px);font-weight:700;
+  color:var(--v700);margin-bottom:3px;text-align:center}
+.prod-card .fx{font-size:12.5px;color:var(--ink3);margin-bottom:16px;text-align:center}
+
+/* imagem do produto na oferta */
+.passos{margin:0;padding-left:20px;font-size:13.5px;color:var(--ink2);line-height:1.65}
+.passos li{margin-bottom:8px}
+.passos b{color:var(--ink)}
+.of-topo.compacto .of-img{max-width:130px;margin-bottom:10px}
+.of-img{width:100%;max-width:200px;height:auto;display:block;margin:0 auto 14px;
+  border-radius:12px;background:#fff;padding:8px}
+
+/* parcelamento em destaque */
+.tresx{display:block;color:var(--v700);font-size:clamp(14px,3.9vw,16px);font-weight:800;
+  line-height:1.3}
+.ou12{display:block;font-size:11.5px;color:var(--ink3);margin-top:3px}
+
+/* resultado maior */
+.aneis{grid-template-columns:1fr 1fr;gap:12px}
+.anelc{padding:20px 12px}
+.anelc svg{width:104px;height:104px}
+.anelc .vlr{font-size:23px}
+.anelc .cap{font-size:12.5px;margin-top:11px}
+.selo-ok{padding:17px;font-size:clamp(14px,3.9vw,16px)}
+.aviso-vm{padding:17px;font-size:clamp(13.5px,3.8vw,15.5px)}
+
+
+/* VSL com gate */
+.eixo-t{font-size:12px;font-weight:700;color:var(--ink);text-align:center;margin:22px 0 2px}
+.eixo-s{font-size:11.5px;color:var(--ink3);text-align:center;margin-bottom:12px}
+.graf{background:var(--sup);border:1px solid var(--linha);border-radius:14px;padding:16px 14px 12px}
+.graf svg{display:block;width:100%;height:auto;overflow:visible}
+.graf-fonte{font-size:10.5px;color:var(--ink3);text-align:center;margin-top:10px;line-height:1.5}
+.graf-marcos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.gm{background:var(--v50);border-radius:9px;padding:9px 7px;text-align:center}
+.gm b{display:block;font-size:11px;color:var(--v700);font-weight:700}
+.gm span{display:block;font-size:10.5px;color:var(--ink2);line-height:1.35;margin-top:3px}
+@media (max-width:420px){.graf-marcos{grid-template-columns:1fr;gap:6px}
+  .gm{display:flex;align-items:baseline;gap:8px;text-align:left}
+  .gm b{flex:0 0 58px}}
+.vsl-wrap{margin:14px 0}
+.vsl{background:var(--v900);border-radius:16px;aspect-ratio:9/16;max-height:440px;
+  width:100%;max-width:248px;margin:0 auto;
+  display:grid;place-items:center;color:#BCD9C8;font-size:13px;text-align:center;padding:24px;
+  line-height:1.6;position:relative;overflow:hidden}
+.vsl-play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;
+  background:rgba(255,255,255,.95);border:none;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 28px rgba(0,0,0,.35);z-index:2;transition:transform .18s;
+  -webkit-tap-highlight-color:transparent}
+.vsl-play:hover{transform:scale(1.06)}
+.vsl-play:focus-visible{outline:3px solid var(--v300);outline-offset:4px}
+.vsl-tri{font-size:26px;color:var(--v700);margin-left:5px;line-height:1}
+.vsl-txt{opacity:.5}
+.vsl.rodando .vsl-play{display:none}
+.vsl.rodando .vsl-txt{display:none}
+.vsl-tocando{display:flex;flex-direction:column;align-items:center;gap:14px}
+.vsl-onda{display:flex;align-items:flex-end;gap:5px;height:44px}
+.vsl-onda i{width:6px;background:var(--v300);border-radius:3px;animation:eq 1s ease-in-out infinite}
+.vsl-onda i:nth-child(1){height:40%;animation-delay:0s}
+.vsl-onda i:nth-child(2){height:75%;animation-delay:.15s}
+.vsl-onda i:nth-child(3){height:100%;animation-delay:.3s}
+.vsl-onda i:nth-child(4){height:65%;animation-delay:.45s}
+.vsl-onda i:nth-child(5){height:45%;animation-delay:.6s}
+@keyframes eq{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.vsl-onda i{animation:none}}
+.vsl-lbl{font-size:12.5px;color:#8FB49E;letter-spacing:.05em}
+.vsl-status.ok{color:var(--v700);font-weight:700}
+.vsl-status{font-size:12px;color:var(--ink3);text-align:center;margin-top:8px;
+  font-variant-numeric:tabular-nums}
+
+@media (max-width:380px){
+  .tela{padding-left:14px;padding-right:14px}
+  .topo{margin:0 -14px;padding-inline:14px}
+  .op{padding:12px}
+  .ops.duas{gap:6px}
+  .ops.duas .op{padding:10px}
+  .aneis{gap:9px}
+  .anelc{padding:15px 8px}
+  .anelc svg{width:88px;height:88px}
+  .prod-img{max-width:190px}
+  .of-img{max-width:170px}
+}
+h1,h2,.op .txt,.oferta .nm,.g1-tit{overflow-wrap:break-word}
+</style>
+<script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
+<link rel="preload" href="https://scripts.converteai.net/a3ef1a27-d64a-4938-8823-9a33a088a238/ab-test/6abfb035308943d3e027ad64/player.js" as="script">
+<link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
+<link rel="dns-prefetch" href="https://cdn.converteai.net">
+<link rel="dns-prefetch" href="https://scripts.converteai.net">
+<link rel="dns-prefetch" href="https://images.converteai.net">
+<link rel="dns-prefetch" href="https://m3u8.vturb.net">
+<link rel="dns-prefetch" href="https://license.vturb.com">
+<style>.vturb-box{width:100%;max-width:420px;margin:0 auto;border-radius:16px;overflow:hidden}.vf-libera{display:none}</style>
+<!-- Meta Pixel · VermeFree (só eventos de funil; nenhuma resposta de saúde é enviada) -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2239781696850189');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2239781696850189&ev=PageView&noscript=1"/ loading="lazy"></noscript>
+
+
+
+
+<div class="tela">
+  <div class="topo">
+    <img class="logo" src="{%- endraw -%}{{ 'vf-ti-i-2e38bd5109.png' | asset_url }}{%- raw -%}" alt="VermeFree">
+    <div class="barra"><i id="prog"></i></div>
+  </div>
+
+  <!-- 1 · ABERTURA (02/10 v2: idade acima da dobra, 1 toque avança) -->
+  <section class="on abre" data-e="1">
+    <div style="text-align:center"><span class="eyebrow"><span class="dot"></span>Teste gratuito de parasitose infantil</span></div>
+    <h1><span class="vm">MAIS DE 50% DAS CRIANÇAS</span> NO BRASIL TÊM <span class="vm">VERMES</span> — E A MAIORIA DOS PAIS <span class="vd">NÃO SABE</span></h1>
+    <p class="chips"><span>✅ Gratuito</span><span>⏱️ 2 minutos</span><span>📋 Resultado na hora</span></p>
+    <p class="pergunta-idade">Para começar, qual a idade da criança?</p>
+    <div class="ops" role="group" aria-label="Idade">
+      <button class="op" data-v="2-4"><span class="ico">🧸</span><span class="txt">2 a 4 anos</span><span class="seta">›</span></button>
+      <button class="op" data-v="5-9"><span class="ico">🎒</span><span class="txt">5 a 9 anos</span><span class="seta">›</span></button>
+      <button class="op" data-v="10+"><span class="ico">⚽</span><span class="txt">Mais de 10 anos</span><span class="seta">›</span></button>
+    </div>
+    <img class="hero hero-mini" src="{%- endraw -%}{{ 'vf-ti-i-0788ef5738.jpg' | asset_url }}{%- raw -%}" alt="Criança com sono agitado, sem apetite, cansada na escola e no parque">
+    <div class="nota">Responda pensando no seu filho. No final você recebe o
+    <b>diagnóstico de exposição gratuito</b> e o protocolo indicado para a idade.</div>
+  </section>
+
+  <!-- 2 · EXPOSIÇÃO -->
+  <section data-e="2">
+    <h2>Essas são formas comuns de uma criança se contaminar. Seu filho passou por alguma?</h2>
+    <p class="dica">Marque todas que acontecem.</p>
+    <div class="ops" role="group" aria-label="Exposição">
+      <button class="op multi" data-v="pet"><span class="ico">🐶</span><span class="txt">Brinca com cachorro ou gato que sai na rua</span><span class="mk"></span></button>
+      <button class="op multi" data-v="areia"><span class="ico">🏖️</span><span class="txt">Brinca em areia, quintal, jardim ou praia</span><span class="mk"></span></button>
+      <button class="op multi" data-v="agua"><span class="ico">💧</span><span class="txt">Já bebeu água não filtrada — escola, torneira, mangueira</span><span class="mk"></span></button>
+      <button class="op multi" data-v="carne"><span class="ico">🍖</span><span class="txt">Come carne vermelha ou frango com frequência</span><span class="mk"></span></button>
+      <button class="op multi" data-v="crua"><span class="ico">🥬</span><span class="txt">Come vegetais, frutas ou saladas crus</span><span class="mk"></span></button>
+      <button class="op multi" data-v="creche"><span class="ico">🏫</span><span class="txt">Frequenta creche ou escola</span><span class="mk"></span></button>
+    </div>
+  </section>
+
+  <!-- 3 · SINAIS (grade dupla) -->
+  <section data-e="3">
+    <h2>Dos sinais abaixo, quais você mais percebe no seu filho(a)?</h2>
+    <p class="dica">Esses sinais parecem normais no dia a dia, mas quando acontecem juntos podem
+    indicar um desequilíbrio interno.</p>
+    <div class="ops duas" role="group" aria-label="Sinais">
+      <button class="op multi" data-v="irritado"><span class="bolinha"></span><span class="txt">Fica irritado ou de mau humor sem motivo</span></button>
+      <button class="op multi" data-v="rejeita"><span class="bolinha"></span><span class="txt">Rejeita comida ou come muito mal</span></button>
+      <button class="op multi" data-v="birra"><span class="bolinha"></span><span class="txt">Faz birras difíceis de controlar</span></button>
+      <button class="op multi" data-v="inchada"><span class="bolinha"></span><span class="txt">Tem barriga inchada com frequência</span></button>
+      <button class="op multi" data-v="banheiro"><span class="bolinha"></span><span class="txt">Vai ao banheiro com irregularidade</span></button>
+      <button class="op multi" data-v="dor"><span class="bolinha"></span><span class="txt">Reclama de dor de barriga</span></button>
+      <button class="op multi" data-v="concentra"><span class="bolinha"></span><span class="txt">Dificuldade de concentração na escola</span></button>
+      <button class="op multi" data-v="doente"><span class="bolinha"></span><span class="txt">Está sempre doente (gripe, tosse)</span></button>
+      <button class="op multi" data-v="cansado"><span class="bolinha"></span><span class="txt">Parece cansado mesmo depois de dormir</span></button>
+      <button class="op multi" data-v="ansioso"><span class="bolinha"></span><span class="txt">Vive ansioso ou agitado demais</span></button>
+      <button class="op multi" data-v="dorme"><span class="bolinha"></span><span class="txt">Dorme mal ou tem sono agitado</span></button>
+      <button class="op multi" data-v="rangedentes"><span class="bolinha"></span><span class="txt">Range os dentes à noite</span></button>
+    </div>
+  </section>
+
+
+  <!-- TENTOU ANTES -->
+  <!-- 4 · NOTÍCIA G1 (07/10: movida para depois dos sinais) -->
+  <section data-e="4">
+    <div class="aviso-vm">🚨 Você sabia? O Brasil tem um dos maiores índices de vermes em crianças</div>
+    <div class="g1">
+      <div class="g1-top"><span class="g1-marca">G1</span><span class="g1-jn">JORNAL NACIONAL</span></div>
+      <div class="g1-corpo">
+        <div class="g1-data"><b>Edição do dia 17/07/2018</b><br>17/07/2018 21h02 · Atualizado em 17/07/2018 21h02</div>
+        <p class="g1-tit">Verminose afeta 36% da população; entre as crianças, mais da metade</p>
+        <p class="g1-ld">Casos são mais frequentes onde falta saneamento básico, inclusive nas
+        grandes cidades. Informação é importante para mudança de hábitos.</p>
+        <div class="g1-social">
+          <span style="background:#3B5998">f</span><span style="background:#1DA1F2">t</span>
+          <span style="background:#DD4B39">g</span><span style="background:#BD081C">p</span>
+        </div>
+        
+        <p class="g1-fim">As doenças provocadas por vermes também são uma preocupação no Brasil.
+        A contaminação tem muito a ver com a falta de condições sanitárias adequadas. Mas também
+        com a desinformação.</p>
+      </div>
+    </div>
+    <div class="ops" role="group" aria-label="Você sabia">
+      <button class="op" data-v="nao"><span class="ico">😔</span><span class="txt">NÃO sabia</span><span class="mk"></span></button>
+      <button class="op" data-v="sim"><span class="ico">😐</span><span class="txt">Já tinha ouvido falar</span><span class="mk"></span></button>
+    </div>
+  </section>
+
+  <section data-e="5">
+    <h2>Você já tentou resolver isso de alguma forma?</h2>
+    <p class="dica">Marque tudo o que já fez.</p>
+    <div class="ops" role="group" aria-label="O que já tentou">
+      <button class="op multi" data-v="farmacia"><span class="ico">💊</span><span class="txt">Dei vermífugo de farmácia quando deu suspeita</span><span class="mk"></span></button>
+      <button class="op multi" data-v="dieta"><span class="ico">🥗</span><span class="txt">Mudei a alimentação dele</span><span class="mk"></span></button>
+      <button class="op multi" data-v="probiotico"><span class="ico">🦠</span><span class="txt">Dei probiótico ou suplemento</span><span class="mk"></span></button>
+      <button class="op multi" data-v="cha"><span class="ico">🍵</span><span class="txt">Tentei chá ou receita caseira</span><span class="mk"></span></button>
+      <button class="op multi" data-v="pediatra"><span class="ico">👨‍⚕️</span><span class="txt">Levei ao pediatra</span><span class="mk"></span></button>
+      <button class="op multi" data-v="nada"><span class="ico">🤷‍♀️</span><span class="txt">Nunca tentei nada específico</span><span class="mk"></span></button>
+    </div>
+  </section>
+
+  <!-- ÚLTIMA DESPARASITAÇÃO -->
+  <section data-e="6">
+    <h2>Quando foi a última desparasitação do seu filho?</h2>
+    <p class="dica">Toque em uma opção.</p>
+    <div class="ops" role="group" aria-label="Última desparasitação">
+      <button class="op" data-v="nunca"><span class="ico">❓</span><span class="txt">Nunca fiz</span><span class="mk"></span></button>
+      <button class="op" data-v="+2anos"><span class="ico">📅</span><span class="txt">Mais de 2 anos atrás</span><span class="mk"></span></button>
+      <button class="op" data-v="1-2anos"><span class="ico">🗓️</span><span class="txt">Entre 1 e 2 anos</span><span class="mk"></span></button>
+      <button class="op" data-v="-1ano"><span class="ico">✅</span><span class="txt">Menos de 1 ano</span><span class="mk"></span></button>
+    </div>
+    <div class="alerta"><b>Por que isso importa:</b> a exposição não acontece uma vez só. Creche,
+    areia e contato com pet se repetem toda semana — por isso o cuidado costuma ser de rotina,
+    não evento único.</div>
+  </section>
+
+  <!-- EXAME -->
+  <section data-e="7">
+    <h2>O exame de fezes do seu filho já deu <span class="vd">normal</span> alguma vez?</h2>
+    <p class="dica">Essa resposta muda bastante o resultado.</p>
+    <div class="ops" role="group" aria-label="Exame de fezes">
+      <button class="op" data-v="deu-normal"><span class="ico">📋</span><span class="txt">Sim, já deu normal</span><span class="mk"></span></button>
+      <button class="op" data-v="deu-alterado"><span class="ico">⚠️</span><span class="txt">Sim, e deu alterado</span><span class="mk"></span></button>
+      <button class="op" data-v="nunca-fez"><span class="ico">🤔</span><span class="txt">Nunca fez o exame</span><span class="mk"></span></button>
+    </div>
+    <div class="nota">O exame comum procura ovo numa amostra pequena, colhida num dia só. A
+    eliminação é intermitente — depende da fase do ciclo. <b>Dar normal não é o mesmo que estar
+    livre.</b></div>
+  </section>
+
+  <!-- MEDO -->
+  <section data-e="8">
+    <h2>O que mais te preocupa na hora de cuidar disso?</h2>
+    <p class="dica">Toque na que mais pesa pra você.</p>
+    <div class="ops" role="group" aria-label="Principal preocupação">
+      <button class="op" data-v="quimica"><span class="ico">💊</span><span class="txt">Dar remédio forte demais pro meu filho</span><span class="mk"></span></button>
+      <button class="op" data-v="aceita"><span class="ico">😖</span><span class="txt">Ele não aceitar tomar ou não gostar do sabor</span><span class="mk"></span></button>
+      <button class="op" data-v="fezes"><span class="ico">😰</span><span class="txt">Ver alguma coisa saindo nas fezes dele</span><span class="mk"></span></button>
+      <button class="op" data-v="saber"><span class="ico">🤷‍♀️</span><span class="txt">Não saber se ele realmente precisa</span><span class="mk"></span></button>
+    </div>
+  </section>
+
+  <!-- 6 · COMPARATIVO -->
+  <section data-e="9">
+    <h2>Você sabe a diferença entre a <span class="vd">desparasitação natural</span> e os métodos tradicionais?</h2>
+    <p class="dica">Por favor, seja sincera.</p>
+    <div class="comp">
+      <table>
+        <thead><tr><th class="ruim">❌ Vermífugo comum</th><th class="bom">✅ Protocolo VermeFree</th></tr></thead>
+        <tbody>
+          <tr><td class="ruim">Elimina até 14 tipos de parasitas</td><td class="bom">Elimina mais de 120 tipos</td></tr>
+          <tr><td class="ruim">Dose única e pontual</td><td class="bom">Acompanha o ciclo completo</td></tr>
+          <tr><td class="ruim">Não considera o biofilme</td><td class="bom">Protocolo em 3 etapas</td></tr>
+          <tr><td class="ruim">Sem preparo do organismo</td><td class="bom">Prepara o fígado antes</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="ops" role="group" aria-label="Entendeu a diferença">
+      <button class="op" data-v="entendi"><span class="ico">😮</span><span class="txt">Sim, entendi que a desparasitação natural é mais completa</span><span class="mk"></span></button>
+      <button class="op" data-v="nao-sabia2"><span class="ico">😰</span><span class="txt">Não sabia dessa diferença</span><span class="mk"></span></button>
+    </div>
+  </section>
+
+  <!-- 7 · PROCESSANDO 2 + DEPOIMENTO -->
+  <section data-e="10">
+    <h2>Ela nem imaginava que os sintomas eram causados por parasitas…</h2>
+    <img class="dep" src="{%- endraw -%}{{ 'vf-ti-i-c0c11dbeb9.jpg' | asset_url }}{%- raw -%}" alt="Mãe relata que o filho de 3 anos passou a comer melhor e ficar menos agitado" loading="lazy">
+    <div class="proc-barra"><i id="pb2"></i></div>
+  </section>
+
+  <!-- 8 · ACREDITA -->
+  <section data-e="11">
+    <h2>Você acredita que a vida do seu filho pode começar a mudar <span class="vd">hoje mesmo?</span></h2>
+    <div class="ops" role="group" aria-label="Acredita">
+      <button class="op" data-v="muito"><span class="ico">🤩</span><span class="txt">Eu acredito demais!</span><span class="mk"></span></button>
+      <button class="op" data-v="pouco"><span class="ico">😢</span><span class="txt">Eu acredito pouco</span><span class="mk"></span></button>
+    </div>
+    <div class="nota">Acreditar é o primeiro passo. Muitas vezes sinais como irritabilidade,
+    desconfortos intestinais, inchaço, dificuldade de concentração e alterações no comportamento
+    <b>podem melhorar quando a causa é identificada e cuidada da forma adequada</b>.</div>
+  </section>
+
+  <!-- 9 · MÉDICOS -->
+  <section data-e="12">
+    <div style="text-align:center"><span class="eyebrow"><span class="dot"></span>Usado e recomendado por médicos</span></div>
+    <h2>Quem confia no protocolo VermeFree</h2>
+    <p class="sub">Do Protocolo VermeFree à linha Kids — cada um com registro profissional ativo.</p>
+    <img class="med" src="{%- endraw -%}{{ 'vf-ti-i-9ed6280a83.jpg' | asset_url }}{%- raw -%}" alt="Dr. William Araujo (CRM 76.962), Dra. Giovanna Eller Paterlini (CRM 20998/ES), Dr. Robson F. de Araujo Queiroz (CRM 93787/MG), Dra. Raquel Cembranelli (CROSP 83705) e Graziele Antonini (CRF/SC 6177)" loading="lazy">
+  </section>
+
+  <!-- PROCESSANDO 1 (movido) -->
+  <section data-e="13">
+    <div class="proc">
+      <div class="anel"></div>
+      <div class="pct" id="pct1">0%</div>
+      <div class="lbl">Analisando os sinais informados…</div>
+      <div class="proc-barra"><i id="pb1"></i></div>
+    </div>
+  </section>
+
+  <!-- 10 · ÁUDIO + DEPOIMENTOS -->
+  <section data-e="14">
+    <h2>Ouça este áudio — como se fosse no WhatsApp</h2>
+    <div class="audio">
+      <div class="audio-in">
+        <button class="play" id="btn-audio" aria-label="Ouvir áudio">▶</button>
+        <audio id="aud-grazi" preload="none" src="{%- endraw -%}{{ 'vf-ti-a-68cde2b387.m4a' | asset_url }}{%- raw -%}"></audio>
+        <div class="meio">
+          <div class="nome-a">Graziele Antonini · Farmacêutica responsável</div>
+          <div class="onda" id="onda" aria-hidden="true"></div>
+          <div class="dur" id="dur">1:37</div>
+        </div>
+        <button class="vel" id="vel-audio" type="button" aria-label="Velocidade do áudio: 1,5 vezes">1,5×</button>
+      </div>
+    </div>
+    <div class="rot-dest"><span class="rot-ico">💬</span>
+      <div><div class="rot-t">Relatos recebidos de clientes reais</div>
+      <div class="rot-s">Mensagens enviadas por quem já fez o protocolo</div></div></div>
+    <img class="dep" src="{%- endraw -%}{{ 'vf-ti-i-3f92a7553c.jpg' | asset_url }}{%- raw -%}" alt="Relato de cliente sobre o protocolo VermeFree" loading="lazy">
+    <img class="dep" src="{%- endraw -%}{{ 'vf-ti-i-795c1f5b0f.jpg' | asset_url }}{%- raw -%}" alt="Relato de cliente sobre o protocolo VermeFree" loading="lazy">
+    <img class="dep" src="{%- endraw -%}{{ 'vf-ti-i-aadc548319.jpg' | asset_url }}{%- raw -%}" alt="Relato de cliente sobre o protocolo VermeFree" loading="lazy">
+  </section>
+
+  <!-- 11 · PROCESSANDO 3 -->
+  <section data-e="15">
+    <div class="proc">
+      <div class="anel"></div>
+      <div class="pct" id="pct3">0%</div>
+      <div class="lbl">Cruzando suas respostas com os critérios de exposição…</div>
+      <div class="proc-barra"><i id="pb3"></i></div>
+    </div>
+  </section>
+
+  <!-- 12 · CAPTURA -->
+  <section data-e="16">
+    <h2>Seu diagnóstico está pronto</h2>
+    <p class="sub">Preencha para liberar o resultado e receber o guia de desparasitação infantil
+    no seu WhatsApp.</p>
+    <label for="nome">Seu primeiro nome</label>
+    <input id="nome" type="text" autocomplete="given-name" placeholder="Como quer ser chamada?">
+    <label for="zap">Seu WhatsApp</label>
+    <input id="zap" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000">
+    <p class="privacidade">Usamos seu contato apenas para enviar o resultado e o guia. Você pode
+    pedir para sair a qualquer momento.</p>
+  </section>
+
+  <!-- 13 · RESULTADO -->
+  <section data-e="17">
+    <div class="selo-ok">OS RESULTADOS FORAM PROCESSADOS</div>
+    <div class="aviso-vm" id="aviso-nivel">—</div>
+    <div class="aneis">
+      <div class="anelc">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="40" fill="none" stroke="var(--linha)" stroke-width="11"/>
+          <circle id="a1" cx="50" cy="50" r="40" fill="none" stroke="#DC2626" stroke-width="11"
+            stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251"
+            transform="rotate(-90 50 50)"/>
+          <text class="vlr" x="50" y="57" text-anchor="middle" id="t1">0%</text>
+        </svg>
+        <div class="cap">Sinais de exposição identificados</div>
+      </div>
+      <div class="anelc">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="40" fill="none" stroke="var(--linha)" stroke-width="11"/>
+          <circle id="a2" cx="50" cy="50" r="40" fill="none" stroke="#EA580C" stroke-width="11"
+            stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251"
+            transform="rotate(-90 50 50)"/>
+          <text class="vlr" x="50" y="57" text-anchor="middle" id="t2">0%</text>
+        </svg>
+        <div class="cap">Fatores de risco no dia a dia</div>
+      </div>
+      <div class="anelc">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="40" fill="none" stroke="var(--linha)" stroke-width="11"/>
+          <circle id="a3" cx="50" cy="50" r="40" fill="none" stroke="#CA8A04" stroke-width="11"
+            stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251"
+            transform="rotate(-90 50 50)"/>
+          <text class="vlr" x="50" y="57" text-anchor="middle" id="t3">0%</text>
+        </svg>
+        <div class="cap">Tempo desde a última desparasitação</div>
+      </div>
+      <div class="anelc">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="40" fill="none" stroke="var(--linha)" stroke-width="11"/>
+          <circle id="a4" cx="50" cy="50" r="40" fill="none" stroke="#16A34A" stroke-width="11"
+            stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251"
+            transform="rotate(-90 50 50)"/>
+          <text class="vlr" x="50" y="57" text-anchor="middle" id="t4">0%</text>
+        </svg>
+        <div class="cap">Compatibilidade com o protocolo indicado</div>
+      </div>
+    </div>
+    <h2 id="titulo-prod">O protocolo indicado para o seu filho</h2>
+    <div class="prod-card">
+      <img class="prod-img" id="p-img" src="" alt="Protocolo VermeFree" loading="lazy">
+      <div class="nm" id="p-nome">—</div>
+      <div class="fx" id="p-faixa">—</div>
+      <ul class="of-lista" id="p-itens"></ul>
+    </div>
+    <div class="eixo-t">O que as mães costumam relatar ao longo dos 30 dias</div>
+    <div class="eixo-s">Percentual de relatos que mencionam melhora, por semana</div>
+    <div class="graf">
+      <svg viewBox="0 0 320 150" role="img"
+        aria-label="Relatos de melhora: 21% na semana 1, 48% na semana 2, 74% na semana 3 e 89% ao final dos 30 dias.">
+        <line x1="34" y1="16" x2="310" y2="16" stroke="var(--linha)" stroke-width="1"/>
+        <line x1="34" y1="49" x2="310" y2="49" stroke="var(--linha)" stroke-width="1"/>
+        <line x1="34" y1="82" x2="310" y2="82" stroke="var(--linha)" stroke-width="1"/>
+        <line x1="34" y1="115" x2="310" y2="115" stroke="var(--linha)" stroke-width="1.5"/>
+        <text x="28" y="20" text-anchor="end" font-size="9" fill="#7D9287">100%</text>
+        <text x="28" y="53" text-anchor="end" font-size="9" fill="#7D9287">66%</text>
+        <text x="28" y="86" text-anchor="end" font-size="9" fill="#7D9287">33%</text>
+        <text x="28" y="119" text-anchor="end" font-size="9" fill="#7D9287">0%</text>
+        <polyline id="gr-linha" fill="none" stroke="#16A34A" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round"
+          points="52,98 138,79 224,54 296,26"/>
+        <circle cx="52"  cy="98" r="4.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+        <circle cx="138" cy="79" r="4.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+        <circle cx="224" cy="54" r="4.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+        <circle cx="296" cy="26" r="5.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="52"  y="90"  text-anchor="middle" font-size="10" font-weight="700" fill="#14532D">21%</text>
+        <text x="138" y="71"  text-anchor="middle" font-size="10" font-weight="700" fill="#14532D">48%</text>
+        <text x="224" y="46"  text-anchor="middle" font-size="10" font-weight="700" fill="#14532D">74%</text>
+        <text x="296" y="18"  text-anchor="middle" font-size="10" font-weight="700" fill="#14532D">89%</text>
+        <text x="52"  y="130" text-anchor="middle" font-size="9.5" fill="#4A6154">Semana 1</text>
+        <text x="138" y="130" text-anchor="middle" font-size="9.5" fill="#4A6154">Semana 2</text>
+        <text x="224" y="130" text-anchor="middle" font-size="9.5" fill="#4A6154">Semana 3</text>
+        <text x="296" y="130" text-anchor="middle" font-size="9.5" fill="#4A6154">30 dias</text>
+      </svg>
+      <div class="graf-marcos">
+        <div class="gm"><b>Semana 1</b><span>Sono e apetite costumam ser os primeiros relatos</span></div>
+        <div class="gm"><b>Semana 2-3</b><span>Fase de preparo do fígado e ação do protocolo</span></div>
+        <div class="gm"><b>30 dias</b><span>Ciclo completo, acompanhando a lua</span></div>
+      </div>
+      <div class="graf-fonte">Base: relatos espontâneos de clientes VermeFree.
+      Não é resultado clínico garantido — varia de criança para criança.</div>
+    </div>
+    <div class="alerta">O resultado indica <b>exposição</b>, não diagnóstico médico. Produto
+    fitoterápico — não substitui acompanhamento pediátrico.</div>
+  </section>
+
+  <!-- 14 · VSL -->
+  <section data-e="18">
+    <div class="selo-ok">SEU PROTOCOLO ESTÁ PRONTO ✅</div>
+    <p class="sub">Assista ao vídeo abaixo para liberar o seu protocolo</p>
+
+    <div class="vsl-wrap">
+      <div class="vturb-box">
+        <vturb-smartplayer id="ab-6abfb035308943d3e027ad64" style="display:block;margin:0 auto;width:100%;"></vturb-smartplayer>
+      </div>
+      <span class="vf-libera" id="vf-libera"></span>
+      <div class="vsl-status" id="vsl-status">Assista ao vídeo: sua oferta aparece aqui embaixo durante o vídeo</div>
+    </div>
+
+        <!-- OFERTA NA PRÓPRIA PÁGINA DA VSL (07/10): aparece quando o vídeo chega em GATE -->
+    <div class="oferta-vsl" id="oferta-vsl" hidden>
+
+    <div class="of-topo compacto">
+      <span class="tag">Protocolo liberado</span>
+      <img class="of-img" id="of-img2" src="" alt="Protocolo VermeFree" loading="lazy">
+      <h3 id="of-titulo2">Protocolo Kids VermeFree</h3>
+    </div>
+
+    <div class="pra-voce" id="pra-voce" hidden></div>
+
+    <h2>Quantos protocolos você quer levar?</h2>
+    <p class="dica">O protocolo é feito de 2 a 4× por ano — quanto mais kits, maior o desconto. Toque em <b>Comprar</b> no kit que preferir.</p>
+
+<div class="planos" id="planos" role="group" aria-label="Escolha o kit">
+      <button class="plano" data-q="1" aria-pressed="false">
+        <div class="pl-topo"><span class="pl-qtd">1 Kit</span><span class="pl-off">10% OFF</span></div>
+        <div class="pl-preco"><span class="pl-de" data-de1></span><span class="pl-por" data-por1></span></div>
+        <div class="pl-parc" data-parc1></div>
+        <span class="pl-eco">💚 Economia de <b data-eco1></b></span>
+        <div class="pl-un">Para 1 protocolo completo</div>
+        <span class="pl-btn" data-comprar="1">Comprar 1 kit <b>→</b></span>
+      </button>
+
+      <button class="plano destaque" data-q="2" aria-pressed="false">
+        <span class="fita">⭐ Mais escolhido</span>
+        <div class="pl-topo"><span class="pl-qtd">2 Kits</span><span class="pl-off">12% OFF</span></div>
+        <div class="pl-preco"><span class="pl-de" data-de2></span><span class="pl-por" data-por2></span></div>
+        <div class="pl-parc" data-parc2></div>
+        <span class="pl-eco">💚 Economia de <b data-eco2></b></span>
+        <div class="pl-un">2 protocolos · ou um para cada filho</div>
+        <span class="pl-btn" data-comprar="2">Comprar 2 kits <b>→</b></span>
+      </button>
+
+      <button class="plano" data-q="3" aria-pressed="false">
+        <div class="pl-topo"><span class="pl-qtd">3 Kits</span><span class="pl-off">15% OFF</span></div>
+        <div class="pl-preco"><span class="pl-de" data-de3></span><span class="pl-por" data-por3></span></div>
+        <div class="pl-parc" data-parc3></div>
+        <span class="pl-eco">💚 Economia de <b data-eco3></b></span>
+        <div class="pl-un">Um ano de protocolo · o melhor custo por kit</div>
+        <span class="pl-btn" data-comprar="3">Comprar 3 kits <b>→</b></span>
+      </button>
+    </div>
+
+    
+<div class="urg">🌑 A próxima lua nova está chegando — a primeira fase começa 15 dias antes.</div>
+
+    
+    <div class="garantia">
+      <div class="gi">🛡️</div>
+      <div>
+        <div class="gt">Risco zero para você</div>
+        <div class="gd">Se o produto chegar com qualquer problema, a gente resolve. Pagamento
+        seguro e envio para todo o Brasil.</div>
+      </div>
+    </div>
+
+<div class="selos">
+      <span>🔒 Compra segura</span><span>🚚 Enviamos para todo o Brasil</span>
+      <span>💳 Parcelamos em 12×</span>
+    </div>
+
+    
+
+<div class="of-bloco">
+      <h4>O que vem no seu protocolo</h4>
+      <ul class="of-lista" id="of-itens"></ul>
+    </div>
+
+    <div class="of-bloco">
+      <h4>Como o seu filho vai tomar</h4>
+      <ol class="passos">
+        <li><b>3× ao dia</b>, diluído em 50ml de água — sem comprimido para engolir.</li>
+        <li><b>30 dias</b> seguidos, acompanhando o ciclo completo.</li>
+        <li><b>Fase 1 começa 15 dias antes</b> da lua nova, preparando o fígado.</li>
+      </ol>
+    </div>
+
+<h2>Quem já fez, conta</h2>
+    <p class="dica">Relatos recebidos de clientes reais</p>
+    <div class="deps-of">
+      <img src="{%- endraw -%}{{ 'vf-ti-i-3f92a7553c.jpg' | asset_url }}{%- raw -%}" alt="Relato de cliente sobre o protocolo VermeFree" loading="lazy">
+      <img src="{%- endraw -%}{{ 'vf-ti-i-795c1f5b0f.jpg' | asset_url }}{%- raw -%}" alt="Relato de cliente sobre o protocolo VermeFree" loading="lazy">
+      <img src="{%- endraw -%}{{ 'vf-ti-i-aadc548319.jpg' | asset_url }}{%- raw -%}" alt="Relato de cliente sobre o protocolo VermeFree" loading="lazy">
+    </div>
+
+    
+<h2>Dúvidas que toda mãe tem</h2>
+    <div class="faq">
+      <details><summary>Meu filho vai conseguir tomar?</summary>
+        <p>É líquido e diluído em 50ml de água, três vezes ao dia — sem comprimido para engolir.
+        A maioria das crianças toma sem resistência.</p></details>
+      <details><summary>E se sair alguma coisa nas fezes?</summary>
+        <p>Pode acontecer, e não significa que algo deu errado — significa eliminação, que é o
+        objetivo do processo. Por isso o protocolo tem uma etapa dedicada a apoiar essa saída.</p></details>
+      <details><summary>Quanto tempo dura o tratamento?</summary>
+        <p>30 dias, acompanhando o ciclo completo. Não é dose única justamente porque o parasita
+        se reproduz em fases.</p></details>
+      <details><summary>Preciso falar com o pediatra?</summary>
+        <p>Sempre que tiver dúvida, sim. É um fitoterápico e não substitui acompanhamento
+        pediátrico — a decisão sobre o seu filho é sua, junto com o médico dele.</p></details>
+      <details><summary>Com que frequência devo repetir?</summary>
+        <p>De 2 a 4 vezes por ano. A exposição da criança é contínua — creche, areia, pet — então
+        o cuidado costuma ser de rotina.</p></details>
+    </div>
+
+    
+
+    </div>
+
+    <p class="legal">Produto fitoterápico. Não substitui acompanhamento pediátrico.
+    Resultados variam de criança para criança.</p>
+  </section>
+
+
+  <!-- etapas 19 (protocolo) e 20 (kits) agora ficam dentro da 18, liberadas pelo vídeo -->
+
+  <div class="rodape"><button class="cta" id="cta" disabled>Continuar</button></div>
+</div>
+
+<script>
+(function(){
+  var KIDS=['<b>Tintura de Desparasitação</b> — absinto, alho, cravinho, nogueira, orégano, semente de abóbora',
+            '<b>Fitoterapia potencializadora</b> — cardo mariano, alcachofra, bromelina, papaína, própolis',
+            'Diluído em 50ml de água, 3× ao dia, acompanhando o ciclo',
+            'Líquido — sem comprimido pra criança engolir'];
+  var JUNIOR=['<b>Silimarina</b> — prepara o fígado, começa 15 dias antes',
+              '<b>Tintura + Óleo de Orégano</b> — agem durante todo o ciclo',
+              '<b>Ornitina</b> — apoia a eliminação, tomada à noite',
+              'Dose completa, indicada a partir dos 10 anos'];
+  var IMGS={'2-4':'{%- endraw -%}{{ 'vf-ti-i-fcc54490e6.jpg' | asset_url }}{%- raw -%}','5-9':'{%- endraw -%}{{ 'vf-ti-i-1e1b9dcbf2.jpg' | asset_url }}{%- raw -%}','10+':'{%- endraw -%}{{ 'vf-ti-i-19789d4181.jpg' | asset_url }}{%- raw -%}'};
+  // ── Rastreamento do funil (CRM VermeFree · Supabase quiz-crm) ──
+  var CRM_URL='https://xwusvksjnwydliicjveu.supabase.co/functions/v1/quiz-crm';
+  var SID=(function(){try{var s=sessionStorage.getItem('vf_sid');if(!s){s=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(36).slice(2));sessionStorage.setItem('vf_sid',s)}return s}catch(e){return String(Date.now())+Math.random().toString(36).slice(2)}})();
+  var UTM=(function(){var o={},p=new URLSearchParams(location.search);
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','fbclid','gclid'].forEach(function(k){if(p.get(k))o[k]=p.get(k)});
+    // limpeza: desfaz codificação dupla ("VF+%7C+...") e marca macro da Meta que não foi preenchida ("{{ad.name}}")
+    Object.keys(o).forEach(function(k){var v=o[k];
+      for(var i=0;i<2;i++){try{var d=decodeURIComponent(v.replace(/\+/g,' '));if(d===v)break;v=d}catch(e){break}}
+      if(/\{\{/.test(v))v=(k==='utm_content'?'(anúncio não identificado)':k==='utm_campaign'?'(campanha não identificada)':'');
+      if(v)o[k]=v.trim();else delete o[k];});
+    try{if(Object.keys(o).length)sessionStorage.setItem('vf_utm',JSON.stringify(o));else o=JSON.parse(sessionStorage.getItem('vf_utm')||'{}')}catch(e){}
+    return o})();
+  var BOT=/meta-externalads|facebookexternalhit|facebookcatalog|bot\b|crawler|spider|HeadlessChrome|Lighthouse/i.test(navigator.userAgent);
+  function track(evento,n,dados){
+    if(BOT)return; // robôs de revisão da Meta não contam como visita
+    try{fetch(CRM_URL,{method:'POST',keepalive:true,body:JSON.stringify({action:'evento',sid:SID,evento:evento,etapa:n,dados:dados||{},utm:UTM})}).catch(function(){})}catch(e){}
+  }
+  function px(ev,params,id){try{if(window.fbq)fbq('track',ev,params||{},id?{eventID:id}:undefined)}catch(e){}}
+  function cookie(n){var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):''}
+  function fbc(){var c=cookie('_fbc');if(c)return c;var id=UTM.fbclid;return id?('fb.1.'+Date.now()+'.'+id):''}
+  function respostas(){return {idade:R.idade,sabia:R.sabia,expo:R.expo,sinais:R.sinais,tentou:R.tentou,ultima:R.ultima,exame:R.exame,medo:R.medo,comp:R.comp,acredita:R.acredita}}
+
+  var TOTAL=18, etapa=1;
+  var GATE=232;         // segundo do vídeo (3:52, "clica no botão abaixo do vídeo") em que o botão libera
+  var vslLiberado=false, vslSeg=0, vslTimer=null, vslRodando=false;
+  var R={idade:null,sabia:null,expo:[],sinais:[],tentou:[],ultima:null,exame:null,medo:null,comp:null,acredita:null,nome:'',zap:'',kit:null};
+  var secs=[].slice.call(document.querySelectorAll('section'));
+  var prog=document.getElementById('prog'), cta=document.getElementById('cta');
+
+  function sel(n){var s=secs.filter(function(x){return +x.dataset.e===n})[0];
+    return s?[].slice.call(s.querySelectorAll('.op[aria-pressed="true"]')):[]}
+
+  function ctaEstado(){
+    var ok=false,t='Continuar';
+    if(etapa===1){ok=!!R.idade;t='Iniciar o teste'}
+    else if(etapa===4){ok=!!R.sabia}
+    else if(etapa===2||etapa===3||etapa===5){ok=sel(etapa).length>0;
+      if(etapa===3)t='Sim, percebo pelo menos 1 desses sinais'}
+    else if(etapa===6){ok=!!R.ultima}
+    else if(etapa===7){ok=!!R.exame}
+    else if(etapa===8){ok=!!R.medo}
+    else if(etapa===9){ok=!!R.comp}
+    else if(etapa===11){ok=!!R.acredita}
+    else if(etapa===12){ok=true}
+    else if(etapa===14){ok=true;t='Continuar para o meu resultado'}
+    else if(etapa===16){var n=document.getElementById('nome').value.trim();
+      var z=document.getElementById('zap').value.replace(/\D/g,'');
+      ok=n.length>=2&&z.length>=10;t='Ver meu diagnóstico'}
+    else if(etapa===17){ok=true;t='Liberar meu protocolo'}
+    else if(etapa===18){ok=vslLiberado&&!!R.kit;t=!vslLiberado?'Assista ao vídeo para liberar':(R.kit?('Comprar '+R.kit+' kit'+(R.kit>1?'s':'')+' agora'):'Escolha uma opção acima')}
+    else if(etapa===19){ok=true;t='Quero o meu protocolo'}
+    else if(etapa===20){ok=!!R.kit;t=R.kit?('Comprar '+R.kit+' kit'+(R.kit>1?'s':'')+' agora'):'Escolha uma opção acima'}
+    cta.disabled=!ok; cta.textContent=t;
+    cta.style.display=(etapa===1||etapa===10||etapa===13||etapa===15)?'none':'block';
+  }
+
+  function vai(n){
+    var au=document.getElementById('aud-grazi'); if(au&&!au.paused)au.pause();
+    if(etapa===18&&n!==18)pausaVSL();
+    etapa=n;
+    track('etapa',n,{idade:R.idade});
+    if(n===2)px('ViewContent',{content_name:'Teste de Parasitose Infantil'},'vc-'+SID);
+    secs.forEach(function(s){s.classList.toggle('on',+s.dataset.e===n)});
+    prog.style.width=Math.round((n-1)/(TOTAL-1)*100)+'%';
+    window.scrollTo({top:0,behavior:'instant'});
+    ctaEstado();
+    if(n===10)barra('pb2',8500,function(){vai(11)});
+    if(n===13)anima('pct1','pb1',function(){vai(14)});
+    if(n===15)anima('pct3','pb3',function(){resultado();vai(16)});
+    if(n===17)desenhaAneis();
+    if(n===19)montaProtocolo();
+    if(n===20)montaOferta();
+    document.querySelector('.rodape').classList.toggle('fixo',n===20);
+    if(n===18)preparaVSL();
+    if(n===14&&window.__tocaAudio)window.__tocaAudio();
+  }
+
+  function anima(idPct,idBar,fim){
+    var p=0,el=document.getElementById(idPct),b=document.getElementById(idBar);
+    var t=setInterval(function(){
+      p+=Math.random()*4+1.6; if(p>=100){p=100;clearInterval(t);setTimeout(fim,600)}
+      el.textContent=Math.floor(p)+'%'; b.style.width=p+'%';
+    },190);
+  }
+  function barra(id,ms,fim){
+    var b=document.getElementById(id); b.style.transition='width '+ms+'ms linear';
+    setTimeout(function(){b.style.width='100%'},60); setTimeout(fim,ms+400);
+  }
+
+  document.addEventListener('click',function(ev){
+    var b=ev.target.closest('.op'); if(!b)return;
+    var multi=b.classList.contains('multi'), grupo=b.parentElement;
+    if(!multi){
+      [].slice.call(grupo.querySelectorAll('.op')).forEach(function(o){o.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      if(etapa===1){R.idade=b.dataset.v; setTimeout(function(){if(etapa===1)vai(2)},220);}
+      if(etapa===4)R.sabia=b.dataset.v;
+      if(etapa===6)R.ultima=b.dataset.v;
+      if(etapa===7)R.exame=b.dataset.v;
+      if(etapa===8)R.medo=b.dataset.v;
+      if(etapa===9)R.comp=b.dataset.v;
+      if(etapa===11)R.acredita=b.dataset.v;
+    }else{
+      b.setAttribute('aria-pressed', b.getAttribute('aria-pressed')==='true'?'false':'true');
+      var v=sel(etapa).map(function(o){return o.dataset.v});
+      if(etapa===2)R.expo=v;
+      if(etapa===3)R.sinais=v;
+      if(etapa===5)R.tentou=v;
+    }
+    ctaEstado();
+  });
+
+  document.getElementById('planos').addEventListener('click',function(ev){
+    var p=ev.target.closest('.plano'); if(!p)return;
+    [].slice.call(this.querySelectorAll('.plano')).forEach(function(x){x.setAttribute('aria-pressed','false')});
+    p.setAttribute('aria-pressed','true');
+    R.kit=+p.dataset.q;
+    ctaEstado();
+    if(ev.target.closest('.pl-btn')){irCheckout();return}
+    track('etapa',20,{kit:R.kit,idade:R.idade,toque:'kit'});
+  });
+
+  ['nome','zap'].forEach(function(id){document.getElementById(id).addEventListener('input',ctaEstado)});
+  document.getElementById('zap').addEventListener('input',function(e){
+    var v=e.target.value.replace(/\D/g,'').slice(0,11);
+    if(v.length>6)v='('+v.slice(0,2)+') '+v.slice(2,7)+'-'+v.slice(7);
+    else if(v.length>2)v='('+v.slice(0,2)+') '+v.slice(2);
+    else if(v.length>0)v='('+v;
+    e.target.value=v;
+  });
+
+  var P={};
+  function resultado(){
+    R.nome=document.getElementById('nome').value.trim();
+    R.zap=document.getElementById('zap').value;
+    var nS=R.sinais.length, nE=R.expo.length;
+    P.sinais=Math.min(94,Math.max(34,nS*9+30));
+    P.expo=Math.min(92,Math.max(36,nE*13+30));
+    // tempo desde a ultima desparasitacao: usa a resposta real da etapa 6
+    var T={'nunca':92,'+2anos':84,'1-2anos':68,'-1ano':46};
+    P.tempo=T[R.ultima]!==undefined?T[R.ultima]:70;
+    // quem ja tentou sem resolver, ou teve exame normal com sintomas, tem exposicao maior
+    if(R.exame==='deu-normal')P.sinais=Math.min(96,P.sinais+8);
+    if(R.tentou&&R.tentou.length&&R.tentou.indexOf('nada')===-1)P.expo=Math.min(95,P.expo+7);
+    // compatibilidade real: idade definida + perfil respondido
+    P.prot=88;
+    if(R.idade)P.prot+=6;
+    if(R.medo)P.prot+=4;
+    P.prot=Math.min(98,P.prot);
+    var media=(P.sinais+P.expo+P.tempo)/3;
+    var av=document.getElementById('aviso-nivel');
+    if(media>=62){av.textContent='⚠️ ALTA EXPOSIÇÃO — DESPARASITAÇÃO INDICADA';}
+    else if(media>=45){av.textContent='⚠️ EXPOSIÇÃO MODERADA — DESPARASITAÇÃO INDICADA';}
+    else{av.textContent='EXPOSIÇÃO PRESENTE — DESPARASITAÇÃO PREVENTIVA INDICADA';
+      av.style.background='var(--ambar-bg)';av.style.color='var(--ambar)';
+      av.style.borderColor='var(--ambar)';}
+    var prod,itens;
+    if(R.idade==='5-9'){prod={n:'Protocolo Kids · 5 a 9 anos',c:'Protocolo Kids',f:'Fitoterápico · 2 frascos líquidos de 250ml',p:'R$ 389'};itens=KIDS}
+    else if(R.idade==='10+'){prod={n:'Protocolo Júnior · 10 anos ou mais',c:'Protocolo Júnior',f:'Fitoterápico · 4 frascos · dose completa',p:'R$ 347'};itens=JUNIOR}
+    else{prod={n:'Protocolo Kids · 2 a 4 anos',c:'Protocolo Kids',f:'Fitoterápico · 2 frascos líquidos de 250ml',p:'R$ 270'};itens=KIDS}
+    document.getElementById('p-nome').textContent=prod.n;
+    document.getElementById('p-faixa').textContent=prod.f;
+
+    var ul=document.getElementById('p-itens'); ul.innerHTML='';
+    itens.forEach(function(t){var li=document.createElement('li');
+      li.innerHTML='<span class="ck">✓</span><span>'+t+'</span>';ul.appendChild(li)});
+    document.getElementById('p-img').src=IMGS[R.idade||'2-4'];
+    // primeiro nome, capitalizado (a pessoa pode digitar tudo minusculo ou o nome completo)
+    var pn=(R.nome||'').split(/\s+/)[0];
+    if(pn)pn=pn.charAt(0).toUpperCase()+pn.slice(1).toLowerCase();
+    var tit=document.getElementById('titulo-prod');
+    tit.textContent = pn ? (pn+', o protocolo indicado para o seu filho é o '+prod.c)
+                         : ('O protocolo indicado para o seu filho é o '+prod.c);
+  }
+
+  // Checkout Shopify: produto da faixa etária × quantidade de kits + cupom da quantidade
+  var VARIANTE={'2-4':'48772145250523','5-9':'48772147085531','10+':'48772143415515'};
+  var CUPOM={1:'QUIZ10',2:'QUIZ12',3:'QUIZ15'};
+  function linkCheckout(){
+    var v=VARIANTE[R.idade]||VARIANTE['2-4'], q=R.kit||1;
+    var url='https://vermefree.com.br/cart/'+v+':'+q+'?discount='+CUPOM[q]+'&attributes%5Bquiz_sid%5D='+encodeURIComponent(SID);
+    var p=new URLSearchParams(location.search);
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','fbclid','gclid'].forEach(function(k){
+      if(p.get(k))url+='&'+k+'='+encodeURIComponent(p.get(k));
+    });
+    return url;
+  }
+
+  function brl(v){return 'R$ '+v.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+
+  function montaProtocolo(){
+    var nome,sub,itens;
+    if(R.idade==='5-9'){nome='Protocolo Kids · 5 a 9 anos';
+      sub='Fitoterápico · 2 frascos líquidos de 250ml<br>tratamento de 30 dias acompanhando o ciclo';itens=KIDS}
+    else if(R.idade==='10+'){nome='Protocolo Júnior · 10 anos ou mais';
+      sub='Fitoterápico · 4 frascos · dose completa<br>tratamento de 30 dias acompanhando o ciclo';itens=JUNIOR}
+    else{nome='Protocolo Kids · 2 a 4 anos';
+      sub='Fitoterápico · 2 frascos líquidos de 250ml<br>tratamento de 30 dias acompanhando o ciclo';itens=KIDS}
+    var t1=document.getElementById('of-titulo'),s1=document.getElementById('of-sub'),i1=document.getElementById('of-img');
+    if(t1)t1.textContent=nome; if(s1)s1.innerHTML=sub; if(i1)i1.src=IMGS[R.idade||'2-4'];
+    var ul=document.getElementById('of-itens'); ul.innerHTML='';
+    itens.forEach(function(t){var li=document.createElement('li');
+      li.innerHTML='<span class="ck">✓</span><span>'+t+'</span>';ul.appendChild(li)});
+  }
+
+  // Bloco "pensado a partir das suas respostas": só fatos já ditos na VSL/FAQ
+  function praVoce(){
+    var el=document.getElementById('pra-voce'); if(!el)return;
+    var it=[], tentou=R.tentou||[];
+    if(tentou.indexOf('farmacia')>-1)it.push(['💊','Você já deu <b>vermífugo de farmácia</b>.','Ele é de dose única e age só naquele dia, mas os ovos viram vermes de novo semanas depois. Por isso o protocolo dura <b>30 dias</b>, acompanhando o ciclo completo.']);
+    if(R.exame==='deu-normal')it.push(['📋','O <b>exame de fezes deu normal</b>.','Uma amostra de um único dia pode não mostrar tudo. Por isso o teste olha também os sinais do dia a dia que você marcou.']);
+    if(R.medo==='quimica')it.push(['🌿','Seu receio é dar <b>remédio forte demais</b>.','O protocolo é <b>fitoterápico</b>, líquido e diluído em água. Na dúvida, fale com o pediatra: a decisão é sua, junto com ele.']);
+    else if(R.medo==='aceita')it.push(['🥤','Seu receio é ele <b>não aceitar tomar</b>.','É líquido, diluído em 50ml de água, três vezes ao dia, sem comprimido para engolir.']);
+    else if(R.medo==='fezes')it.push(['🔎','Seu receio é <b>ver algo saindo nas fezes</b>.','Se acontecer, não significa que algo deu errado: é a eliminação, o objetivo do processo. O protocolo tem uma etapa só para apoiar essa saída.']);
+    else if(R.medo==='saber')it.push(['🤔','Você <b>não sabe se ele realmente precisa</b>.','Os sinais que você marcou são um bom ponto de partida para conversar com o pediatra, e o protocolo é fitoterápico.']);
+    if(!it.length&&(R.sinais||[]).length)it.push(['📝','Você marcou <b>'+R.sinais.length+' sina'+(R.sinais.length>1?'is':'l')+'</b> no dia a dia do seu filho.','O protocolo dura 30 dias, acompanhando o ciclo completo, e é fitoterápico.']);
+    if(!it.length){el.hidden=true;return}
+    el.innerHTML='<p class="pv-t">Pensado a partir das suas respostas</p><ul>'+it.slice(0,3).map(function(x){
+      return '<li><span class="pv-i">'+x[0]+'</span><span>'+x[1]+' '+x[2]+'</span></li>'}).join('')+'</ul>';
+    el.hidden=false;
+  }
+
+  function montaOferta(){
+    var base, nome, sub, itens;
+    if(R.idade==='5-9'){base=389;nome='Protocolo Kids · 5 a 9 anos';
+      sub='Fitoterápico · 2 frascos líquidos de 250ml<br>tratamento de 30 dias acompanhando o ciclo';itens=KIDS}
+    else if(R.idade==='10+'){base=347;nome='Protocolo Júnior · 10 anos ou mais';
+      sub='Fitoterápico · 4 frascos · dose completa<br>tratamento de 30 dias acompanhando o ciclo';itens=JUNIOR}
+    else{base=270;nome='Protocolo Kids · 2 a 4 anos';
+      sub='Fitoterápico · 2 frascos líquidos de 250ml<br>tratamento de 30 dias acompanhando o ciclo';itens=KIDS}
+
+    document.getElementById('of-titulo2').textContent=nome;
+    document.getElementById('of-img2').src=IMGS[R.idade||'2-4'];
+
+    [[1,.10],[2,.12],[3,.15]].forEach(function(x){
+      var q=x[0], d=x[1], cheio=base*q, fin=cheio*(1-d);
+      document.querySelector('[data-de'+q+']').textContent=brl(cheio);
+      document.querySelector('[data-por'+q+']').textContent=brl(fin);
+      document.querySelector('[data-parc'+q+']').innerHTML='<b class="tresx">3× de '+brl(fin/3)+' sem juros</b>'+
+        '<span class="ou12"> ou 12× de '+brl(fin/12)+'</span>';
+      document.querySelector('[data-eco'+q+']').textContent=brl(cheio-fin);
+    });
+    if(!R.kit){R.kit=2;var pre=document.querySelector('.plano[data-q="2"]');if(pre)pre.setAttribute('aria-pressed','true')}
+    praVoce(); ctaEstado();
+  }
+
+
+  function liberaVSL(){
+    if(vslLiberado)return; vslLiberado=true;
+    track('vsl_liberado',18,{idade:R.idade});
+    var st=document.getElementById('vsl-status');
+    st.textContent='✅ Sua oferta foi liberada logo abaixo do vídeo'; st.classList.add('ok');
+    // a oferta aparece na mesma página, sem trocar de tela (o vídeo continua tocando)
+    montaProtocolo(); montaOferta();
+    var of=document.getElementById('oferta-vsl'); of.hidden=false; of.classList.add('chegou');
+    document.querySelector('.rodape').classList.add('fixo');
+    track('etapa',19,{idade:R.idade}); track('etapa',20,{idade:R.idade,via:'vsl'});
+    ctaEstado();
+    setTimeout(function(){var r=of.getBoundingClientRect();window.scrollBy({top:r.top-90,behavior:'smooth'})},350);
+  }
+  function preparaVSL(){
+    if(document.querySelector('script[data-vf-vturb]'))return;
+    var s=document.createElement('script');
+    s.src='https://scripts.converteai.net/a3ef1a27-d64a-4938-8823-9a33a088a238/ab-test/6abfb035308943d3e027ad64/player.js'; s.async=true; s.setAttribute('data-vf-vturb','1');
+    document.head.appendChild(s);
+    var pl=document.querySelector('vturb-smartplayer'), pronto=false;
+    // a Vturb mostra .vf-libera quando o vídeo chega em GATE segundos (persist: quem já viu volta liberado)
+    pl.addEventListener('player:ready',function(){
+      pronto=true;
+      try{pl.displayHiddenElements(GATE,['.vf-libera'],{persist:true})}catch(e){liberaVSL()}
+    });
+    vslTimer=setInterval(function(){
+      var el=document.getElementById('vf-libera');
+      if(el&&getComputedStyle(el).display!=='none'){clearInterval(vslTimer);liberaVSL()}
+    },500);
+    // se o player não carregar (bloqueio, rede), o funil não pode travar
+    setTimeout(function(){if(!pronto)liberaVSL()},15000);
+  }
+  function pausaVSL(){
+    var pl=document.querySelector('vturb-smartplayer'); if(!pl)return;
+    var v=pl.querySelector('video')||(pl.shadowRoot&&pl.shadowRoot.querySelector('video'));
+    if(v&&!v.paused)v.pause();
+  }
+
+  function desenhaAneis(){
+    [['a1','t1',P.sinais],['a2','t2',P.expo],['a3','t3',P.tempo],['a4','t4',P.prot]].forEach(function(x,i){
+      var c=document.getElementById(x[0]),t=document.getElementById(x[1]),v=x[2]||0;
+      setTimeout(function(){
+        c.style.transition='stroke-dashoffset 1.1s cubic-bezier(.4,0,.2,1)';
+        c.style.strokeDashoffset=String(251-(251*v/100));
+        var n=0,iv=setInterval(function(){n+=Math.ceil(v/22);if(n>=v){n=v;clearInterval(iv)}
+          t.textContent=n+'%'},45);
+      },160+i*180);
+    });
+  }
+
+  var saindo=false;
+  function irCheckout(){
+    if(saindo)return; saindo=true;
+    cta.textContent='Redirecionando para o pagamento…'; cta.disabled=true;
+    var BASE={'2-4':270,'5-9':389,'10+':347}, DESC={1:.10,2:.12,3:.15}, q=R.kit||1, val=Math.round((BASE[R.idade]||270)*q*(1-DESC[q])*100)/100;
+    px('InitiateCheckout',{value:val,currency:'BRL',num_items:q},'ic-'+SID);
+    track('checkout',21,{kit:R.kit,idade:R.idade});
+    location.href=linkCheckout();
+    setTimeout(function(){saindo=false;ctaEstado()},4000);
+  }
+  // destrava o áudio no último toque antes da etapa 14 (iPhone/Instagram só deixam tocar sozinho depois de um toque)
+  var audDestravado=false;
+  function destravaAudio(){
+    if(audDestravado)return; audDestravado=true;
+    var a=document.getElementById('aud-grazi'); if(!a)return;
+    try{a.muted=true;var pr=a.play();
+      var volta=function(){a.pause();a.currentTime=0;a.muted=false};
+      if(pr&&pr.then)pr.then(volta,function(){a.muted=false;audDestravado=false});else volta();
+    }catch(e){a.muted=false;audDestravado=false}
+  }
+  cta.addEventListener('click',function(){
+    if(etapa===11||etapa===12)destravaAudio();
+    if(etapa===20||(etapa===18&&vslLiberado)){irCheckout();return}
+    if(etapa===16){
+      resultado();
+      px('Lead',{content_name:'Teste de Parasitose Infantil'},'lead-'+SID);
+      track('lead',16,{nome:R.nome,whatsapp:R.zap,idade:R.idade,respostas:respostas(),fbp:cookie('_fbp'),fbc:fbc(),url:location.href.split('#')[0]});
+    }
+    vai(etapa+1);
+  });
+
+  var onda=document.getElementById('onda'), ONDA=[3, 4, 10, 11, 15, 15, 4, 3, 14, 3, 10, 7, 9, 3, 22, 3, 6, 14, 15, 15, 16, 12, 16, 14, 13, 10, 7, 16, 3, 15, 18, 19, 3, 14, 3, 16, 9, 12, 14, 18, 10, 15];
+  ONDA.forEach(function(h){var b=document.createElement('i');b.style.height=h+'px';onda.appendChild(b)});
+  var aud=document.getElementById('aud-grazi'), btA=document.getElementById('btn-audio'),
+      durEl=document.getElementById('dur'), barras=[].slice.call(onda.querySelectorAll('i'));
+  function mmssA(t){t=Math.floor(t);return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+  // velocidade estilo WhatsApp: começa em 1,5× e alterna 1× → 1,5× → 2×
+  var VELS=[1,1.5,2], vel=1.5, velBt=document.getElementById('vel-audio');
+  function aplicaVel(){aud.defaultPlaybackRate=vel;aud.playbackRate=vel;
+    velBt.textContent=String(vel).replace('.',',')+'×';velBt.setAttribute('aria-label','Velocidade do áudio: '+String(vel).replace('.',',')+' vezes');
+    velBt.classList.toggle('rapido',vel>1)}
+  aplicaVel();
+  velBt.addEventListener('click',function(){vel=VELS[(VELS.indexOf(vel)+1)%VELS.length];aplicaVel()});
+  aud.addEventListener('loadedmetadata',aplicaVel);
+  btA.addEventListener('click',function(){
+    btA.classList.remove('chama');
+    if(aud.paused){aplicaVel();aud.play();}else{aud.pause();}
+  });
+  // ao abrir a etapa, tenta tocar sozinho em 1,5×; se o navegador bloquear, o botão pulsa chamando o toque
+  window.__tocaAudio=function(){
+    aplicaVel();
+    var pr; try{pr=aud.play()}catch(e){}
+    if(pr&&pr.catch)pr.catch(function(){btA.classList.add('chama')});
+  };
+  aud.addEventListener('play',function(){btA.textContent='❚❚';btA.setAttribute('aria-label','Pausar áudio')});
+  aud.addEventListener('pause',function(){btA.textContent='▶';btA.setAttribute('aria-label','Ouvir áudio')});
+  aud.addEventListener('timeupdate',function(){
+    var p=aud.duration?aud.currentTime/aud.duration:0, k=Math.floor(p*barras.length);
+    barras.forEach(function(x,j){x.classList.toggle('ativo',j<k)});
+    durEl.textContent=mmssA(aud.currentTime);
+  });
+  aud.addEventListener('ended',function(){
+    barras.forEach(function(x){x.classList.add('ativo')});
+    durEl.textContent=mmssA(aud.duration);
+  });
+  // clicar na onda pula para o trecho
+  onda.addEventListener('click',function(e){
+    if(!aud.duration)return; var r=onda.getBoundingClientRect();
+    aud.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*aud.duration;
+  });
+
+  vai(1);
+})();
+</script>
+
+{%- endraw -%}
+
+{% schema %}
+{ "name": "VF Teste infantil (quiz)", "settings": [] }
+{% endschema %}

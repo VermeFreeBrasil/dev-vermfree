@@ -1,0 +1,269 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {},
+      "disabled": true
+    },
+    "avaliacoes": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_all_reviews": {
+          "type": "shopify://apps/judge-me-reviews/blocks/all_reviews_page/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "max_width": 1200,
+            "review_source": "all",
+            "show_all_reviews_in_same_tab": false,
+            "show_first": "product",
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_all_reviews"
+      ],
+      "settings": {}
+    },
+    "faq": {
+      "type": "vf-faq-pais",
+      "blocks": {
+        "pergunta_1": {
+          "type": "question",
+          "settings": {
+            "question": "O VermeFree funciona mesmo?",
+            "answer": "<p>O VermeFree é um <strong>suplemento natural</strong>, à base de plantas, usado em um protocolo de 30 dias. A melhor resposta vem de quem já fez: as avaliações nesta página foram enviadas por clientes. Cada organismo responde de um jeito, e o produto não substitui a avaliação de um profissional de saúde.</p>"
+          }
+        },
+        "pergunta_2": {
+          "type": "question",
+          "settings": {
+            "question": "As avaliações são reais?",
+            "answer": "<p>Sim. Elas são enviadas pelos próprios clientes pela plataforma de avaliações <strong>Judge.me</strong>. As marcadas como compra verificada vêm de pedidos feitos na loja VermeFree.</p>"
+          }
+        },
+        "pergunta_3": {
+          "type": "question",
+          "settings": {
+            "question": "Como deixo a minha avaliação?",
+            "answer": "<p>Depois da compra, você recebe um e-mail do Judge.me para avaliar. Você também pode avaliar direto na página do produto que comprou.</p>"
+          }
+        },
+        "pergunta_4": {
+          "type": "question",
+          "settings": {
+            "question": "Quanto tempo dura o protocolo?",
+            "answer": "<p><strong>30 dias</strong>, começando na Lua Nova. O cronograma completo chega por e-mail no dia da compra.</p>"
+          }
+        },
+        "pergunta_5": {
+          "type": "question",
+          "settings": {
+            "question": "Tem versão para crianças?",
+            "answer": "<p>Sim. Há protocolos com dose por idade para <a href='/products/antiparasitario-infantil-natural-vermefree-kids-2-a-4-anos'>crianças de 2 a 4 anos</a> e <a href='/products/antiparasitario-infantil-natural-vermefree-kids-5-a-9-anos'>de 5 a 9 anos</a>. Para menores de 2 anos, não use. Em caso de dúvida, fale com o pediatra.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "pergunta_1",
+        "pergunta_2",
+        "pergunta_3",
+        "pergunta_4",
+        "pergunta_5"
+      ],
+      "settings": {
+        "eyebrow": "Antes de decidir",
+        "heading": "Dúvidas sobre o VermeFree",
+        "subheading": ""
+      }
+    },
+    "cta": {
+      "type": "vf-cta-final",
+      "settings": {
+        "heading": "Escolha o seu protocolo.",
+        "subheading": "Garantia de 7 dias · 3x sem juros · App em toda compra",
+        "button_label": "Adicionar ao carrinho",
+        "background_color": "#5ebc43",
+        "text_color": "#ffffff",
+        "layout": "home",
+        "product": "protocolo-desparasitacao-adulto-vermefree",
+        "deadline_tpl": "Peça até {prazo} para começar no ciclo de {lua}.",
+        "deadline_fallback": "Comece no próximo ciclo da lua nova.",
+        "capture_text": "Ainda não vai comprar? Receba o lembrete da próxima lua nova.",
+        "capture_button": "Me avisar",
+        "capture_tags": "newsletter,funciona-cta",
+        "capture_success": "Pronto! Você vai receber o lembrete da próxima lua nova.",
+        "button_link": "/#vf-protocolos",
+        "add_tpl": "Adicionar ao carrinho · {nome}",
+        "more_label": "Quer mais de um? Monte o protocolo da casa"
+      },
+      "blocks": {
+        "k_adulto": {
+          "type": "kit",
+          "settings": {
+            "product": "protocolo-desparasitacao-adulto-vermefree",
+            "name": "Adulto",
+            "image": "shopify://shop_images/vf-pv2-adulto.png"
+          }
+        },
+        "k_familia": {
+          "type": "kit",
+          "settings": {
+            "product": "kit-familia-vermefree-2-adultos-2-criancas",
+            "name": "Kit Família",
+            "image": "shopify://shop_images/vf-pv2-kit-familia.png",
+            "discount_pct": 0
+          }
+        },
+        "k_kids24": {
+          "type": "kit",
+          "settings": {
+            "product": "antiparasitario-infantil-natural-vermefree-kids-2-a-4-anos",
+            "name": "Kids 2 a 4",
+            "image": "shopify://shop_images/vf-pv2-kids-2a4.png"
+          }
+        },
+        "k_kids59": {
+          "type": "kit",
+          "settings": {
+            "product": "antiparasitario-infantil-natural-vermefree-kids-5-a-9-anos",
+            "name": "Kids 5 a 9",
+            "image": "shopify://shop_images/vf-pv2-kids-5a9.png"
+          }
+        }
+      },
+      "block_order": [
+        "k_adulto",
+        "k_kids24",
+        "k_kids59",
+        "k_familia"
+      ]
+    },
+    "hero": {
+      "type": "vf-funciona-hero",
+      "settings": {
+        "eyebrow": "Avaliações de clientes",
+        "show_page_content": true,
+        "button_label": "Ler as avaliações",
+        "button_link": "#todas-avaliacoes",
+        "source_line": "Enviadas por clientes pela plataforma Judge.me.",
+        "fallback_rating": "4,9",
+        "fallback_count": 0
+      }
+    },
+    "historias": {
+      "type": "vf-funciona-historias",
+      "settings": {
+        "eyebrow": "Histórias em destaque",
+        "heading": "Quem fez, conta.",
+        "subheading": "Trechos de avaliações publicadas no Judge.me, do jeito que foram escritos.",
+        "stories_title": "Clientes marcando a gente",
+        "note": ""
+      },
+      "blocks": {
+        "rev_1": {
+          "type": "review",
+          "settings": {
+            "name": "Ana Paula Lins",
+            "rating": 5,
+            "text": "Estou quase terminando o protocolo, mas já vi melhoras na minha filha, e depois farei no restante da família. Indico o vermefree para aqueles que ainda tem receio, vale muito a pena.",
+            "verified": false,
+            "product_label": "Kids 2 a 4 anos",
+            "product": "antiparasitario-infantil-natural-vermefree-kids-2-a-4-anos",
+            "photo_url": "https://review-images.judgeme.com/vermefree/1793196275__image__original.jpg?quality=80&width=640"
+          }
+        },
+        "rev_2": {
+          "type": "review",
+          "settings": {
+            "name": "Anônimo",
+            "rating": 5,
+            "text": "Foi ótimo, sinto muito mais vitalidade e leveza no corpo, e a digestão funcionando melhor. Com certeza farei novamente daqui há 3 meses.",
+            "verified": true,
+            "product_label": "Protocolo Adulto",
+            "product": "protocolo-desparasitacao-adulto-vermefree"
+          }
+        },
+        "rev_3": {
+          "type": "review",
+          "settings": {
+            "name": "Biafagundesamaral",
+            "rating": 5,
+            "text": "Ainda estou terminando o protocolo, mas achei os ingredientes muito bons, principalmente o óleo essencial de orégano, dá pra ver e sentir que é bem forte.",
+            "verified": false,
+            "product_label": "Protocolo Adulto",
+            "product": "protocolo-desparasitacao-adulto-vermefree"
+          }
+        },
+        "rev_4": {
+          "type": "review",
+          "settings": {
+            "name": "Dione",
+            "rating": 5,
+            "text": "Indico de olhos fechados",
+            "verified": false,
+            "product_label": "Kit Família",
+            "product": "kit-familia-vermefree-2-adultos-2-criancas"
+          }
+        },
+        "story_1": {
+          "type": "story",
+          "settings": {
+            "asset": "vf-depoimento-05.jpg",
+            "alt": "Story de cliente marcando a VermeFree"
+          }
+        },
+        "story_2": {
+          "type": "story",
+          "settings": {
+            "asset": "vf-depoimento-04.jpg",
+            "alt": "Story de cliente marcando a VermeFree"
+          }
+        },
+        "story_3": {
+          "type": "story",
+          "settings": {
+            "asset": "vf-depoimento-06.jpg",
+            "alt": "Story de cliente marcando a VermeFree"
+          }
+        }
+      },
+      "block_order": [
+        "rev_1",
+        "rev_2",
+        "rev_3",
+        "rev_4",
+        "story_1",
+        "story_2",
+        "story_3"
+      ]
+    },
+    "todas": {
+      "type": "vf-funciona-todas",
+      "settings": {
+        "eyebrow": "Judge.me",
+        "heading": "Todas as avaliações",
+        "subheading": "Filtre por produto, veja as fotos ou deixe a sua.",
+        "max_width": 1120,
+        "font_size": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "hero",
+    "historias",
+    "todas",
+    "avaliacoes",
+    "faq",
+    "cta"
+  ]
+}

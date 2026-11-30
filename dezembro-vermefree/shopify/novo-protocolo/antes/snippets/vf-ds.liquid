@@ -1,0 +1,58 @@
+{%- comment -%}
+  vf-ds — Sistema visual único do site, tirado da LP do Protocolo Adulto
+  (a peça que o Pedro aprovou como referência da marca).
+  Floresta #153c2c / #102e23, lima #c0de96, papel #fbfaf5, Caprasimo + Inter.
+  Todas as seções vfl-* usam só estas variáveis e classes.
+  Também carrega a trava do 11/11 (vf-trava-1111), que só age de 01/11 00h a 11/11 07h.
+{%- endcomment -%}
+{%- render 'vf-trava-1111' -%}
+<style>
+  :root {
+    --vf-forest: #153c2c;
+    --vf-deep: #102e23;
+    --vf-lime: #c0de96;
+    --vf-lime-2: #d1e8b2;
+    --vf-paper: #fbfaf5;
+    --vf-sage: #e9efdf;
+    --vf-still: #eee9d9;
+    --vf-ink: #193b2c;
+    --vf-muted: #53675b;
+    --vf-line: #dce3d7;
+    --vf-leaf: #5e8c43;
+    --vf-amber: #a86820;
+    --vf-radius: 24px;
+  }
+  .vfl { background: var(--vf-paper); color: var(--vf-ink); font-family: Inter, Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+  .vfl *, .vfl *::before, .vfl *::after { box-sizing: border-box; }
+  .vfl h1, .vfl h2, .vfl h3, .vfl p { margin: 0; }
+  .vfl h1, .vfl h2, .vfl .vfl-display { font-family: Caprasimo, Georgia, serif; font-weight: 400; line-height: 1.08; letter-spacing: -.035em; }
+  .vfl h1 { font-size: clamp(2.6rem, 5.2vw, 5.2rem); }
+  .vfl h2 { font-size: clamp(2.1rem, 4vw, 3.6rem); }
+  .vfl h3 { font-size: 1.15rem; line-height: 1.3; }
+  .vfl h1 em, .vfl h2 em { font-style: normal; color: var(--vf-leaf); }
+  .vfl--dark h1 em, .vfl--dark h2 em { color: var(--vf-lime); }
+  .vfl-wrap { width: min(1180px, calc(100% - 64px)); margin: 0 auto; }
+  .vfl-section { padding: 100px 0; }
+  .vfl-eyebrow { font-size: .78rem; text-transform: uppercase; font-weight: 700; letter-spacing: .16em; margin-bottom: 20px; color: var(--vf-leaf); }
+  .vfl--dark .vfl-eyebrow { color: var(--vf-lime); }
+  .vfl-lede { font-size: 1.08rem; color: var(--vf-muted); margin-top: 22px; line-height: 1.75; max-width: 60ch; }
+  .vfl--dark { background: var(--vf-forest); color: var(--vf-paper); }
+  .vfl--deep { background: var(--vf-deep); color: var(--vf-paper); }
+  .vfl--dark .vfl-lede, .vfl--deep .vfl-lede { color: #dae5d8; }
+  .vfl--sage { background: var(--vf-sage); }
+  .vfl-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 15px 28px; border-radius: 100px; border: 1px solid transparent;
+    background: var(--vf-forest); color: #fff; text-decoration: none; font-weight: 650; text-align: center; line-height: 1.4; transition: background .2s, transform .2s; }
+  .vfl-btn:hover { background: #24593e; transform: translateY(-2px); }
+  .vfl-btn--light { background: var(--vf-lime); color: var(--vf-deep); }
+  .vfl-btn--light:hover { background: var(--vf-lime-2); }
+  .vfl-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .vfl-pills span { border: 1px solid #cbd8c5; border-radius: 40px; padding: 8px 14px; font-size: .8rem; }
+  .vfl-top { display: flex; justify-content: space-between; gap: 32px; align-items: end; margin-bottom: 44px; }
+  .vfl-top p { max-width: 38ch; color: var(--vf-muted); }
+  @media (max-width: 760px) {
+    .vfl-wrap { width: calc(100% - 40px); }
+    .vfl-section { padding: 64px 0; }
+    .vfl-top { display: block; }
+    .vfl-top p { margin-top: 16px; }
+  }
+</style>

@@ -1,0 +1,46 @@
+{%- comment -%}
+  vf-depoimentos — "Quem fez, conta" na Home. A fila sai do snippet vf-depoimentos-lista, que lê a lista
+  única de depoimentos (Conteúdo > Metaobjetos > Depoimento). As páginas de produto usam o mesmo snippet
+  pelo VF UGC Carrossel, então um vídeo novo entra uma vez e aparece nos dois lugares.
+{%- endcomment -%}
+{%- render 'vf-depoimentos-lista',
+  sid: section.id,
+  heading: section.settings.heading,
+  eyebrow: section.settings.eyebrow,
+  subheading: section.settings.subheading,
+  tipos: section.settings.tipos,
+  max: section.settings.max_items,
+  pdp_mode: section.settings.pdp_mode,
+  show_filter: section.settings.show_filter,
+  show_tag: section.settings.show_tag,
+  cta_label: section.settings.cta_label,
+  stories_assets: section.settings.stories_assets,
+  stories_title: section.settings.stories_title
+-%}
+
+{% schema %}
+{
+  "name": "VF Depoimentos",
+  "tag": "div",
+  "class": "section-vf-depoimentos",
+  "settings": [
+    { "type": "paragraph", "content": "Os vídeos vêm da lista única de depoimentos (Conteúdo > Metaobjetos > Depoimento). Para incluir, tirar ou reordenar, mexa lá: muda na Home e nas páginas de produto ao mesmo tempo." },
+    { "type": "text", "id": "eyebrow", "label": "Chamada pequena", "default": "Quem fez, conta" },
+    { "type": "text", "id": "heading", "label": "Título", "default": "Clientes de verdade, no dia a dia." },
+    { "type": "text", "id": "subheading", "label": "Subtítulo" },
+    { "type": "text", "id": "tipos", "label": "Tipos para mostrar", "default": "Cliente", "info": "Separados por vírgula: Cliente, Especialista, Produto." },
+    { "type": "range", "id": "max_items", "label": "Máximo de vídeos", "min": 3, "max": 20, "step": 1, "default": 10 },
+    { "type": "select", "id": "pdp_mode", "label": "Na página de produto", "options": [
+      { "value": "first", "label": "Primeiro os deste produto, depois os outros" },
+      { "value": "only", "label": "Só os deste produto" }
+    ], "default": "first" },
+    { "type": "checkbox", "id": "show_filter", "label": "Filtro Todos · Protocolo VermeFree · Kids (fora da página de produto)", "default": true },
+    { "type": "checkbox", "id": "show_tag", "label": "Selo do produto no card (Protocolo VermeFree, Kids, Família)", "default": true },
+    { "type": "text", "id": "cta_label", "label": "Botão da tela cheia", "default": "Adicionar ao carrinho" },
+    { "type": "header", "content": "Prints de stories (embaixo)" },
+    { "type": "text", "id": "stories_title", "label": "Título da faixa", "default": "Clientes marcando a gente" },
+    { "type": "text", "id": "stories_assets", "label": "Imagens em assets/ (separadas por vírgula)", "info": "Prints reais. Vazio esconde a faixa." }
+  ],
+  "presets": [{ "name": "VF Depoimentos" }]
+}
+{% endschema %}
