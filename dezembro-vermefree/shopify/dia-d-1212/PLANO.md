@@ -1,0 +1,23 @@
+# Dia D · 12/12 00h → 13/12 23h59 · plano (01/12)
+
+Ficha v3 (Vitor, 26/11, **não aprovada para execução**): 12% OFF no site todo · frete grátis sem mínimo · 1 óleo de alho nos 100 primeiros pedidos · só a influenciadora acumula (2%) · última chance 13/12 20h · sem cashback nem sorteio. Meta R$ 120 mil.
+
+## Preços com 12% (centavos para baixo, igual ao carrinho)
+| Produto | De | Por | 3x |
+|---|---|---|---|
+| Adulto | 347,00 | 305,36 | 101,78 |
+| Kids 5–9 | 389,00 | 342,32 | 114,10 |
+| Kids 2–4 | 270,00 | 237,60 | 79,20 |
+| Kit Família | 1.150,00 | 1.012,00 | 337,33 |
+
+## Tarefas (Alliance) e ordem
+1. **Tema** (mcp-1795711341176-11-eaff9, 09/12 18h): duplicar ★ PADRÃO (169143533787) + peças de campanha do Free Monday (169093464283) adaptadas: 12% fixo (sem escada), frete grátis sem mínimo, óleo de alho 100 primeiros, liga 12/12 00h e desliga 13/12 23h59 sozinho, aviso 13/12 20h "última chance" e 23h "última hora". Pedro agenda no Supreme.
+2. **Oferta e frete** (…-12-a09bd, 09/12): desconto automático ORDER 12% e frete grátis sem mínimo agendados (12/12 03:00Z → 14/12 02:59:59Z); cupons proibidos pausados com reativação agendada; influenciadoras 5%→2% às 00h05 de 12/12 e 2%→5% às 00h05 de 14/12 (na mão, com ok).
+3. **Brinde óleo de alho** (…-13-c29d6, 09/12): método dos "100 primeiros" (listar pedidos pagos em ordem e aplicar tag com ok). Estoque com o Vitor (P5).
+4. **5 estáticos** (mcp-1795711145454-10-02094, 08/12 18h) e **10 vídeos** (bruto 07/12).
+5. **Reverter** (…-3-c5c6b, 14/12 12h).
+
+## Decisões pendentes
+- Visual do tema e dos estáticos (Black acabou: voltar ao verde da marca com a lua?).
+- Barra "vem aí" de 08 a 11/12? (P9)
+- Aprovação da ficha (P12) e descontos de kit (P4): no Dia D os cartões 1/3/5 ficam todos em 12%.
