@@ -21,3 +21,14 @@ Ficha v3 (Vitor, 26/11, **não aprovada para execução**): 12% OFF no site todo
 - Visual do tema e dos estáticos (Black acabou: voltar ao verde da marca com a lua?).
 - Barra "vem aí" de 08 a 11/12? (P9)
 - Aprovação da ficha (P12) e descontos de kit (P4): no Dia D os cartões 1/3/5 ficam todos em 12%.
+
+## Descontos criados (01/12, ok do Pedro) — status AGENDADO
+| Desconto | ID | Início → fim | Combina com |
+|---|---|---|---|
+| Dia D 12/12 · 12% OFF site todo (automático, classe pedido, todos os itens) | DiscountAutomaticNode/1725466575067 | 12/12 03:00Z → 14/12 02:59:59Z (12/12 00h → 13/12 23h59) | produto ✓ · frete ✓ · pedido ✗ (mesmo padrão da Verme Friday) |
+| Dia D 12/12 · Frete grátis sem mínimo (automático, Brasil todo) | DiscountAutomaticNode/1725466607835 | idem | pedido ✓ · produto ✓ |
+
+Conferência de cupons ativos contra o 12%:
+- **Somam** (classe produto que aceita pedido): os ~30 cupons de influenciadora (5%, cai para 2% no dia, na mão) e "Upsell Óleo de Alho 15% OFF (link pós-compra)".
+- **Não somam** (classe pedido): 5OFF, LIVE8, ANOVASAUDE10, ALUNO10, VOLTA, OBRIGADO10, VERMEFREE10, avaliações 5%/10%. Todos ≤ 10%, então o cliente fica com os 12%.
+- **Não somam mas valem mais que 12%** (o cliente pode trocar o 12% por eles): Presente15 (15%) e Quiz 3 kits (15%).
