@@ -62,3 +62,11 @@ Rascunho drft_01m8pzt11bf3f8yhet115aycz1 (commit 692cd635, 5,1 créditos). Prév
 - Publicar = aceitar o rascunho (só com ok do Pedro, depois de ver a prévia).
 - Ajustes 1 e 2 no rascunho (commit 822a640f, 1,6 crédito): seção antiga "Meta do mês" (M1/M2/M3) removida + link "Gerenciar metas"; datas no fuso America/Sao_Paulo. Conferido pelo agente do Lovable logado na prévia (um único "Meta do mês", sem M1/M2/M3, "Dia 30 de 30"). Falta: ok do Pedro para publicar (aceitar o rascunho).
 - 30/11 ~17h15: rascunho aceito (main 822a640f) e publicado em https://vermfree-analytics.lovable.app (ok do Pedro). Entrega registrada no Alliance para o Vitor validar (del-1796069670487-9d8f4ad9); tarefa segue aberta (etapa 2 + validação).
+
+## 01/12 · Etapa 2 (ok do Pedro: seguir sem esperar o Vitor; metas em branco)
+- Reembolsos: **já existiam** na aba Vendas (bloco Shopify: total, taxa, Δ vs anterior, pedidos reembolsados, via `shopify_orders`, sync em dia). O "zerado" do diagnóstico era o bloco antigo de `compra_aprovada`.
+- App Shopify do dash ("Dash VermeFree - v1"): read_all_orders, read_orders, read_reports → funil liberado.
+- `dashboard-api` **v62** (Management API): + `fetchFunil(p)` (ShopifyQL sessions: sessões, carrinho, checkout, compra, conversão, período anterior, série diária, ticket) e `fetchMetasSetores()` (metas com `setor` que cobrem o mês; realizado = `receitaPorSetor`, mesma atribuição do Placar; gap, projeção, meta diária; sem meta = null). Só acrescenta actions, nada existente mudou. Código: `dashboard-api/etapa2/index.ts`. Voltar: publicar `depois/index.ts` (v61).
+- Conferência ShopifyQL nov/2026: 26.342 sessões · 1.976 carrinho · 1.458 checkout · 637 compras · 2,42%.
+- Tabela `metas`: nenhuma meta ativa (só 1 teste arquivada) → todos os setores "—" até o Vitor cadastrar.
+- Lovable: rascunho `drft_01m8s1g10bffc9e586gwbwbpy4` (página /kpis + "Metas por setor" + select de setor no formulário). Publicar só com ok do Pedro.
