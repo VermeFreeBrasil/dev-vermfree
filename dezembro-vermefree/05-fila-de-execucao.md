@@ -42,7 +42,7 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 |---|---|---|---|---|
 | 17 | 15 estáticos do perpétuo (VF) → Otávio | rec-1796065417702-39da4855 (próxima) | toda sexta 18h | ✅ semana 1 entregue e fechada 30/11 (`criativos/perpetuo-s1/`) · semana 2 vence 11/12 |
 | 18 | Vídeos das UGCs fixas (Anna Luiza) → Otávio | mcp-1795718189694-1-1b65d | toda sexta 18h | Brutos chegam quinta no Drive; se faltar, avisar o Vitor |
-| 19 | Padronizar o dash de resultados (+ mãe Dados) | mcp-1795720034427-14-e4026 | 04/12 | 🟡 etapa 1 publicada 30/11 (canais v61 + Vendas/Tráfego no padrão Botanika) · entrega enviada ao Vitor para validar · etapa 2 (metas por setor, funil, reembolsos) · COGS a cadastrar · CPA com o Otávio |
+| 19 | Padronizar o dash de resultados (+ mãe Dados) | mcp-1795720034427-14-e4026 | 04/12 | 🟡 etapa 1 publicada 30/11 · **etapa 2 publicada 01/12** (v62 + KPIs/funil, metas por setor, Meta do mês M1–M3, vírgula nas %) · 2 entregas no Alliance aguardando o Vitor validar · 🔒 Vitor: cadastrar metas e COGS · CPA com o Otávio |
 | 20 | Nota fiscal | rec-1794317369663-iv9t8 | 06/12 (antecipar: é domingo → sexta 04/12) | Pedro |
 
 ## D · Campanhas de dezembro
