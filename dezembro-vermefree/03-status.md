@@ -107,3 +107,9 @@ Só pra referência: são tarefas de campanha de novembro, mesmo com prazo em de
 | 27/11 | Natal | Conferir se os brindes saíram em todos os pedidos (29/12) | Poly | Sem motivo: P13 |
 
 Dependências dos vídeos (tarefas ativas): Dia D roteiros 04/12 (Ítalo), gravação 07/12 (Mafe, Gabriel e Vitor) · Lua Nova roteiros 08/12, gravação 09/12 · Natal roteiros 15/12, gravação 17/12. Ver P14.
+
+## Atualização 01/12 (rotina 08h37)
+- ✅ Fechadas no Alliance em 30/11: #9, #13, #14, #17 (semana 1).
+- ✅ Virada 01/12: ★ PADRÃO no ar, Free Monday EXPIRED, 12 cupons ACTIVE, 31 influenciadoras a 5%.
+- 🟡 #19 dash: etapa 1 publicada; Vitor valida. #10/#11/#12: aguardando Pedro (Search Console e prints).
+- ⚠️ Descontos de kit prometidos no tema sem desconto ativo (P4).

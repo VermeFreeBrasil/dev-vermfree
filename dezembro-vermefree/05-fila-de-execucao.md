@@ -20,16 +20,16 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 | # | Tarefa | Id | Prazo | Situação | Próximo passo |
 |---|---|---|---|---|---|
-| 3 | Dia D — **Regras do mês na Shopify** | mcp-1795711341176-10-dd4ef | 27/11 ⚠️ | 🟡 12 cupons agendados p/ 01/12 00h (conferido hoje: 5OFF, FRETEGRATIS, ANOVASAUDE10, Presente15, LIVE8, ALUNO12, ALUNO10, QUIZ10/12/15, OBRIGADO10, VOLTA) · 31 influenciadoras 2%→5% agendado 00h05 | Confirmar a **roleta** (qual app/cupom?) · descontos de kit (P4, Vitor) · conferir 00h05 e fechar |
+| 3 | Dia D — **Regras do mês na Shopify** | mcp-1795711341176-10-dd4ef | 27/11 ⚠️ | ✅ 01/12: 12 cupons ACTIVE · 31 influenciadoras a 5% (conferido) · ⚠️ descontos de kit (P4) | Confirmar a **roleta** (qual app/cupom?) · descontos de kit (P4, Vitor) · conferir 00h05 e fechar |
 | 4 | Verme Week — Reverter site e oferta | mcp-1795715558925-2-c1f4a | 27/11 ⚠️ | ✅ conferido 27/11 00h01 (VW EXPIRED, VF entrou) | Fechar com comentário (ok) |
 | 5 | Verme Week · Pós-campanha (mãe) | mcp-1795108471042-1-3b845 | 30/11 | depende da filha da Poly (kit adulto) | Fecha depois |
-| 6 | Free Monday — Reverter site, oferta e regras de nov. | mcp-1795715558925-6-bc5a4 | 01/12 12h | ⏳ conferência 00h05 agendada | 01/12: conferir + brinde FM (> R$ 1.000 com tag) e fechar |
+| 6 | Free Monday — Reverter site, oferta e regras de nov. | mcp-1795715558925-6-bc5a4 | 01/12 12h | ✅ 01/12 00h05: tema ★ PADRÃO, FM EXPIRED | conferir brinde FM (> R$ 1.000 com tag) e fechar (ok) |
 | 7 | Free Monday · Pós-campanha (mãe) | mcp-1795108471043-3-7fc62 | 02/12 | depende da filha da Poly | Fecha depois |
 | 8 | Verme Friday — **Sorteio** (organizar + fazer) | mcp-1793234832211-5-0f901 / -6-dac04 | 02/12 18h | ⚠️ **marcadas "feito" no Alliance, mas o sorteio não foi feito** | 🔒 autorização do Vitor · 02/12: lista dos 300 primeiros pagos (fora do repo), `sortear.py`, textos p/ Sarah |
-| 9 | 11/11 — Aviso dos números oficiais no site | task-1794511876484-jnirc | 04/12 | ⬜ (em 18/11 o Pedro decidiu "não fazer, passou") | Decidir: fazer (barra/aviso no ★ PADRÃO) ou fechar com comentário |
-| 10 | Growth — Indexação dos 10 artigos | mcp-1792086894828-3-1d3b0 | 01/12 18h | 🟡 | 🔒 Search Console (acesso ou print do Pedro); eu confiro sitemap e links |
-| 11 | Growth — Dados estruturados | mcp-1792086898750-5-3afb5 | 03/12 | 🟡 já existe (vf-structured-data, mesmo md5 67904ae0 no tema no ar e no ★ PADRÃO) · 30/11: links do teste enviados ao Pedro | Pedro manda os prints → fechar |
-| 12 | Growth — Snippet Judge.me | mcp-1792086896828-4-4acd4 | 03/12 | 🟡 automático confirmado hoje | Validar no Google e fechar |
+| 9 | 11/11 — Aviso dos números oficiais no site | task-1794511876484-jnirc | 04/12 | ✅ fechada 30/11 sem publicar | — |
+| 10 | Growth — Indexação dos 10 artigos | mcp-1792086894828-3-1d3b0 | 01/12 18h | 🟡 pré-checagem ok 30/11 (11 artigos) | 🔒 Search Console (Pedro) até 18h |
+| 11 | Growth — Dados estruturados | mcp-1792086898750-5-3afb5 | 03/12 | 🟡 links do teste enviados 30/11 | 🔒 prints do Pedro → fechar |
+| 12 | Growth — Snippet Judge.me | mcp-1792086896828-4-4acd4 | 03/12 | 🟡 links do teste enviados 30/11 | 🔒 prints do Pedro → fechar |
 | 13 | Growth — Rodapé | mcp-1792086902967-7-26d60 | 03/12 | ✅ boleto removido em 30/11 (★ PADRÃO); sem Reclame Aqui por enquanto (Pedro: ainda não tem); Elo/Hipercard não precisa | Fechar no Alliance (ok) · manifesto entra no rodapé quando publicar (#16) |
 | 14 | Growth — Página Kids "remédio de verme infantil" | mcp-1792086900643-6-c1ebc | 04/12 | ✅ conferido e completado em 30/11 (alt das fotos compartilhadas + foto do bloco de compra) | Fechar no Alliance (ok) · foto da oferta depende do P4 |
 | 15 | Growth — LP comparativa | mcp-1792086910707-11-e980c | 09/12 | 🟡 rascunho /pages/remedio-de-verme-ou-natural | 🔒 copy → Vitor → Sintonia; publicar só com ok |
