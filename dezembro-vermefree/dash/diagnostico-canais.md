@@ -70,3 +70,4 @@ Rascunho drft_01m8pzt11bf3f8yhet115aycz1 (commit 692cd635, 5,1 créditos). Prév
 - Conferência ShopifyQL nov/2026: 26.342 sessões · 1.976 carrinho · 1.458 checkout · 637 compras · 2,42%.
 - Tabela `metas`: nenhuma meta ativa (só 1 teste arquivada) → todos os setores "—" até o Vitor cadastrar.
 - Lovable: rascunho `drft_01m8s1g10bffc9e586gwbwbpy4` (página /kpis + "Metas por setor" + select de setor no formulário). Publicar só com ok do Pedro.
+- 01/12 ~15h: rascunho pronto (commit dce3e360, 5,3 créditos). Prévia: https://id-preview-2--675e7bc9-5e87-4bc8-b2cb-50569f129d75.lovable.app/kpis?from=2026-11-01&to=2026-11-30 · conferido pelo agente: 26.342 / 1.976 / 1.458 / 637 / 2,4% / ticket R$ 508,07; Metas por setor com 5 setores "—" e "Definir meta" preenchendo setor + 01/12–31/12. v62 rodando (boot ok, chamadas 200). Pendências: variação dos cards com ponto (30.0%) em todo o dash (componente compartilhado); publicar com ok do Pedro.
