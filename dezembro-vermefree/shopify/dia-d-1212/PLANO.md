@@ -32,3 +32,7 @@ Conferência de cupons ativos contra o 12%:
 - **Somam** (classe produto que aceita pedido): os ~30 cupons de influenciadora (5%, cai para 2% no dia, na mão) e "Upsell Óleo de Alho 15% OFF (link pós-compra)".
 - **Não somam** (classe pedido): 5OFF, LIVE8, ANOVASAUDE10, ALUNO10, VOLTA, OBRIGADO10, VERMEFREE10, avaliações 5%/10%. Todos ≤ 10%, então o cliente fica com os 12%.
 - **Não somam mas valem mais que 12%** (o cliente pode trocar o 12% por eles): Presente15 (15%) e Quiz 3 kits (15%).
+
+### Cupons pausados no Dia D (01/12, ok do Pedro)
+Presente15, Quiz 3 kits 15% e Upsell Óleo de Alho 15%: `endsAt` = 12/12 02:59:59Z (antes era sem fim). Reativar em 14/12 (endsAt null).
+Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00h05 (2%→5% + reativar os 3 cupons). Os dois pedem o ok do Pedro antes de executar.
