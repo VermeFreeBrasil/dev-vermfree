@@ -41,3 +41,9 @@ Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00
 - **Sem trava de data:** publicado, o tema mostra a campanha inteira na hora (não tem mais barra "vem aí" nem liga/desliga por data). `?vf_diad=off` só esconde para teste. Publicar no Supreme em **12/12 00h** e voltar o ★ PADRÃO em **14/12 00h**.
 - **Vermelho nas ofertas** (snippet novo `vf-diad-vermelho`): selo Dia D, "12% OFF", preços com desconto, −12%, riscado, economia, brinde do óleo, faixa do carrinho. Fundo preto e verde continuam; botões de compra seguem verdes.
 - md5 no tema: promo 8a5dde65 · vermelho c3d742e9 · kits b4811553 · cart d308b1c4.
+
+### Avaliações Judge.me: todas, 10 por página (01/12, pedido do Pedro)
+- Antes: a página do produto mostrava só as 5 mais recentes (o metafield `judgeme.review_widget_data` do Judge.me só traz a 1ª página de 5).
+- Agora: snippet novo `vf-jdgm-paginas` (renderizado no fim de `vf-jdgm-rev-media-assets`) busca no Judge.me público (`cdn.judge.me/reviews/reviews_for_widget`, CORS liberado) 10 por página e desenha no mesmo card, com barra ‹ 1 2 3 ›. Se o Judge.me não responder, ficam os 5 cards da Shopify.
+- Testado no tema Dia D: Adulto 21 avaliações = páginas 10 + 10 + 1; Kids 5–9 (2 avaliações) sem barra.
+- Falta no ★ PADRÃO: tema publicado não aceita escrita pela API.

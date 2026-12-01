@@ -1,0 +1,84 @@
+{%- comment -%}
+  vf-jdgm-paginas · todas as avaliações do produto, 10 por página (pedido do Pedro, 01/12).
+  O metafield do Judge.me só traz as 5 mais recentes; aqui o navegador busca as páginas direto no
+  Judge.me (cdn.judge.me/reviews/reviews_for_widget, público) e desenha os cards no mesmo visual.
+  Se a busca falhar, continuam os 5 cards que já vieram da Shopify. Só age na fonte "produto".
+  Renderizado por vf-jdgm-rev-media-assets (uma vez por vf-judgeme-reviews).
+{%- endcomment -%}
+<style>
+  #avaliacoes .vf-jdgm__pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; margin: 18px 0 0; }
+  #avaliacoes .vf-jdgm__pager[hidden] { display: none; }
+  #avaliacoes .vf-jdgm__pager button { min-width: 42px; height: 42px; padding: 0 12px; border: 1.5px solid #D9E4D2; border-radius: 999px; background: #fff; color: #153C2C; font: 800 14px/1 Inter, system-ui, sans-serif; cursor: pointer; }
+  #avaliacoes .vf-jdgm__pager button[aria-current="page"] { background: #153C2C; border-color: #153C2C; color: #fff; }
+  #avaliacoes .vf-jdgm__pager button:disabled { opacity: .4; cursor: default; }
+  #avaliacoes .vf-jdgm__revs.is-loading { opacity: .45; transition: opacity .2s; }
+  html.ve-on #avaliacoes .vf-jdgm__pager button { background: #0e2219; border-color: #ffffff2e; color: #e9ece9; }
+  html.ve-on #avaliacoes .vf-jdgm__pager button[aria-current="page"] { background: #5ebc43; border-color: #5ebc43; color: #fff; }
+  html.ve-on #avaliacoes .vf-jdgm__rev-name { color: #d6dfd9 !important; }
+</style>
+<script>
+  (function() {
+    var POR_PAGINA = 10;
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function(c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+    function sim(v) { return v === true || v === 'true' || v === 'True'; }
+    function data(iso) { var d = new Date(iso); if (isNaN(d)) return ''; var p = function(n) { return (n < 10 ? '0' : '') + n; }; return p(d.getDate()) + '/' + p(d.getMonth() + 1) + '/' + d.getFullYear(); }
+    function card(r, estrelas, cor) {
+      var nota = Math.max(0, Math.min(5, +r.rating || 0));
+      var est = estrelas ? estrelas.replace(/width:\s*[\d.]+%/, 'width: ' + (nota * 20) + '%') : '';
+      var nome = r.reviewer_name || 'Cliente';
+      var h = '<article class="vf-jdgm__rev"><header class="vf-jdgm__rev-top"><span class="vf-jdgm__rev-avatar" aria-hidden="true">' + esc((r.reviewer_initial || nome).charAt(0).toUpperCase()) + '</span><div class="vf-jdgm__rev-who"><span class="vf-jdgm__rev-name"' + (cor ? ' style="' + esc(cor) + '"' : '') + '>' + esc(nome) + '</span>';
+      if (sim(r.verified_buyer)) h += '<span class="vf-jdgm__rev-badge">Compra verificada</span>';
+      h += '<span class="vf-jdgm__rev-date">' + data(r.created_at) + '</span></div></header>' + est + '<span class="visually-hidden">Nota ' + nota + ' de 5</span>';
+      if (r.title) h += '<p class="vf-jdgm__rev-title">' + esc(r.title) + '</p>';
+      h += '<div class="vf-jdgm__rev-body">' + (r.body_html || '') + '</div>';
+      var fotos = (r.pictures_urls || []).slice(0, 4), vids = (r.video_thumbnail_urls || []).slice(0, 2);
+      if (fotos.length || vids.length) {
+        h += '<div class="vf-jdgm__rev-media">';
+        fotos.forEach(function(p) { var g = p.huge || p.original || ''; h += '<button type="button" class="vf-jdgm__rev-pic" data-vf-jdgm-foto="' + esc(g) + '" aria-label="Ver foto enviada por ' + esc(nome) + '"><img src="' + esc(p.compact || p.small || g) + '" alt="Foto enviada por ' + esc(nome) + '" loading="lazy" width="88" height="88"></button>'; });
+        vids.forEach(function(v) { h += '<span class="vf-jdgm__rev-pic vf-jdgm__rev-pic--video"><img src="' + esc(v) + '" alt="Vídeo enviado por ' + esc(nome) + '" loading="lazy" width="88" height="88"></span>'; });
+        h += '</div>';
+      }
+      return h + '</article>';
+    }
+    function iniciar() {
+      var root = document.querySelector('#avaliacoes.vf-jdgm--product');
+      if (!root || root.dataset.vfPg) return;
+      var lista = root.querySelector('.vf-jdgm__revs');
+      var w = root.querySelector('#judgeme_product_reviews');
+      var pid = w && w.getAttribute('data-id');
+      var loja = (window.Shopify && Shopify.shop) || '';
+      if (!lista || !pid || !loja) return;
+      root.dataset.vfPg = '1';
+      var s0 = lista.querySelector('.vf-stars');
+      var estrelas = s0 ? s0.outerHTML : '';
+      var n0 = lista.querySelector('.vf-jdgm__rev-name'), cor = n0 ? n0.getAttribute('style') || '' : '';
+      var nota = root.querySelector('.vf-jdgm__note');
+      var pager = document.createElement('nav');
+      pager.className = 'vf-jdgm__pager'; pager.hidden = true; pager.setAttribute('aria-label', 'Páginas de avaliações');
+      lista.parentNode.insertBefore(pager, lista.nextSibling);
+      var atual = 1;
+      function pagina(n, rolar) {
+        lista.classList.add('is-loading');
+        var u = 'https://cdn.judge.me/reviews/reviews_for_widget?product_id=' + encodeURIComponent(pid) + '&page=' + n + '&per_page=' + POR_PAGINA + '&sort_by=created_at&sort_dir=desc&shop_domain=' + encodeURIComponent(loja) + '&platform=shopify';
+        fetch(u).then(function(r) { if (!r.ok) throw r.status; return r.json(); }).then(function(d) {
+          var revs = d.reviews || [];
+          lista.classList.remove('is-loading');
+          if (!revs.length) return;
+          atual = n;
+          lista.innerHTML = revs.map(function(r) { return card(r, estrelas, cor); }).join('');
+          var tot = +d.number_of_reviews || 0, pags = (d.pagination && d.pagination.total_pages) || 1;
+          var ini = (n - 1) * POR_PAGINA + 1, fim = ini + revs.length - 1;
+          if (nota) nota.textContent = pags > 1 ? (ini === fim ? 'Avaliação ' + ini : 'Avaliações ' + ini + '–' + fim) + ' de ' + tot : tot + ' avaliações';
+          var b = '<button type="button" data-p="' + (n - 1) + '"' + (n <= 1 ? ' disabled' : '') + ' aria-label="Página anterior">‹</button>';
+          for (var i = 1; i <= pags; i++) b += '<button type="button" data-p="' + i + '"' + (i === n ? ' aria-current="page"' : '') + '>' + i + '</button>';
+          b += '<button type="button" data-p="' + (n + 1) + '"' + (n >= pags ? ' disabled' : '') + ' aria-label="Próxima página">›</button>';
+          pager.innerHTML = b; pager.hidden = pags <= 1;
+          if (rolar) { var t = lista.getBoundingClientRect().top; if (t < 0 || t > innerHeight * .6) lista.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        }).catch(function() { lista.classList.remove('is-loading'); });
+      }
+      pager.addEventListener('click', function(e) { var b = e.target.closest('button[data-p]'); if (!b || b.disabled) return; var n = +b.dataset.p; if (n && n !== atual) pagina(n, true); });
+      pagina(1, false);
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
+  })();
+</script>
