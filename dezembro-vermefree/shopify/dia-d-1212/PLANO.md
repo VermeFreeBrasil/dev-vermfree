@@ -36,3 +36,8 @@ Conferência de cupons ativos contra o 12%:
 ### Cupons pausados no Dia D (01/12, ok do Pedro)
 Presente15, Quiz 3 kits 15% e Upsell Óleo de Alho 15%: `endsAt` = 12/12 02:59:59Z (antes era sem fim). Reativar em 14/12 (endsAt null).
 Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00h05 (2%→5% + reativar os 3 cupons). Os dois pedem o ok do Pedro antes de executar.
+
+### Ajuste do tema (01/12, pedido do Pedro)
+- **Sem trava de data:** publicado, o tema mostra a campanha inteira na hora (não tem mais barra "vem aí" nem liga/desliga por data). `?vf_diad=off` só esconde para teste. Publicar no Supreme em **12/12 00h** e voltar o ★ PADRÃO em **14/12 00h**.
+- **Vermelho nas ofertas** (snippet novo `vf-diad-vermelho`): selo Dia D, "12% OFF", preços com desconto, −12%, riscado, economia, brinde do óleo, faixa do carrinho. Fundo preto e verde continuam; botões de compra seguem verdes.
+- md5 no tema: promo 8a5dde65 · vermelho c3d742e9 · kits b4811553 · cart d308b1c4.

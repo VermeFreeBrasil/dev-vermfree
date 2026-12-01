@@ -1,5 +1,5 @@
 {%- comment -%}
-  vf-1111-promo · Dia D (12 e 13/12, VermeFree). Barra "vem aí" de 08/12 00h a 11/12 23h59; campanha liga sozinha em 12/12 00h e some depois de 13/12 23h59 (Brasília). Prévia: ?vf_diad=on (campanha) · ?vf_diad=pre (vem aí) · ?vf_diad=off. Base: Verme Friday corrigida (27/11), cores da Verme Week.
+  vf-1111-promo · Dia D (12 e 13/12, VermeFree). Sem trava de data (01/12, Pedro): com o tema publicado a campanha aparece sempre; ?vf_diad=off esconde só para teste. Vermelho das ofertas em vf-diad-vermelho. Base: Verme Friday corrigida (27/11), cores da Verme Week.
   parte: 'barra' (todas as páginas), 'home' ou 'pdp'. Limite do Shopify: 50 mil caracteres por arquivo.
 {%- endcomment -%}
 {%- if parte == 'barra' -%}
@@ -40,6 +40,7 @@ html.ve-23 .ve-live{background:#7a1616}html.ve-20 .ve-live .o b:first-child,html
 .ve-live a{background:#5ebc43;color:#fff;font-weight:800;padding:6px 14px;border-radius:30px;text-decoration:none;font-size:12.5px}
 @media(max-width:700px){.ve-live{font-size:11.5px;gap:4px 10px;padding:8px 12px}.ve-live .o{flex-basis:100%}}
 </style>
+{%- render 'vf-diad-vermelho' -%}
 <div class="ve-pre-bar"><span>🌙 <b>Dia D vem aí</b> · 12 e 13/12</span><span><b>12% OFF em tudo</b> + frete grátis + óleo de alho nos 100 primeiros pedidos</span><span>começa em <span class="t" data-ve-pre-t>--</span></span></div>
 <div class="ve ve-live" data-ve>
   <span class="dot">Ao vivo</span>
@@ -60,8 +61,9 @@ html.ve-23 .ve-live{background:#7a1616}html.ve-20 .ve-live .o b:first-child,html
   sim = modo === 'on';
   var agora = Date.now();
   // 01/12 (Pedro): o tema vai ao ar antes (08/12) com a barra "vem aí"; a campanha liga sozinha em 12/12 00h e some depois de 13/12 23h59
-  var vem = modo === 'pre' || (!sim && agora >= VEM && agora < INI);
-  window.vfDiaD = !vem && (sim || (agora >= INI && agora <= FIM));
+  // 01/12 (Pedro): tema exclusivo do Dia D, nada travado por data: publicado, mostra a campanha inteira (só ?vf_diad=off esconde, para teste)
+  var vem = false;
+  window.vfDiaD = modo !== 'off' && q.get('vf_diad') !== 'off';
   if (vem) {
       document.documentElement.classList.add('ve-pre');
       var pp = function (n) { return (n < 10 ? '0' : '') + n; };
@@ -74,7 +76,7 @@ html.ve-23 .ve-live{background:#7a1616}html.ve-20 .ve-live .o b:first-child,html
   document.documentElement.classList.add('ve-on');
   // na simulação, as 48h começam hoje 00h em Brasília
   var ini = INI, fim = FIM;
-  if (agora < INI || (sim && agora > FIM)) { var d = new Date(agora - 3 * 3600e3); d.setUTCHours(0, 0, 0, 0); ini = d.getTime() + 3 * 3600e3; fim = ini + 172799e3; }
+  if (agora < INI || agora > FIM) { var d = new Date(agora - 3 * 3600e3); d.setUTCHours(0, 0, 0, 0); ini = d.getTime() + 3 * 3600e3; fim = ini + 172799e3; }
   var pad = function (n) { return (n < 10 ? '0' : '') + n; };
   var tick = function () {
       var now = Date.now(), s = Math.max(0, Math.floor((fim - now) / 1000));
