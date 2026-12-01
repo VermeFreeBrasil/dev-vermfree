@@ -49,4 +49,5 @@ Os 2 últimos não estavam na lista de 03/11, mas foram baixados de 5% para 2% e
 Mudança: só `customerGets.value.percentage` de 0.02 para 0.05 (`discountCodeBasicUpdate`). Produtos e combinações continuam iguais.
 Para voltar: mesma mutação com 0.02.
 
-(preencher após a aplicação)
+**Aplicado em 01/12 ~00h10 (03:10Z):** 31/31 com `discountCodeBasicUpdate` (JULIANA primeiro, depois os 30 em lote), 0 erros.
+Lidos de volta: 31/31 ACTIVE, percentage 0.05, itens DiscountProducts, combinações pedido/produto/frete = true (iguais a antes).
