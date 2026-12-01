@@ -20,10 +20,10 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 | # | Tarefa | Id | Prazo | Situação | Próximo passo |
 |---|---|---|---|---|---|
-| 3 | Dia D — **Regras do mês na Shopify** | mcp-1795711341176-10-dd4ef | 27/11 ⚠️ | ✅ 01/12: 12 cupons ACTIVE · 31 influenciadoras a 5% (conferido) · ⚠️ descontos de kit (P4) | Confirmar a **roleta** (qual app/cupom?) · descontos de kit (P4, Vitor) · conferir 00h05 e fechar |
-| 4 | Verme Week — Reverter site e oferta | mcp-1795715558925-2-c1f4a | 27/11 ⚠️ | ✅ conferido 27/11 00h01 (VW EXPIRED, VF entrou) | Fechar com comentário (ok) |
+| 3 | Dia D — **Regras do mês na Shopify** | mcp-1795711341176-10-dd4ef | 27/11 ⚠️ | ✅ fechada no Alliance 01/12 · ⚠️ descontos de kit (P4) e roleta seguem com o Vitor | Confirmar a **roleta** (qual app/cupom?) · descontos de kit (P4, Vitor) · conferir 00h05 e fechar |
+| 4 | Verme Week — Reverter site e oferta | mcp-1795715558925-2-c1f4a | 27/11 ⚠️ | ✅ fechada no Alliance 01/12 | — |
 | 5 | Verme Week · Pós-campanha (mãe) | mcp-1795108471042-1-3b845 | 30/11 | depende da filha da Poly (kit adulto) | Fecha depois |
-| 6 | Free Monday — Reverter site, oferta e regras de nov. | mcp-1795715558925-6-bc5a4 | 01/12 12h | ✅ 01/12 00h05: tema ★ PADRÃO, FM EXPIRED | conferir brinde FM (> R$ 1.000 com tag) e fechar (ok) |
+| 6 | Free Monday — Reverter site, oferta e regras de nov. | mcp-1795715558925-6-bc5a4 | 01/12 12h | ✅ fechada no Alliance 01/12 (brinde: 6 pedidos com tag) | — |
 | 7 | Free Monday · Pós-campanha (mãe) | mcp-1795108471043-3-7fc62 | 02/12 | depende da filha da Poly | Fecha depois |
 | 8 | Verme Friday — **Sorteio** (organizar + fazer) | mcp-1793234832211-5-0f901 / -6-dac04 | 02/12 18h | ⚠️ **marcadas "feito" no Alliance, mas o sorteio não foi feito** | 🔒 autorização do Vitor · 02/12: lista dos 300 primeiros pagos (fora do repo), `sortear.py`, textos p/ Sarah |
 | 9 | 11/11 — Aviso dos números oficiais no site | task-1794511876484-jnirc | 04/12 | ✅ fechada 30/11 sem publicar | — |
