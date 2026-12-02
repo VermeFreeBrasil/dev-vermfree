@@ -24,10 +24,10 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 | 4 | Verme Week — Reverter site e oferta | mcp-1795715558925-2-c1f4a | 27/11 ⚠️ | ✅ fechada no Alliance 01/12 | — |
 | 5 | Verme Week · Pós-campanha (mãe) | mcp-1795108471042-1-3b845 | 30/11 | depende da filha da Poly (kit adulto) | Fecha depois |
 | 6 | Free Monday — Reverter site, oferta e regras de nov. | mcp-1795715558925-6-bc5a4 | 01/12 12h | ✅ fechada no Alliance 01/12 (brinde: 6 pedidos com tag) | — |
-| 7 | Free Monday · Pós-campanha (mãe) | mcp-1795108471043-3-7fc62 | 02/12 | depende da filha da Poly | Fecha depois |
+| 7 | Free Monday · Pós-campanha (mãe) | mcp-1795108471043-3-7fc62 | 02/12 | ✅ feito no Alliance (visto 02/12) | — |
 | 8 | Verme Friday — **Sorteio** (organizar + fazer) | mcp-1793234832211-5-0f901 / -6-dac04 | 02/12 18h | 🟡 lista pronta 01/12: 71 pedidos (hash 9f5ce496…) · ⚠️ "feito" no Alliance sem sortear | 🔒 autorização do Vitor · excluir equipe/teste · sortear 02/12 18h com ok · textos p/ Sarah e Poly |
 | 9 | 11/11 — Aviso dos números oficiais no site | task-1794511876484-jnirc | 04/12 | ✅ fechada 30/11 sem publicar | — |
-| 10 | Growth — Indexação dos 10 artigos | mcp-1792086894828-3-1d3b0 | 01/12 18h | 🟡 pré-checagem ok 30/11 (11 artigos) | 🔒 Search Console (Pedro) até 18h |
+| 10 | Growth — Indexação dos 10 artigos | mcp-1792086894828-3-1d3b0 | 01/12 18h ⚠️ atrasada 1 dia | 🟡 pré-checagem ok 30/11 (11 artigos) | 🔒 Search Console (Pedro) até 18h |
 | 11 | Growth — Dados estruturados | mcp-1792086898750-5-3afb5 | 03/12 | 🟡 links do teste enviados 30/11 | 🔒 prints do Pedro → fechar |
 | 12 | Growth — Snippet Judge.me | mcp-1792086896828-4-4acd4 | 03/12 | 🟡 links do teste enviados 30/11 | 🔒 prints do Pedro → fechar |
 | 13 | Growth — Rodapé | mcp-1792086902967-7-26d60 | 03/12 | ✅ boleto removido em 30/11 (★ PADRÃO); sem Reclame Aqui por enquanto (Pedro: ainda não tem); Elo/Hipercard não precisa | Fechar no Alliance (ok) · manifesto entra no rodapé quando publicar (#16) |
