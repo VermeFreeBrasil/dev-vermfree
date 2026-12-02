@@ -20,19 +20,21 @@ const foot = (extra) => `<div class="foot"><span>vermefree.com.br · só no site
 const prod = (f, st) => `<img class="prod" src="${u('fotos/' + f)}" style="${st}">`;
 
 const pecas = [
-  { slug: '01-abertura', html: `${top()}
-    <div class="c" style="top:150px"><p class="kick">Semana da Lua Nova</p>
-      <h1>10% OFF<br><em>em todo o site.</em></h1>
-      <p class="sub">De <b>15 a 21/12</b>, só no site.</p></div>
-    <div class="mw" style="top:560px">${moon(380)}</div>
-    <div class="c" style="top:990px">${chips(['🚚 Frete grátis acima de R$ 299', '📘 Manual de brinde acima de R$ 500'])}${cta()}</div>
-    ${foot()}` },
-  { slug: '02-lua-nova-agora', html: `${top()}
-    <div class="mw" style="top:150px">${moon(360)}</div>
-    <div class="c" style="top:560px"><h1 style="font-size:84px">Protocolo natural<br>de 30 dias,<br><em>no ritmo da lua nova.</em></h1>
-      <p class="sub">Na Semana da Lua Nova, com <b class="r">10% OFF</b> em todo o site até 21/12.</p></div>
-    <div class="c" style="top:1110px">${cta('Começar meu protocolo')}</div>
-    ${foot()}` },
+  { slug: '01-intestino-sinais', html: `${top()}
+    <div class="c" style="top:150px"><p class="kick">Semana da Lua Nova · 10% OFF</p>
+      <h1 style="font-size:96px">Eles moram no intestino.<br><em>E dão sinais.</em></h1></div>
+    <div class="sinais" style="top:560px"><span>Barriga inchada</span><span>Gases</span><span>Cansaço sem explicação</span><span>Vontade de doce</span><span>Intestino desregulado</span></div>
+    ${prod('vf-pv2-adulto.png', 'top:720px;width:300px;left:390px')}
+    <div class="c" style="top:1040px"><p class="line">Cuide de dentro com <b>10% OFF em todo o site</b>, de 15 a 21/12</p>${cta()}</div>
+    ${foot('Esses sinais podem ter várias causas. Na dúvida, procure um profissional de saúde.')}` },
+  { slug: '02-dor-adulto', html: `${top()}
+    <div class="c" style="top:150px"><h1 style="font-size:74px">Barriga inchada, gases,<br><em>cansaço sem explicação?</em></h1>
+      <p class="sub">Protocolo natural de <b>30 dias</b> com <b>7 plantas</b> e apoio ao fígado. O app avisa cada dose.</p></div>
+    <div class="glow" style="top:590px"></div>
+    ${prod('vf-pv2-adulto.png', 'top:590px;width:400px;left:340px')}
+    <span class="badge" style="top:620px;left:720px">−10%</span>
+    <div class="c" style="top:1000px"><p class="price"><small>3x de</small> R$ 104,10 <small>sem juros</small></p>${cta()}</div>
+    ${foot('Esses sinais podem ter várias causas. Na dúvida, procure um profissional de saúde.')}` },
   { slug: '03-adulto-3x', html: `${top()}
     <div class="c" style="top:150px"><p class="kick">Protocolo Adulto · 30 dias</p>
       <h1 style="font-size:84px">Cuide de dentro<br><em>com 10% OFF.</em></h1></div>
@@ -53,8 +55,8 @@ const pecas = [
       ${cta('Conhecer o Kids')}</div>
     ${foot()}` },
   { slug: '05-familia', html: `${top()}
-    <div class="c" style="top:150px"><h1 style="font-size:80px">A casa toda<br><em>no ritmo da lua nova.</em></h1>
-      <p class="sub">2 protocolos Adulto + 2 Kids, num pedido só.</p></div>
+    <div class="c" style="top:150px"><h1 style="font-size:80px">Vermes e parasitas<br><em>não escolhem idade.</em></h1>
+      <p class="sub">Kit Família: 2 protocolos Adulto + 2 Kids, a casa toda cuidada num pedido só.</p></div>
     <div class="glow" style="top:520px"></div>
     ${prod('vf-pv2-kit-familia.png', 'top:430px;width:640px;left:220px')}
     <span class="badge" style="top:470px;left:780px">−10%</span>
@@ -77,18 +79,18 @@ const pecas = [
     ${prod('vf-pv2-kit-familia.png', 'top:600px;width:360px;left:660px')}
     <div class="c" style="top:1030px"><p class="line">Kit Família em <b>3x R$ 345,00</b> · 10% OFF em tudo</p>${cta()}</div>
     ${foot('Manual digital (PDF), enviado depois da compra.')}` },
-  { slug: '08-sinais', html: `${top()}
-    <div class="c" style="top:150px"><h1 style="font-size:84px">Barriga inchada.<br>Cansaço.<br><em>Vontade de doce?</em></h1>
-      <p class="sub">Podem ser sinais de verme. Esta é a semana de cuidar de dentro.</p></div>
-    ${prod('vf-pv2-adulto.png', 'top:640px;width:430px;left:325px')}
-    <div class="c" style="top:1015px"><p class="line">Protocolo Adulto em <b>3x R$ 104,10</b> · 10% OFF até 21/12</p>${cta()}</div>
-    ${foot('Esses sinais podem ter várias causas. Na dúvida, procure um profissional de saúde.')}` },
-  { slug: '09-rotina', html: `${top()}
-    <div class="c" style="top:150px"><h1 style="font-size:84px">Desparasitação é rotina:<br><em>de 1 a 4 vezes por ano.</em></h1>
-      <p class="sub">Comece agora, com <b class="r">10% OFF</b> até 21/12.</p></div>
-    <div class="ano" style="top:560px">${['Mar', 'Jun', 'Set', 'Dez'].map((m, i) => `<div>${moon(150, i === 3 ? 'on' : 'off')}<span${i === 3 ? ' class="on"' : ''}>${i === 3 ? 'Agora' : m}</span></div>`).join('')}</div>
-    <div class="c" style="top:880px">${chips(['🌑 Protocolo de 30 dias', '📱 App avisa cada dose', '🚚 Frete grátis acima de R$ 299'])}${cta()}</div>
+  { slug: '08-plantas', html: `${top()}
+    <div class="c" style="top:150px"><p class="kick">O que tem dentro</p><h1 style="font-size:96px">7 plantas.<br><em>Nada escondido.</em></h1></div>
+    <div class="sinais" style="top:470px">${['Nogueira Negra','Cravo','Erva-Santa-Maria','Absinto','Berberis','Orégano','Cardo Mariano'].map(x=>'<span style="border-color:#c0de9699;background:#c0de961a">🌿 '+x+'</span>').join('')}</div>
+    ${prod('vf-pv2-adulto.png', 'top:680px;width:330px;left:375px')}
+    <div class="c" style="top:1030px"><p class="line">Protocolo Adulto em <b>3x R$ 104,10</b> · 10% OFF até 21/12</p>${cta()}</div>
     ${foot()}` },
+  { slug: '09-kids-sinais', html: `${top()}
+    <div class="c" style="top:150px"><h1 style="font-size:84px">Sono agitado.<br>Coceira à noite.<br><em>Ranger de dentes?</em></h1>
+      <p class="sub">Podem ser sinais de verme em criança. <b>VermeFree Kids:</b> plantas em dose de criança, sem açúcar.</p></div>
+    ${prod('vf-pv2-kids-5a9.png', 'top:640px;width:380px;left:350px')}
+    <div class="c" style="top:990px"><div class="duo"><p><small>Kids 2 a 4 anos</small><b>3x R$ 81,00</b></p><p><small>Kids 5 a 9 anos</small><b>3x R$ 116,70</b></p></div>${cta('Conhecer o Kids')}</div>
+    ${foot('Esses sinais podem ter várias causas. Na dúvida, procure um profissional de saúde.')}` },
   { slug: '10-ultimo-dia', html: `<div class="urg">⏰ Último dia · Semana da Lua Nova</div>${top('Segunda 21/12', 110)}
     <div class="c" style="top:250px"><h1 style="font-size:104px">Acaba hoje<br><em>à meia-noite.</em></h1></div>
     <div class="mw" style="top:590px">${moon(380, 'red')}</div>
@@ -145,6 +147,7 @@ h1 em,.r{font-style:normal;color:#ff2b3a;text-shadow:0 0 40px #ff2b3a55}
 .ano>div{display:flex;flex-direction:column;align-items:center;gap:18px}
 .ano span{font-size:30px;font-weight:800;color:#9fb6a8;text-transform:uppercase;letter-spacing:2px}
 .ano span.on{color:#ff2b3a}
+.sinais{position:absolute;left:60px;right:60px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.sinais span{font-size:30px;font-weight:800;padding:12px 22px;border-radius:40px;background:#ff2b3a1f;border:2px solid #ff2b3a99;color:#fff}
 .urg{position:absolute;left:0;right:0;top:0;height:84px;display:grid;place-items:center;background:linear-gradient(90deg,#c80f1c,#ff2b3a,#c80f1c);color:#fff;font-weight:900;font-size:32px;letter-spacing:2px;text-transform:uppercase}
 `;
 

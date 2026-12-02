@@ -20,3 +20,7 @@ Prévia conferida: Adulto 3x 104,10 / 312,30 · Kids 2–4 3x 81,00 / 243,00 · 
 
 ## Manual (PDF)
 Envio da Sarah. Proposta: todo dia de manhã (16 a 22/12) listar os números dos pedidos pagos acima de R$ 500 e passar ao Pedro para a Sarah. Sem dado de cliente no repositório.
+
+## 02/12 · Copy com foco em dor e benefício (Pedro: "a lua faz parte mas não deve ser o foco")
+Tema: título "Barriga inchada, cansaço, vontade de doce? Cuide de dentro com 10% OFF." · texto com 30 dias, 7 plantas, apoio ao fígado, app · montador "Vermes e parasitas não escolhem idade. Um protocolo para cada um da casa." · faixa "7 plantas · Apoio ao fígado · 30 dias com app · Kids sem açúcar · 10% OFF até 21/12" · FAQ começa com sinais (com aviso de várias causas) e "O que tem no protocolo?". promo md5 736ecb3d.
+Estáticos refeitos: 01 "Eles moram no intestino. E dão sinais." · 02 "Barriga inchada, gases, cansaço sem explicação?" · 05 "Vermes e parasitas não escolhem idade." · 08 "7 plantas. Nada escondido." · 09 "Sono agitado. Coceira à noite. Ranger de dentes?" (Kids). Prévia enviada; Drive só depois do ok.
