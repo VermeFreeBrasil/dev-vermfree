@@ -49,16 +49,26 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 | # | Tarefa | Prazo |
 |---|---|---|
-| 21 | Dia D: 5 estáticos + 10 vídeos (bruto 07/12) | 08/12 18h · ✅ 5 estáticos aprovados e no Drive 01/12 (`criativos/dia-d-1212/`, fechado no Alliance 02/12) · vídeos: bruto 07/12 |
+| 21 | Dia D: **refazer os 10 estáticos** no estilo DTC (mcp-1796239450258-3-f1de2, entrega obrigatória) → aprovação Vitor+Otávio até 08/12 18h | **07/12 18h** · ⚠️ 02/12: vídeos arquivados (sazonais sem vídeo); os 5 do padrão antigo **não contam**, lote inteiro refeito no modelo BigBoom/Blessy/Gudday |
 | 22 | Dia D: oferta e frete · tema · brinde óleo (100 primeiros) | 09/12 18h · ✅ 01/12: 12% + frete agendados, 3 cupons de 15% pausados, tema pronto (sem trava, vermelho nas ofertas, avaliações 10/página), cópia do ★ PADRÃO p/ 14/12, rodadas do óleo agendadas (`shopify/dia-d-1212/brinde-oleo.md`) · ✅ fechado no Alliance 02/12 · falta: publicar no Supreme (Pedro) |
-| 23 | Lua Nova: 10 estáticos + 20 vídeos (bruto 09/12) | 10/12 18h · ✅ 10 estáticos aprovados e no Drive 01/12 (`criativos/lua-nova-1512/`, fechado no Alliance 02/12) · vídeos: bruto 09/12 |
+| 23 | Lua Nova: **refazer os 20 estáticos** no estilo DTC (mcp-1796239450259-5-4b948, entrega obrigatória) → aprovação Vitor+Otávio até 10/12 18h | **09/12 18h** · ⚠️ 02/12: vídeos arquivados; os 10 do padrão antigo **não contam**, lote inteiro refeito |
 | 24 | Lua Nova: oferta e frete · tema · brinde (PDF, Sarah) | 11/12 18h · ✅ 02/12: 10% + frete ≥299 agendados, 5 cupons pausados, lembretes 15 e 22/12, tema 169733456091 (copy dor/benefício, Pedro revisa a prévia), lista diária do manual 16–22/12 · ✅ oferta, tema e brindes fechados no Alliance 02/12 · datas da lua fora dos temas (Pedro: ★ PADRÃO fica como está até 12/12) |
 | 25 | Dia D: reverter ao perpétuo (+ mães Site/Pós) | 14/12 12h · 15/12 |
-| 26 | Natal: 5 estáticos + 10 vídeos | 21/12 12h · 🟡 02/12: ✅ 02/12: 10 estáticos no Drive (5 no padrão do Dia D + 5 no estilo DTC nativo), entrega registrada e tarefa fechada no Alliance; vídeos sazonais arquivados pelo Vitor |
+| 26 | Natal: 10 estáticos (mcp-1795711805547-5-66fcd) | 18/12 18h · ✅ 02/12: 10 no Drive (01–05 padrão Dia D + 06–10 estilo DTC), entrega registrada e tarefa fechada · ⚠️ pelas regras novas do Dia D e da Lua Nova, as 01–05 (padrão antigo) podem ser recusadas na aprovação: refazer no estilo DTC se o Vitor pedir |
 | 27 | Natal: oferta e frete · tema · brinde | 21/12 18h · ✅ 02/12: 12% + frete agendados, cupons e influenciadoras com lembretes em 22, 24 e 26/12, tema 169742696667 pronto (Pedro revisa a prévia), rodadas do óleo agendadas (`shopify/natal-2412/PLANO.md`) · oferta e tema fechados no Alliance 02/12 · falta: Supreme (Pedro); a tarefa do brinde fecha em 26/12 |
 | 28 | Lua Nova: reverter (+ mães) | 22/12 12h · 23/12 |
 | 29 | Natal: reverter (+ mãe Site) | 26/12 12h |
 | 30 | Regras de janeiro (+ mãe Pós) | 29/12 18h |
 
-## Ordem sugerida
-1. **#1 Estáticos do novo protocolo** (vence hoje 18h) → 2. fechar **#2** (ok da prévia + troca às 00h) → 3. **00h05**: virada + cupons + nome (conferências #3 e #6) → 4. **01/12 manhã**: brinde FM, fechar #3/#4/#6 no Alliance (ok), #10 indexação → 5. **02/12**: #8 sorteio (com autorização) → 6. #11–#14 Growth (03–04/12) + #17/#18 rotina (04/12) + #19 dash → 7. campanhas (#21 em diante).
+## E · Novas do Pedro (vistas em 02/12)
+
+| # | Tarefa | Id | Prazo | Observação |
+|---|---|---|---|---|
+| 31 | Otimizações · tráfego: editar os vídeos do remarketing | mcp-1796232287061-24-9973d | 09/12 | Depende do roteiro (Otávio, 04/12) e da gravação (Mafe, 07/12) |
+| 32 | Operação: montar a biblioteca de criativos de concorrentes para as UGCs fixas | mcp-1796086446382-51246f54 | 11/12 | Pede acesso à Biblioteca de Anúncios: o Facebook está bloqueado neste ambiente |
+| 33 | Otimizações · tráfego: editar os vídeos das creators para anúncio | mcp-1796232621951-21-fdf28 | 18/12 | Depende dos vídeos recebidos pela Fátima (16/12) |
+
+Arquivadas em 02/12 (sazonais sem vídeo): Dia D gravar/editar 10 vídeos · Lua Nova gravar/editar 20 vídeos · Natal gravar/editar 10 vídeos.
+
+## Ordem sugerida (atualizada 02/12)
+1. **#21 Dia D: 10 estáticos DTC** (07/12) → 2. **#23 Lua Nova: 20 estáticos DTC** (09/12) → 3. #18 vídeos das UGCs (04/12, brutos 03/12) + #20 nota fiscal (04/12) → 4. #31 remarketing (09/12) e #32 biblioteca de concorrentes (11/12) → 5. bloqueados: #8 sorteio (Vitor), #10 indexação e #11/#12 prints (Pedro).
