@@ -40,19 +40,19 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 | # | Tarefa | Id | Prazo | Observação |
 |---|---|---|---|---|
-| 17 | 15 estáticos do perpétuo (VF) → Otávio | rec-1796065417702-39da4855 (próxima) | toda sexta 18h | ✅ semana 1 entregue e fechada 30/11 (`criativos/perpetuo-s1/`) · ✅ semana 2 no Drive 02/12 (`criativos/perpetuo-s2/`, sem preço) · fechar a recorrência de 11/12 no Alliance com ok |
+| 17 | 15 estáticos do perpétuo (VF) → Otávio | rec-1796065417702-39da4855 (próxima) | toda sexta 18h | ✅ semana 1 entregue e fechada 30/11 (`criativos/perpetuo-s1/`) · ✅ semana 2 no Drive 02/12 (`criativos/perpetuo-s2/`, sem preço) · ✅ semana 2 fechada no Alliance 02/12 (próxima 18/12) |
 | 18 | Vídeos das UGCs fixas (Anna Luiza) → Otávio | mcp-1795718189694-1-1b65d | toda sexta 18h | Brutos chegam quinta no Drive; se faltar, avisar o Vitor |
-| 19 | Padronizar o dash de resultados (+ mãe Dados) | mcp-1795720034427-14-e4026 | 04/12 | 🟡 etapa 1 publicada 30/11 · **etapa 2 publicada 01/12** (v62 + KPIs/funil, metas por setor, Meta do mês M1–M3, vírgula nas %) · 2 entregas no Alliance aguardando o Vitor validar · 🔒 Vitor: cadastrar metas e COGS · CPA com o Otávio |
+| 19 | Padronizar o dash de resultados (+ mãe Dados) | mcp-1795720034427-14-e4026 | 04/12 | 🟡 etapa 1 publicada 30/11 · **etapa 2 publicada 01/12** (v62 + KPIs/funil, metas por setor, Meta do mês M1–M3, vírgula nas %) · ✅ fechada no Alliance 02/12 (com a mãe Dados) · Vitor ainda cadastra metas e COGS · CPA com o Otávio |
 | 20 | Nota fiscal | rec-1794317369663-iv9t8 | 06/12 (antecipar: é domingo → sexta 04/12) | Pedro |
 
 ## D · Campanhas de dezembro
 
 | # | Tarefa | Prazo |
 |---|---|---|
-| 21 | Dia D: 5 estáticos + 10 vídeos (bruto 07/12) | 08/12 18h · ✅ 5 estáticos aprovados e no Drive 01/12 (`criativos/dia-d-1212/`) · vídeos: bruto 07/12 |
-| 22 | Dia D: oferta e frete · tema · brinde óleo (100 primeiros) | 09/12 18h · ✅ 01/12: 12% + frete agendados, 3 cupons de 15% pausados, tema pronto (sem trava, vermelho nas ofertas, avaliações 10/página), cópia do ★ PADRÃO p/ 14/12, rodadas do óleo agendadas (`shopify/dia-d-1212/brinde-oleo.md`) · falta: publicar no Supreme (Pedro) e fechar no Alliance depois de 14/12 |
-| 23 | Lua Nova: 10 estáticos + 20 vídeos (bruto 09/12) | 10/12 18h · ✅ 10 estáticos aprovados e no Drive 01/12 (`criativos/lua-nova-1512/`) · vídeos: bruto 09/12 |
-| 24 | Lua Nova: oferta e frete · tema · brinde (PDF, Sarah) | 11/12 18h · ✅ 02/12: 10% + frete ≥299 agendados, 5 cupons pausados, lembretes 15 e 22/12, tema 169733456091 (copy dor/benefício, Pedro revisa a prévia), lista diária do manual 16–22/12 · datas da lua fora dos temas (Pedro: ★ PADRÃO fica como está até 12/12) |
+| 21 | Dia D: 5 estáticos + 10 vídeos (bruto 07/12) | 08/12 18h · ✅ 5 estáticos aprovados e no Drive 01/12 (`criativos/dia-d-1212/`, fechado no Alliance 02/12) · vídeos: bruto 07/12 |
+| 22 | Dia D: oferta e frete · tema · brinde óleo (100 primeiros) | 09/12 18h · ✅ 01/12: 12% + frete agendados, 3 cupons de 15% pausados, tema pronto (sem trava, vermelho nas ofertas, avaliações 10/página), cópia do ★ PADRÃO p/ 14/12, rodadas do óleo agendadas (`shopify/dia-d-1212/brinde-oleo.md`) · ✅ fechado no Alliance 02/12 · falta: publicar no Supreme (Pedro) |
+| 23 | Lua Nova: 10 estáticos + 20 vídeos (bruto 09/12) | 10/12 18h · ✅ 10 estáticos aprovados e no Drive 01/12 (`criativos/lua-nova-1512/`, fechado no Alliance 02/12) · vídeos: bruto 09/12 |
+| 24 | Lua Nova: oferta e frete · tema · brinde (PDF, Sarah) | 11/12 18h · ✅ 02/12: 10% + frete ≥299 agendados, 5 cupons pausados, lembretes 15 e 22/12, tema 169733456091 (copy dor/benefício, Pedro revisa a prévia), lista diária do manual 16–22/12 · ✅ oferta, tema e brindes fechados no Alliance 02/12 · datas da lua fora dos temas (Pedro: ★ PADRÃO fica como está até 12/12) |
 | 25 | Dia D: reverter ao perpétuo (+ mães Site/Pós) | 14/12 12h · 15/12 |
 | 26 | Natal: 5 estáticos + 10 vídeos | 21/12 12h |
 | 27 | Natal: oferta e frete · tema · brinde | 21/12 18h |
