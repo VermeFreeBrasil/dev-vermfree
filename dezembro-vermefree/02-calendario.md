@@ -69,16 +69,18 @@ Reuniões fixas: daily às 09h40 (exceto quinta) · KPI na quinta às 10h35 · V
 ### SÁB 12/12 · DIA D
 - 🔴 **00h** · abre o Dia D: 12% OFF + frete grátis + óleo de alho nos 100 primeiros · conferência às 00h05
 - 08h30 · revisão antes de começar (marco do Alliance)
+- 00h05 lembrete: influenciadoras 5%→2% · rodadas do óleo 08h, 13h, 20h (agendadas)
 
 ### DOM 13/12
 - 🔴 **20h** · última chance · **23h59** fim
-- Manhã: conferir quantos pedidos já levaram o óleo (até 100)
+- Manhã: conferir quantos pedidos já levaram o óleo (até 100) · rodada do óleo 10h (agendada)
 
 ---
 
 ## Semana 3 · 14/12 a 20/12 · volta do Dia D + Lua Nova
 
 ### SEG 14/12
+- 🔴 **00h** · Supreme: sai o tema Dia D, entra "★ PADRÃO + todas as avaliações" · 00h05 lembrete: influenciadoras 2%→5% + reativar Presente15/Quiz 15%/Upsell Óleo · 09h conferência final do óleo
 - **12h** · Dia D: reverter o site, a oferta e os cupons ao perpétuo (influenciadora de volta a 5%)
 - 🔴 Antecipação da Lua Nova (aquecimento às 09h, "é amanhã" às 20h)
 

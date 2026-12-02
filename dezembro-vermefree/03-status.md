@@ -1,6 +1,6 @@
 # Status · placar do mês
 
-Atualizado em: **26/11/2026** (montagem do mês, a partir do Alliance OS).
+Atualizado em: **02/12/2026** (fila detalhada em `05-fila-de-execucao.md`) (montagem do mês, a partir do Alliance OS).
 
 Legenda: ⬜ falta · 🟡 fazendo · ✅ feito · ⛔ travado (depende de alguém) · ⏸️ remarcar · **(mãe)** = tarefa-mãe, só fecha com as filhas fechadas.
 
@@ -10,8 +10,8 @@ A coluna **Status** é o status no Alliance em 26/11. A coluna **Obs** registra 
 
 | Campanha | Vídeos | Estáticos | Prazo | Feito |
 |---|---|---|---|---|
-| Dia D | 10 | 5 | ter 08/12 18h | 0 + 0 |
-| Lua Nova | 20 | 10 | qui 10/12 18h | 0 + 0 |
+| Dia D | 10 | 5 | ter 08/12 18h | 0 + 5 ✅ |
+| Lua Nova | 20 | 10 | qui 10/12 18h | 0 + 10 ✅ |
 | Natal Relâmpago | 10 | 5 | seg 21/12 12h | 0 + 0 |
 | Rotina (só VF) | UGCs fixas | 15 do perpétuo (VF + Botanika, P8) | sex 04/12 18h | — |
 | **Total campanhas** | **40** | **20** | | |
@@ -35,12 +35,12 @@ Só pra referência: são tarefas de campanha de novembro, mesmo com prazo em de
 | Status | Prazo | Tarefa | Id | Obs |
 |---|---|---|---|---|
 | ⬜ | sex 27/11 18h | Configurar as regras do mês na Shopify | `mcp-1795711341176-10-dd4ef` | Tarefa de novembro (prazo 27/11): fica com o chat de novembro |
-| ⬜ | ter 08/12 18h | Criar os 5 criativos estáticos de venda | `mcp-1795711145454-10-02094` |  |
+| ✅ | ter 08/12 18h | Criar os 5 criativos estáticos de venda | `mcp-1795711145454-10-02094` | 01/12 no Drive, comentado |
 | ⬜ | ter 08/12 18h | Editar os 10 vídeos de venda | `mcp-1795711145454-9-ae4e9` |  |
 | ⬜ | ter 08/12 18h | DEZEMBRO · DIA D · CRIATIVOS **(mãe)** | `mcp-1795711145453-1-c37fc` |  |
-| ⬜ | qua 09/12 18h | Configurar a entrega dos brindes | `mcp-1795711341177-13-c29d6` |  |
-| ⬜ | qua 09/12 18h | Configurar oferta e frete na Shopify | `mcp-1795711341176-12-a09bd` |  |
-| ⬜ | qua 09/12 18h | Criar o tema completo do site para a promoção | `mcp-1795711341176-11-eaff9` |  |
+| 🟡 | qua 09/12 18h | Configurar a entrega dos brindes | `mcp-1795711341177-13-c29d6` | rodadas agendadas 12–14/12 |
+| ✅ | qua 09/12 18h | Configurar oferta e frete na Shopify | `mcp-1795711341176-12-a09bd` | 01/12 agendados + cupons |
+| ✅ | qua 09/12 18h | Criar o tema completo do site para a promoção | `mcp-1795711341176-11-eaff9` | 01/12 pronto; Pedro agenda no Supreme |
 | ⬜ | seg 14/12 12h | DEZEMBRO · DIA D · SITE E SHOPIFY **(mãe)** | `mcp-1795711341176-9-97422` |  |
 | ⬜ | seg 14/12 12h | Reverter o site, a oferta e os cupons ao perpétuo | `mcp-1795715634354-3-c5c6b` |  |
 | ⬜ | ter 15/12 18h | DEZEMBRO · DIA D · PÓS-CAMPANHA **(mãe)** | `mcp-1795711408870-1-fa5c2` |  |
@@ -49,7 +49,7 @@ Só pra referência: são tarefas de campanha de novembro, mesmo com prazo em de
 
 | Status | Prazo | Tarefa | Id | Obs |
 |---|---|---|---|---|
-| ⬜ | qui 10/12 18h | Criar os 10 criativos estáticos de venda | `mcp-1795711408870-7-43e80` |  |
+| ✅ | qui 10/12 18h | Criar os 10 criativos estáticos de venda | `mcp-1795711408870-7-43e80` | 01/12 no Drive |
 | ⬜ | qui 10/12 18h | Editar os 20 vídeos de venda | `mcp-1795711408870-6-6e865` |  |
 | ⬜ | qui 10/12 18h | DEZEMBRO · SEMANA DA LUA NOVA · CRIATIVOS **(mãe)** | `mcp-1795711408870-3-b0372` |  |
 | ⬜ | sex 11/12 18h | Configurar a entrega dos brindes | `mcp-1795711705285-5-925b4` |  |
