@@ -52,7 +52,7 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 | 21 | Dia D: 5 estáticos + 10 vídeos (bruto 07/12) | 08/12 18h · ✅ 5 estáticos aprovados e no Drive 01/12 (`criativos/dia-d-1212/`) · vídeos: bruto 07/12 |
 | 22 | Dia D: oferta e frete · tema · brinde óleo (100 primeiros) | 09/12 18h · ✅ 01/12: 12% + frete agendados, 3 cupons de 15% pausados, tema pronto (sem trava, vermelho nas ofertas, avaliações 10/página), cópia do ★ PADRÃO p/ 14/12, rodadas do óleo agendadas (`shopify/dia-d-1212/brinde-oleo.md`) · falta: publicar no Supreme (Pedro) e fechar no Alliance depois de 14/12 |
 | 23 | Lua Nova: 10 estáticos + 20 vídeos (bruto 09/12) | 10/12 18h · ✅ 10 estáticos aprovados e no Drive 01/12 (`criativos/lua-nova-1512/`) · vídeos: bruto 09/12 |
-| 24 | Lua Nova: oferta e frete · tema · brinde (PDF, Sarah) | 11/12 18h |
+| 24 | Lua Nova: oferta e frete · tema · brinde (PDF, Sarah) | 11/12 18h · ✅ 02/12: 10% + frete ≥299 agendados, 5 cupons pausados, lembretes 15 e 22/12, tema 169733456091 (copy dor/benefício, Pedro revisa a prévia), lista diária do manual 16–22/12 · datas da lua fora dos temas (Pedro: ★ PADRÃO fica como está até 12/12) |
 | 25 | Dia D: reverter ao perpétuo (+ mães Site/Pós) | 14/12 12h · 15/12 |
 | 26 | Natal: 5 estáticos + 10 vídeos | 21/12 12h |
 | 27 | Natal: oferta e frete · tema · brinde | 21/12 18h |
