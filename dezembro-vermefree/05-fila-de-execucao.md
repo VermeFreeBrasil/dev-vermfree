@@ -54,7 +54,7 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 | 23 | Lua Nova: 10 estáticos + 20 vídeos (bruto 09/12) | 10/12 18h · ✅ 10 estáticos aprovados e no Drive 01/12 (`criativos/lua-nova-1512/`, fechado no Alliance 02/12) · vídeos: bruto 09/12 |
 | 24 | Lua Nova: oferta e frete · tema · brinde (PDF, Sarah) | 11/12 18h · ✅ 02/12: 10% + frete ≥299 agendados, 5 cupons pausados, lembretes 15 e 22/12, tema 169733456091 (copy dor/benefício, Pedro revisa a prévia), lista diária do manual 16–22/12 · ✅ oferta, tema e brindes fechados no Alliance 02/12 · datas da lua fora dos temas (Pedro: ★ PADRÃO fica como está até 12/12) |
 | 25 | Dia D: reverter ao perpétuo (+ mães Site/Pós) | 14/12 12h · 15/12 |
-| 26 | Natal: 5 estáticos + 10 vídeos | 21/12 12h · 🟡 02/12: ⚠️ 02/12: a tarefa virou **10 estáticos** (sem vídeo, no estilo BigBoom/Blessy/Gudday) com prazo 18/12. 5 estão no Drive (pasta 15Nuxdg9…) e a tarefa voltou para "fazendo"; faltam 5 no estilo novo |
+| 26 | Natal: 5 estáticos + 10 vídeos | 21/12 12h · 🟡 02/12: ✅ 02/12: 10 estáticos no Drive (5 no padrão do Dia D + 5 no estilo DTC nativo), entrega registrada e tarefa fechada no Alliance; vídeos sazonais arquivados pelo Vitor |
 | 27 | Natal: oferta e frete · tema · brinde | 21/12 18h · ✅ 02/12: 12% + frete agendados, cupons e influenciadoras com lembretes em 22, 24 e 26/12, tema 169742696667 pronto (Pedro revisa a prévia), rodadas do óleo agendadas (`shopify/natal-2412/PLANO.md`) · oferta e tema fechados no Alliance 02/12 · falta: Supreme (Pedro); a tarefa do brinde fecha em 26/12 |
 | 28 | Lua Nova: reverter (+ mães) | 22/12 12h · 23/12 |
 | 29 | Natal: reverter (+ mãe Site) | 26/12 12h |
