@@ -1,0 +1,58 @@
+{%- comment -%} vf-diad-vermelho · campanhas (Dia D e Semana da Lua Nova). Pedido do Pedro em 01/12: fundo preto e verde predominante, mas tudo que é oferta, desconto, preço com desconto e brinde em vermelho bem chamativo. Renderizado pelo vf-1111-promo (parte 'barra'), vale em todas as páginas. Os botões de comprar continuam verdes. {%- endcomment -%}
+<style>
+html.ve-on{--vr:#ff2b3a;--vr2:#c80f1c;--vrg:#ff2b3a66}
+@keyframes veRed{0%,100%{box-shadow:0 0 0 0 var(--vrg)}50%{box-shadow:0 0 0 6px #ff2b3a00}}
+/* barra ao vivo */
+html.ve-on .ve-live .dot{color:var(--vr)}
+html.ve-on .ve-live .dot:before{background:var(--vr);box-shadow:0 0 0 4px #ff2b3a44}
+html.ve-on .ve-live .o b:nth-child(2){color:#fff;background:var(--vr);padding:2px 8px;border-radius:6px}
+html.ve-on .ve-live .t{color:#ff5a66}
+/* home: selo, título da oferta, trilho de brindes */
+html.ve-on .ve-x .ve-kick span{background:var(--vr);animation:veRed 1.8s infinite}
+html.ve-on .ve-hero h1 em,html.ve-on .ve-x h2 em{color:var(--vr);text-shadow:0 0 28px #ff2b3a55}
+html.ve-on .ve-sub b{color:#ff5a66}
+html.ve-on .ve-left b,html.ve-on .ve-fim p b{color:#ff5a66}
+html.ve-on .ve-trilho{background:linear-gradient(90deg,var(--vr2),var(--vr),var(--vr2))}
+/* home: cards de produto e resumo do pedido */
+html.ve-on .ve-mt-tag,html.ve-on .ve-mt-was i{background:var(--vr)}
+html.ve-on .ve-mt-was s,html.ve-on .ve-mt-was{text-decoration-color:var(--vr)}
+html.ve-on .ve-mt-3x{color:var(--vr)}
+html.ve-on .ve-mt-3x small{color:#ff8a92}
+html.ve-on .ve-mt-pix span{color:#ff5a66}
+html.ve-on .ve-mt-n a span{color:var(--vr)}
+html.ve-on .ve-mt-lad li.on{background:var(--vr);border-color:var(--vr);box-shadow:0 6px 20px #ff2b3a55}
+html.ve-on .ve-mt-next b{color:#ff8a92}
+html.ve-on .ve-mt-tl s{text-decoration-color:var(--vr)}
+html.ve-on .ve-mt-big b{color:var(--vr);text-shadow:0 0 24px #ff2b3a44}
+html.ve-on .ve-mt-big small,html.ve-on .ve-mt-big span{color:#ff8a92}
+html.ve-on .ve-mt-pixt em{color:#ff5a66}
+/* página do produto */
+html.ve-on .ve-gal .off{background:var(--vr);box-shadow:0 8px 24px #ff2b3a77;animation:veRed 1.8s infinite}
+html.ve-on .ve-pr strong{color:var(--vr)}
+html.ve-on .ve-pr s,html.ve-on .ve-o .c s{text-decoration-color:var(--vr);text-decoration-thickness:2px}
+html.ve-on .ve-pr small b{color:#ff5a66}
+html.ve-on .ve-ul li:nth-child(2){border-color:#ff2b3a66;background:#ff2b3a14}
+html.ve-on .ve-ul li:nth-child(2) b{color:#ff5a66}
+html.ve-on .ve-o .a em,html.ve-on .ve-o .im i,html.ve-on .ve-o .tag{background:var(--vr)}
+html.ve-on .ve-o .c b{color:var(--vr)}
+html.ve-on .ve-o .c small{color:#ff8a92}
+html.ve-on .ve-pay .t b{color:var(--vr)}
+html.ve-on .ve-k .ve-pay .t span{color:#ff8a92}
+html.ve-on .ve-pg>p b{color:#ff5a66}
+html.ve-on .ve-ms li.on i{background:var(--vr);border-color:#ff8a92;box-shadow:0 0 18px #ff2b3a88}
+html.ve-on .ve-tr .fl{background:linear-gradient(90deg,var(--vr2),var(--vr))}
+html.ve-on .ve-lua{color:#ffd9dc}html.ve-on .ve-lua b{color:var(--vr)}
+html.ve-on .vf-hd__pr b{color:var(--vr)}
+html.ve-on .ve-stick .tx b{color:var(--vr)}html.ve-on .ve-stick .tx small b{color:#ff5a66}
+/* carrinho */
+html.ve-on .ve-cart{border-color:#ff2b3a66}
+html.ve-on .ve-cart .hd{background:linear-gradient(90deg,var(--vr2),var(--vr))}
+html.ve-on .ve-cart li i{background:var(--vr);color:#fff}
+html.ve-on .ve-cart li em{color:#ff5a66}
+html.ve-on .ve-cart .eco{background:#ff2b3a1a;border:1px solid #ff2b3a55}
+html.ve-on .ve-cart .eco b{color:var(--vr)}
+html.ve-on .vf-cart__parc b,html.ve-on .vf-cart__summary-row--off{color:#ff5a66}
+html.ve-on .vf-cart__summary-row--total strong{color:var(--vr)}
+</style>
+{%- comment -%} 02/12 (Pedro): sem datas da lua nova no site {%- endcomment -%}
+{%- render 'vf-sem-datas-lua' -%}

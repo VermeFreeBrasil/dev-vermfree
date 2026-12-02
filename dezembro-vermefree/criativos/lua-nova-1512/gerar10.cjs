@@ -29,9 +29,9 @@ const pecas = [
     ${foot()}` },
   { slug: '02-lua-nova-agora', html: `${top()}
     <div class="mw" style="top:150px">${moon(360)}</div>
-    <div class="c" style="top:560px"><h1 style="font-size:84px">O protocolo começa<br>na lua nova.<br><em>E a lua nova é agora.</em></h1>
-      <p class="sub">Protocolo natural de <b>30 dias</b>, no ritmo da lua nova, com <b class="r">10% OFF</b> até 21/12.</p></div>
-    <div class="c" style="top:1110px">${cta('Começar nesta lua nova')}</div>
+    <div class="c" style="top:560px"><h1 style="font-size:84px">Protocolo natural<br>de 30 dias,<br><em>no ritmo da lua nova.</em></h1>
+      <p class="sub">Na Semana da Lua Nova, com <b class="r">10% OFF</b> em todo o site até 21/12.</p></div>
+    <div class="c" style="top:1110px">${cta('Começar meu protocolo')}</div>
     ${foot()}` },
   { slug: '03-adulto-3x', html: `${top()}
     <div class="c" style="top:150px"><p class="kick">Protocolo Adulto · 30 dias</p>
@@ -85,7 +85,7 @@ const pecas = [
     ${foot('Esses sinais podem ter várias causas. Na dúvida, procure um profissional de saúde.')}` },
   { slug: '09-rotina', html: `${top()}
     <div class="c" style="top:150px"><h1 style="font-size:84px">Desparasitação é rotina:<br><em>de 1 a 4 vezes por ano.</em></h1>
-      <p class="sub">Comece nesta lua nova, com <b class="r">10% OFF</b>.</p></div>
+      <p class="sub">Comece agora, com <b class="r">10% OFF</b> até 21/12.</p></div>
     <div class="ano" style="top:560px">${['Mar', 'Jun', 'Set', 'Dez'].map((m, i) => `<div>${moon(150, i === 3 ? 'on' : 'off')}<span${i === 3 ? ' class="on"' : ''}>${i === 3 ? 'Agora' : m}</span></div>`).join('')}</div>
     <div class="c" style="top:880px">${chips(['🌑 Protocolo de 30 dias', '📱 App avisa cada dose', '🚚 Frete grátis acima de R$ 299'])}${cta()}</div>
     ${foot()}` },

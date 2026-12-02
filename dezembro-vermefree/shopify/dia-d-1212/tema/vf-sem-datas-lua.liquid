@@ -1,0 +1,28 @@
+{%- comment -%}
+  vf-sem-datas-lua · 02/12 (Pedro): tirar do site, por enquanto, as datas da lua nova ("peça até 11/12 e comece na lua nova de 07/01"),
+  que confundem durante o Dia D e a Semana da Lua Nova. Esconde: prazo da página do produto, linha do montador, subtítulo do calendário,
+  prazo da chamada final e qualquer [data-vf-moon-line] com data. Na barra do topo, a mensagem com data vira um texto sem data.
+  Para voltar as datas: tirar o render deste snippet (vf-1111-promo, parte barra).
+{%- endcomment -%}
+<style>
+  [data-vfc-moon], .vf-mt__moon, [data-vf-mt-moon], .vf-cal__sub, [data-vf-cal-sub], .vf-ctah__deadline { display: none !important; }
+</style>
+<script>
+  (function () {
+    var DATA = /\b\d{2}\/\d{2}\b/, TXT = 'Protocolo natural de 30 dias, no ritmo da lua nova';
+    function limpa() {
+      document.querySelectorAll('.vf-ab__msg').forEach(function (a) {
+        if (DATA.test(a.textContent) && /lua|ciclo|peça/i.test(a.textContent)) {
+          var t = a.querySelector('[data-t]') || a;
+          if (t.textContent !== TXT) t.textContent = TXT;
+        }
+      });
+      document.querySelectorAll('[data-vf-moon-line]').forEach(function (el) {
+        if (DATA.test(el.textContent)) { var box = el.closest('p, .vf-ctah__deadline') || el; box.style.display = 'none'; }
+      });
+    }
+    var n = 0, iv = setInterval(function () { limpa(); if (++n > 20) clearInterval(iv); }, 250);
+    document.addEventListener('DOMContentLoaded', limpa);
+    window.addEventListener('load', limpa);
+  })();
+</script>
