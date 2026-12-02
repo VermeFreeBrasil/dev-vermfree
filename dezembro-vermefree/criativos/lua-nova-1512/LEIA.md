@@ -2,3 +2,9 @@
 4:5 (1080x1350), `gerar10.cjs` (HTML → Playwright). Mesmo sistema do Dia D, com lua nova (disco escuro, fio de luz). Preço só parcelado com 10%: Adulto 3x 104,10 · Kids 2–4 3x 81,00 · Kids 5–9 3x 116,70 · Kit Família 3x 345,00. Ficha v2 (ainda não aprovada para execução): 10% OFF em todo o site, frete grátis acima de R$ 299, manual em PDF acima de R$ 500.
 01 Abertura · 02 Lua nova é agora · 03 Adulto · 04 Kids · 05 Família · 06 Frete · 07 Manual (brinde) · 08 Sinais · 09 Rotina · 10 Último dia (21/12).
 Finais em `final-4x5/` (fora do git). Prévia: `prova10.jpg`. Status 02/12: copy de dor/benefício (01, 02, 05, 08, 09 refeitos) e no Drive (pasta 1Q7vs1vlWFIOYTDpFeaIUUIfJJQhtLHxJ, 10 PNG). Entrega ao Otávio até 10/12 18h.
+
+## Refazer 20 estáticos (02/12, tarefa mcp-1796239450259-5-4b948, prazo 09/12 18h)
+Mesmo estilo dos 10 do Dia D (referências do Pedro). `gerar-ref20.cjs` gera `final-ref/vf-luanova-01..20` (fora do git). Prévia: `prova-ref20.jpg`.
+Fundos no Higgsfield (gpt_image_2_6, 2k) em `ia/` (fora do git), baixados via Shopify Arquivos (alt "vfln-bg1..11"); comparativo usa os cortes do Dia D (cmp-sem/cmp-com). Jobs: bg1 cadc93c0, bg2 0f28bdb1, bg3 90e1c5e0, bg4 622b19d8, bg5 7dabafb6, bg6 befb9c5a, bg7 9249d92e, bg8 9c7278d0, bg9 8e6599df, bg10 5b035c6a, bg11 abf9fa3b.
+01 Abertura · 02 Barriga (jeans) · 03 Comparativo · 04 Eles moram no intestino · 05 7 plantas + 3x 104,10 · 06 Kids noite (sono/coceira/ranger) · 07 Frete grátis acima de R$ 299 · 08 Manual acima de R$ 500 · 09 Vontade de doce · 10 Cansaço · 11 Fígado/silimarina · 12 App avisa cada dose · 13 Notas do celular · 14 Avaliação Luciana · 15 Sinais que muita gente ignora · 16 Adulto preço · 17 Família 3x 345,00 · 18 Kids por idade (81,00 / 116,70) · 19 A Lua Nova começou · 20 Último dia segunda 21/12.
+Peças de sinais (04, 06, 09, 10, 15) com aviso de várias causas. Status: prévia enviada ao Pedro; Drive e Alliance só depois do ok.
