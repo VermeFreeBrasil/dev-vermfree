@@ -49,7 +49,7 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 | # | Tarefa | Prazo |
 |---|---|---|
-| 21 | Dia D: **refazer os 10 estáticos** no estilo DTC (mcp-1796239450258-3-f1de2, entrega obrigatória) → aprovação Vitor+Otávio até 08/12 18h | **07/12 18h** · ⚠️ 02/12: vídeos arquivados (sazonais sem vídeo); os 5 do padrão antigo **não contam**, lote inteiro refeito no modelo BigBoom/Blessy/Gudday |
+| 21 | ✅ Dia D: **10 estáticos refeitos** no estilo das referências do Pedro (mcp-1796239450258-3-f1de2) → aprovação Vitor+Otávio (a05f6) até 08/12 18h | **feito 02/12** · Drive 1Fy6ZoNjHfPZTj45yRDEoqdWorZ61ehLs · entrega del-1796241660813-135df8ed |
 | 22 | Dia D: oferta e frete · tema · brinde óleo (100 primeiros) | 09/12 18h · ✅ 01/12: 12% + frete agendados, 3 cupons de 15% pausados, tema pronto (sem trava, vermelho nas ofertas, avaliações 10/página), cópia do ★ PADRÃO p/ 14/12, rodadas do óleo agendadas (`shopify/dia-d-1212/brinde-oleo.md`) · ✅ fechado no Alliance 02/12 · falta: publicar no Supreme (Pedro) |
 | 23 | Lua Nova: **refazer os 20 estáticos** no estilo DTC (mcp-1796239450259-5-4b948, entrega obrigatória) → aprovação Vitor+Otávio até 10/12 18h | **09/12 18h** · ⚠️ 02/12: vídeos arquivados; os 10 do padrão antigo **não contam**, lote inteiro refeito |
 | 24 | Lua Nova: oferta e frete · tema · brinde (PDF, Sarah) | 11/12 18h · ✅ 02/12: 10% + frete ≥299 agendados, 5 cupons pausados, lembretes 15 e 22/12, tema 169733456091 (copy dor/benefício, Pedro revisa a prévia), lista diária do manual 16–22/12 · ✅ oferta, tema e brindes fechados no Alliance 02/12 · datas da lua fora dos temas (Pedro: ★ PADRÃO fica como está até 12/12) |
