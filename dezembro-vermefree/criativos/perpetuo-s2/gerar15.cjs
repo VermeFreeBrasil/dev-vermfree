@@ -1,5 +1,5 @@
 // Perpétuo VermeFree · semana 2 · 15 estáticos 4:5 (1080x1350). Copy de dor e benefício (Pedro, 02/12),
-// sem oferta de campanha, preço só 3x igual ao site, frases do site/semana 1/avaliações reais. Sem promessa de cura.
+// sem oferta de campanha, SEM PREÇO (Pedro, 02/12: "não gosto de preço nos anúncios"), frases do site/semana 1/avaliações reais. Sem promessa de cura.
 // Uso: NODE_PATH=$(npm root -g) node gerar15.cjs
 const { chromium } = require('playwright');
 const path = require('path'), fs = require('fs');
@@ -47,7 +47,6 @@ const html = pc => `
 </div>
 <img class="prod" src="${u('fotos/' + P[pc.p])}">
 <div class="bot">
-  ${pc.pr ? `<p class="price">${PR[pc.pr]}</p>` : ''}
   <div class="cta">${pc.c} →</div>
 </div>
 <div class="foot"><span>vermefree.com.br</span>${pc.f ? `<small>${pc.f}</small>` : ''}</div>`;
@@ -65,7 +64,7 @@ h1{font-family:Capra,Georgia,serif;font-weight:400;font-size:84px;line-height:1.
 h1 em{font-style:normal;color:${t === 'l' ? '#5ebc43' : '#c0de96'}}
 .sub{margin:22px auto 0;max-width:900px;font-size:34px;line-height:1.32;color:${t === 'l' ? '#33463b' : '#d6dfd9'}}
 .sub b{font-weight:800}
-.prod{position:absolute;left:50%;transform:translateX(-50%);bottom:330px;width:440px;filter:drop-shadow(0 26px 36px ${t === 'l' ? '#153c2c40' : '#0009'})}
+.prod{position:absolute;left:50%;transform:translateX(-50%);bottom:250px;width:470px;filter:drop-shadow(0 26px 36px ${t === 'l' ? '#153c2c40' : '#0009'})}
 .bot{position:absolute;left:0;right:0;bottom:110px;text-align:center}
 .price{font-weight:900;font-size:44px;margin-bottom:20px;color:${t === 'l' ? '#153c2c' : '#fff'}}
 .cta{display:inline-block;background:linear-gradient(180deg,#78d35b,#3c9a2a);color:#fff;font-weight:900;font-size:36px;padding:22px 52px;border-radius:70px;box-shadow:0 16px 40px #3c9a2a55}
@@ -89,7 +88,7 @@ h1 em{font-style:normal;color:${t === 'l' ? '#5ebc43' : '#c0de96'}}
   const p = await (await b.newContext({ viewport: { width: W, height: H } })).newPage();
   for (const pc of pecas) {
     const f = path.join(OUT, 'tmp.html');
-    fs.writeFileSync(f, `<!doctype html><html><head><meta charset="utf-8"><style>${css(pc.t)}${pc.x === 'quote' ? '.prod{width:330px;bottom:340px}' : ''}${pc.p === 'fam' ? '.prod{width:500px}' : ''}</style></head><body>${html(pc)}</body></html>`);
+    fs.writeFileSync(f, `<!doctype html><html><head><meta charset="utf-8"><style>${css(pc.t)}${pc.x === 'quote' ? '.prod{width:360px;bottom:260px}' : ''}${pc.p === 'fam' ? '.prod{width:500px}' : ''}</style></head><body>${html(pc)}</body></html>`);
     await p.goto('file://' + f); await p.waitForTimeout(400);
     await p.screenshot({ path: path.join(OUT, `vf-perpetuo-s2-${pc.n}-${pc.slug}.png`) });
   }

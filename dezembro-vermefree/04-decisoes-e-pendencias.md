@@ -23,6 +23,8 @@
 
 | Data | Quem | Decisão |
 |---|---|---|
+| 02/12 | Pedro | **Anúncios sem preço** ("não gosto de preço nos anúncios"). Perpétuo semana 2 refeito sem preço. Copy foca em dor e benefício; a lua é visual/nome, não o argumento |
+| 02/12 | Pedro | Datas da lua nova fora do site (snippet vf-sem-datas-lua nos temas preparados); ★ PADRÃO no ar fica como está até 12/12 |
 | 01/12 | Pedro | Dia D: tema sem trava de data, vermelho nas ofertas, avaliações Judge.me todas (10/página) no Dia D e na cópia do ★ PADRÃO que volta 14/12 |
 | 01/12 | Pedro | Dia D: 12% + frete grátis agendados; Presente15, Quiz 15% e Upsell Óleo 15% pausados nos 2 dias; influenciadoras 5%→2%→5% na mão com lembrete |
 | 01/12 | Pedro | Óleo de alho 100 primeiros: rodadas de marcação agendadas, ok antecipado para aplicar tag e nota |
