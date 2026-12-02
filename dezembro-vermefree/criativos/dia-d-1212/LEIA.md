@@ -3,3 +3,10 @@
 1. Abertura 48h · 2. Adulto 3x R$ 101,78 · 3. Brinde óleo de alho · 4. Família/Kids (dor: "não escolhem idade") · 5. Última chance (domingo 20h).
 Fotos: PNGs do site (`fotos/`). Finais em `final-4x5/` (fora do git). Prévia: `prova5.jpg`.
 Status 01/12: aprovados pelo Pedro e no Drive (pasta 1KTdiUIdnwC01buNje9kiZwbwMpDH92Gb, 5 PNG). Entrega ao Otávio até 08/12 18h.
+
+## Refazer 10 estáticos (02/12, tarefa mcp-1796239450258-3-f1de2, prazo 07/12 18h)
+Estilo das 5 referências que o Pedro mandou (intestino 3D, camisa apertada, comparativo sem/com, parasitas no vidro, órgão de plantas).
+`gerar-ref10.cjs` gera `final-ref/vf-diad-01..10` (fora do git). Prévia: `prova-ref10.jpg`.
+Fundos sem texto feitos no Higgsfield (gpt_image_2_6, 2k) em `ia/` (fora do git; bg3-cut e bg4-cut são versões com fundo transparente). Jobs: bg1 23d73903, bg2 4e45e58f, bg3 4c04900f, bg4 55e500f7, bg5 fcae238f, bg6 652ebf59, bg7 ff2e8201, bg8 4ca06596. O cloudfront do Higgsfield é bloqueado aqui: as imagens passaram pela Shopify (Arquivos, alt "vfdd-bg1..8") e foram baixadas do cdn.shopify.com.
+01 Abertura DIA D · 02 Barriga inchada, gases, cansaço · 03 Comparativo sem/com · 04 Eles moram no intestino (com aviso de várias causas) · 05 7 plantas · 06 Kids "não escolhem idade" 3x R$ 79,20 · 07 Brinde óleo de alho · 08 Barriga leve 3x R$ 101,78 · 09 Família 3x R$ 337,33 · 10 Última chance (domingo 13/12).
+Status: prévia enviada ao Pedro; Drive e Alliance só depois do ok.
