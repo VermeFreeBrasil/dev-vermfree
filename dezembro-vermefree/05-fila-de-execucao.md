@@ -72,3 +72,22 @@ Arquivadas em 02/12 (sazonais sem vídeo): Dia D gravar/editar 10 vídeos · Lua
 
 ## Ordem sugerida (atualizada 02/12)
 1. **#21 Dia D: 10 estáticos DTC** (07/12) → 2. **#23 Lua Nova: 20 estáticos DTC** (09/12) → 3. #18 vídeos das UGCs (04/12, brutos 03/12) + #20 nota fiscal (04/12) → 4. #31 remarketing (09/12) e #32 biblioteca de concorrentes (11/12) → 5. bloqueados: #8 sorteio (Vitor), #10 indexação e #11/#12 prints (Pedro).
+## F · Tarefas VermeFree do Pedro que não estavam na fila (levantamento 02/12 à noite)
+Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no total nas 3 marcas; 79 da VermeFree). Só VermeFree entra aqui.
+| # | Tarefa | Id | Prazo | Dá para adiantar agora? |
+|---|---|---|---|---|
+| 34 | Webinário Dr. William: página de captura (nome, e-mail, WhatsApp → grupo) | df4a3 | **sex 04/12 10h** | Sim: montar a página; o link do grupo (Sarah, quinta) e o CRM (Sarah) entram depois |
+| 35 | Site: corrigir informações que se contradizem (3x vs 10x, boleto, frete grátis duplicado, selo, contadores falsos) | f643d | **sex 04/12 12h** | Sim: em tema duplicado (o tema no ar não aceita edição pela API); você publica |
+| 36 | Site: preparar o teste A/B da loja (levar o código do tema da Revita) | 953c2 | sex 04/12 12h | Em parte: pede o código da Revita (não mexo na Revita); revisar pixels duplicados dá |
+| 37 | Webinário: 10 estáticos de captação (1:1 e 9:16, sem preço, foto do Dr. William) | 0a321 | sex 04/12 14h | Layout sim; copy depende dos ganchos do Otávio (hoje) e da foto do Dr. William |
+| 38 | Webinário: editar as variações dos vídeos | 814d4 | sex 04/12 16h | Não: material bruto chega quinta à noite |
+| 39 | Site: informações de compra do Protocolo (bloco perto do preço + faixa normal de carrinho) | 8083c | sex 04/12 18h | Sim: levantar a faixa normal (Shopify) e montar o bloco |
+| 40 | Site: informações de compra Kids 2–4 e 5–9 | d8b18 / 4b0d8 | 07/12 | Sim (mesmo bloco) |
+| 41 | Webinário: página da oferta da live + cupom LIVEDRW | c9c3f / 6f81f | 07/12 | Esqueleto sim; ficha chega quinta |
+| 42 | Remarketing: estáticos | 1ed59 | 09/12 | Depende do roteiro do Otávio |
+| 43 | Cupom do direct · níveis no Creator Club | 83fc4 / bdc5f | 09/12 | Dependem do valor do Vitor e do pedido da Fátima |
+| 44 | Growth: dados estruturados · Judge.me (fazendo) · LP comparativa · manifesto | 3afb5 / 4acd4 / e980c / 76679 | 03/12 e 09/12 | Prints seus; LP e manifesto dependem da Sintonia/sócios |
+| 45 | App: corrigir login e link no obrigado | 6a34a | 11/12 | A investigar |
+| 46 | Novo Protocolo VermeFree: site (nome, banner, PDP) + estáticos | 23526 / b27ee | 14/12 | Layout e troca de nome sim; lista da fórmula vem do Vitor até 11/12 |
+| 47 | Webinário semanal: página de inscrição, oferta, edição da gravação e criativos | ae18e / 356e4 / dc6ff / 1a571 | 14–15/12 | Depois da live |
+| 48 | Dia D: reverter ao perpétuo | c5c6b | 14/12 12h | Lembrete agendável |
