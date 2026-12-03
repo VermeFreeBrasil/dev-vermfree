@@ -12,17 +12,24 @@
 | P6 | Vitor / Sarah | (30/11: há tarefa ativa da Sarah "Conferir se o manual em PDF chegou em todos os pedidos", 23/12, então o manual é PDF enviado pela Sarah; falta só saber se precisa de tag no Flow) **Manual da desparasitação (Lua Nova, acima de R$ 500):** é PDF (a Sarah envia) ou físico (a Poly)? Precisa de tag no Flow pelo valor? | Define a configuração do brinde até 11/12 | 09/12 |
 | ~~P7~~ | FORA DO ESCOPO 26/11 | (tarefa de novembro, fica com o chat de novembro) **Sorteio da Verme Friday:** as 2 tarefas do sorteio já estão "feito" no Alliance, mas o briefing manda sortear em 02/12 às 18h. Foi antecipado ou foi marcado antes da hora? | Não fechar o que não foi feito | 30/11 |
 | P13 | Pedro (01/12: "não precisa da mensagem", fica com ele) | **Ninguém confere a entrega do óleo de alho.** As tarefas da Poly "Conferir se os brindes saíram em todos os pedidos" do Dia D e do Natal foram arquivadas pelo Vitor em 27/11 sem motivo. Cancelou ou vai pra outra pessoa? | Brinde prometido sem conferência (lição de 19/11: arquivamento sem aviso) | 07/12 |
-| P14 | Pedro / Vitor | **Janela curta de edição de vídeo:** Dia D grava 07/12 e a edição dos 10 vídeos vence 08/12 18h · Lua Nova grava 09/12 e a edição dos 20 vence 10/12 18h · Natal grava 17/12 e edita até 21/12 12h. Pedir os brutos em partes ou mover prazos? | 20 vídeos em 1 dia não cabe no padrão "1 aprovado antes do resto" | 03/12 |
+| ~~P14~~ | RESOLVIDO 02/12 (Vitor arquivou os vídeos das sazonais; só estáticos) | **Janela curta de edição de vídeo:** Dia D grava 07/12 e a edição dos 10 vídeos vence 08/12 18h · Lua Nova grava 09/12 e a edição dos 20 vence 10/12 18h · Natal grava 17/12 e edita até 21/12 12h. Pedir os brutos em partes ou mover prazos? | 20 vídeos em 1 dia não cabe no padrão "1 aprovado antes do resto" | 03/12 |
 | P8 | Pedro | **Rotina com Botanika junto** ("15 estáticos do perpétuo, Botanika e VermeFree" e "vídeos das UGCs fixas"): pela regra, aqui só a parte VermeFree. Quantos são VF? | Regra nº 1 | 01/12 |
 | ~~P9~~ | RESOLVIDO 01/12 | (Pedro: tema sem trava, sem barra "vem aí"; publicar 12/12 00h e tirar 14/12 00h) (30/11: pelo modelo de novembro, tema sem trava; a antecipação é comunicação da base/VIP. Confirmar só se quer barra "vem aí") **Dia D sem fechar o site:** a antecipação (08 a 10/12) e o "é amanhã" (11/12) mudam algo no tema (barra de "vem aí")? Ou só a base, o VIP e o grupo de ofertas? | Escopo da tarefa do tema | 07/12 |
 | P10 | Pedro | **Natal montado com menos de 3 dias:** as tarefas de Shopify e criativos vencem seg 21/12, e a campanha abre qui 24/12 00h. Dá 2,5 dias. Antecipar pra sex 18/12? | Regra dos 3 dias do Vitor | 14/12 |
 | P11 | Pedro | **Reunião de CRO/Site de terça às 13h** não aparece na agenda de dezembro. Acabou? | Rotina diária | 01/12 |
 | P12 | Vitor | **Fichas sem aprovação para execução:** as 3 estão "pode mudar". Pedir a aprovação antes de configurar a Shopify (Dia D até 09/12) | Lição de 24/11 (oferta mudando em cima da hora) | 07/12 |
 
+| P15 | Vitor / Pedro | **Teste A/B da loja (sex 04/12 12h):** a tarefa manda levar o código do tema da Revita. Não mexo na Revita: alguém precisa mandar o código (ou o Pedro decide montar do zero) | Sem isso o teste 1 não sobe dividido | 04/12 manhã |
+| P16 | Pedro | **Foto do Dr. William** (página de captura e 10 estáticos de captação) e os ganchos do Otávio (prometidos para 02/12) | Página às 10h e estáticos às 14h de sex 04/12 | 03/12 |
+| P17 | Vitor | **Sorteio da Verme Friday não feito** (vencia 02/12 18h): autorização, ou remarcar | Promessa pública na campanha | 03/12 |
+| P18 | Pedro | **Biblioteca de concorrentes (11/12):** fazer só a parte VermeFree com metadados da Biblioteca de Anúncios (sem gancho dos vídeos), ou esperar prints/acesso ao Facebook? | Prazo 11/12 e regra só VermeFree | 07/12 |
+
 ## Decisões tomadas
 
 | Data | Quem | Decisão |
 |---|---|---|
+| 02/12 | Pedro | Estáticos de campanha no estilo das 5 referências que ele mandou (intestino 3D, barriga apertada, comparativo sem/com, parasitas, órgão de plantas); Dia D 10, Lua Nova 20 e Natal 01–05 refeitos e entregues; antigos 01–05 do Natal fora do Drive |
+| 02/12 | Vitor | Sazonais sem vídeo em todas as marcas: vídeos arquivados, quantidade virou estáticos |
 | 02/12 | Pedro | **Anúncios sem preço** ("não gosto de preço nos anúncios"). Perpétuo semana 2 refeito sem preço. Copy foca em dor e benefício; a lua é visual/nome, não o argumento |
 | 02/12 | Pedro | Datas da lua nova fora do site (snippet vf-sem-datas-lua nos temas preparados); ★ PADRÃO no ar fica como está até 12/12 |
 | 01/12 | Pedro | Dia D: tema sem trava de data, vermelho nas ofertas, avaliações Judge.me todas (10/página) no Dia D e na cópia do ★ PADRÃO que volta 14/12 |

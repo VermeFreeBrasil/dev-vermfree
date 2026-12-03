@@ -30,12 +30,17 @@ Reuniões fixas: daily às 09h40 (exceto quinta) · KPI na quinta às 10h35 · V
 
 ### QUI 03/12
 - 10h35 KPI
-- 18h · Growth: rodapé, dados estruturados, snippet do Judge.me (P1)
+- 18h · Growth: dados estruturados e snippet do Judge.me (prints do Pedro)
+- ⬅️ Hoje chegam: brutos das UGCs fixas (Anna Luiza) · link do grupo da live (Sarah) · ficha da oferta da live · brutos do Gabriel (noite) · ganchos/roteiros do Otávio (combinados para 02/12)
 
 ### SEX 04/12
-- 18h · Aviso no site com os números oficiais da VermeFree (tarefa do 11/11, de novembro: confirmar se fica com este chat)
-- **18h** · Rotina: vídeos das UGCs fixas ➡️ Otávio · 15 estáticos do perpétuo (só a parte VF, P8)
-- 18h · Growth: página Kids "remédio de verme infantil" (P1)
+- 09h40 Daily
+- **10h** · Webinário Dr. William: página de captura no ar (Sarah liga ao CRM até 14h; Otávio sobe tráfego 20h)
+- **12h** · Site: corrigir informações que se contradizem · preparar o teste A/B
+- **14h** · Webinário: 10 estáticos de captação (1:1 e 9:16, sem preço)
+- **16h** · Webinário: variações dos vídeos de captação ➡️ Otávio
+- **18h** · Rotina: vídeos das UGCs fixas ➡️ Otávio · Site: informações de compra do Protocolo
+- Nota fiscal (vence dom 06/12: adiantar para hoje)
 - 14h Vanessa
 
 ### DOM 06/12
@@ -46,11 +51,12 @@ Reuniões fixas: daily às 09h40 (exceto quinta) · KPI na quinta às 10h35 · V
 ## Semana 2 · 07/12 a 13/12 · Dia D + montagem da Lua Nova (semana mais cheia)
 
 ### SEG 07/12
-- Fazer: vídeos e estáticos do Dia D (⬅️ brutos da Mafe e roteiros do Ítalo)
+- 18h · Webinário: página da oferta + cupom da live · Site: informações de compra Kids 2–4 e 5–9
+- (02/12: vídeos do Dia D arquivados; 10 estáticos novos já entregues)
 
 ### TER 08/12
 - 🔴 Antecipação do Dia D começa (base, VIP e grupo de ofertas)
-- **18h** · Dia D: 10 vídeos + 5 estáticos de venda ➡️ Otávio
+- 18h · Vitor e Otávio aprovam os 10 estáticos do Dia D (entregues 02/12)
 
 ### QUA 09/12
 - **18h** · Dia D: tema completo · oferta e frete (12% + frete grátis, agendados) · entrega dos brindes (óleo de alho nos 100 primeiros)
@@ -58,7 +64,8 @@ Reuniões fixas: daily às 09h40 (exceto quinta) · KPI na quinta às 10h35 · V
 
 ### QUI 10/12
 - 10h35 KPI
-- **18h** · Lua Nova: 20 vídeos + 10 estáticos ➡️ Otávio
+- 18h · Vitor e Otávio aprovam os 20 estáticos da Lua Nova (entregues 02/12)
+- 🔴 20h30 · Live do Dr. William (oferta abre ~21h15, cupom entra 21h, sai 12/12 23h59)
 - Marcos do Vitor no Alliance: 09/12 ele confere as tarefas do Dia D e cobra o que falta (início −3), e 10/12 revisa as entregas (início −2). Ter tudo do Dia D entregue até 09/12 18h
 
 ### SEX 11/12
@@ -81,7 +88,8 @@ Reuniões fixas: daily às 09h40 (exceto quinta) · KPI na quinta às 10h35 · V
 
 ### SEG 14/12
 - 🔴 **00h** · Supreme: sai o tema Dia D, entra "★ PADRÃO + todas as avaliações" · 00h05 lembrete: influenciadoras 2%→5% + reativar Presente15/Quiz 15%/Upsell Óleo · 09h conferência final do óleo
-- **12h** · Dia D: reverter o site, a oferta e os cupons ao perpétuo (influenciadora de volta a 5%)
+- **12h** · Dia D: reverter o site, a oferta e os cupons ao perpétuo (influenciadora de volta a 5%) · Webinário: tirar a oferta da live e conferir o cupom desativado
+- **18h** · Novo Protocolo VermeFree (entra 15/12 00h): site (nome, banner, PDP) programado + estáticos ➡️ Otávio · Webinário semanal: editar a gravação da live
 - 🔴 Antecipação da Lua Nova (aquecimento às 09h, "é amanhã" às 20h)
 
 ### TER 15/12 · LUA NOVA
@@ -91,14 +99,14 @@ Reuniões fixas: daily às 09h40 (exceto quinta) · KPI na quinta às 10h35 · V
 ### QUA 16/12 → DOM 20/12
 - Lua Nova no ar · conferência de brinde toda manhã (pedidos acima de R$ 500 com tag)
 - QUI 17/12 10h35 KPI · SEX 18/12 14h Vanessa · 14h planejamento de janeiro (18, 21 e 22/12)
-- Fazer: vídeos e estáticos do Natal (vencem 21/12 12h)
+- (Natal: 10 estáticos entregues 02/12; vídeos arquivados)
 
 ---
 
 ## Semana 4 · 21/12 a 27/12 · Natal Relâmpago
 
 ### SEG 21/12
-- **12h** · Natal: 10 vídeos + 5 estáticos ➡️ Otávio
+- 12h · Vitor e Otávio aprovam os 10 estáticos do Natal (entregues 02/12)
 - **18h** · Natal: tema · oferta e frete (12% + frete grátis) · brindes (óleo de alho nos 100 primeiros)
 - 🔴 **20h** · última chance da Lua Nova · **23h59** fim
 - ⚠️ O Natal fica montado só 2,5 dias antes (não 3), porque o prazo das tarefas é 21/12
