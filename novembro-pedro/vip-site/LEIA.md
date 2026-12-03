@@ -59,7 +59,7 @@
 - Deploy dpl_4tcft1smaSDtz9gu2y7wh5U5qCkq (READY, alias vip.vermefree.com.br).
 
 ## Live Dr. William (dezembro, 03/12) · página em /live
-- `live/index.html` (cópia da LP do Grupo VIP adaptada) + `live/drw-foto.jpg` (foto DSC_0227 da pasta do Dr. William, Drive 1joK2Y8GHSFE1KRE-GyJ6TkRn5UUUdXi2) + `api/lead-live.js` (cópia de lead.js; manda ao webhook do n8n da live N8N_LIVE_URL, padrão /webhook/vf-live-drwilliam-lead, a criar; Sarah liga ao CRM com a tag webinario_drwilliam_1012).
+- `live/index.html` (03/12 refeita na estrutura da LP d’A Nova Saúde, com o verde escuro dos temas de novembro #07140e/#0c2219 e Caprasimo; modal e rastreio da LP do Grupo VIP) + `live/drw-bio.jpg` (DSC_0243, P&B) + `live/drw-foto.jpg` (foto DSC_0227 da pasta do Dr. William, Drive 1joK2Y8GHSFE1KRE-GyJ6TkRn5UUUdXi2) + `api/lead-live.js` (cópia de lead.js; manda ao webhook do n8n da live N8N_LIVE_URL, padrão /webhook/vf-live-drwilliam-lead, a criar; Sarah liga ao CRM com a tag webinario_drwilliam_1012).
 - Contagem até qui 10/12 20h30; depois mostra "ao vivo agora"; depois de 12/12 23h59 manda para o site (prévia ?vf_lp=on).
 - Pendências: link do grupo (variável GRUPO, hoje vermefree.com.br), tema da live (h1 data-vv-tema, provisório), webhook/CRM (Sarah). Ainda NÃO publicado.
 - Tarefa Alliance: mcp-1796243289938-11-df4a3 (sex 04/12 10h).
