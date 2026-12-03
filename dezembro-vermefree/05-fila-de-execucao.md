@@ -76,7 +76,7 @@ Arquivadas em 02/12 (sazonais sem vídeo): Dia D gravar/editar 10 vídeos · Lua
 Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no total nas 3 marcas; 79 da VermeFree). Só VermeFree entra aqui.
 | # | Tarefa | Id | Prazo | Dá para adiantar agora? |
 |---|---|---|---|---|
-| 34 | Webinário Dr. William: página de captura (nome, e-mail, WhatsApp → grupo) | df4a3 | **sex 04/12 10h** | Sim: montar a página; o link do grupo (Sarah, quinta) e o CRM (Sarah) entram depois |
+| 34 | Webinário Dr. William: página de captura (nome, e-mail, WhatsApp → grupo) | df4a3 | **sex 04/12 10h** | ⏸️ 03/12: página pronta em `novembro-pedro/vip-site/live/` (estilo Nova Saúde, verde escuro), prévia Vercel enviada; **stand-by por decisão do Pedro**. Falta: link do grupo (Sarah), tema final (Gabriel), CRM (Sarah), publicar em vip.vermefree.com.br/live |
 | 35 | Site: corrigir informações que se contradizem (3x vs 10x, boleto, frete grátis duplicado, selo, contadores falsos) | f643d | **sex 04/12 12h** | Sim: em tema duplicado (o tema no ar não aceita edição pela API); você publica |
 | 36 | Site: preparar o teste A/B da loja (levar o código do tema da Revita) | 953c2 | sex 04/12 12h | Em parte: pede o código da Revita (não mexo na Revita); revisar pixels duplicados dá |
 | 37 | Webinário: 10 estáticos de captação (1:1 e 9:16, sem preço, foto do Dr. William) | 0a321 | sex 04/12 14h | Layout sim; copy depende dos ganchos do Otávio (hoje) e da foto do Dr. William |
