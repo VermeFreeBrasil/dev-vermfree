@@ -19,7 +19,7 @@
 | P11 | Pedro | **Reunião de CRO/Site de terça às 13h** não aparece na agenda de dezembro. Acabou? | Rotina diária | 01/12 |
 | P12 | Vitor | **Fichas sem aprovação para execução:** as 3 estão "pode mudar". Pedir a aprovação antes de configurar a Shopify (Dia D até 09/12) | Lição de 24/11 (oferta mudando em cima da hora) | 07/12 |
 
-| P15 | Vitor / Pedro | **Teste A/B da loja (sex 04/12 12h):** a tarefa manda levar o código do tema da Revita. Não mexo na Revita: alguém precisa mandar o código (ou o Pedro decide montar do zero) | Sem isso o teste 1 não sobe dividido | 04/12 manhã |
+| P15 | Pedro (03/12: 50/50) | **Teste A/B da loja (sex 04/12 12h):** a tarefa manda levar o código do tema da Revita. Não mexo na Revita: alguém precisa mandar o código (ou o Pedro decide montar do zero) | Sem isso o teste 1 não sobe dividido | 04/12 manhã |
 | P16 | Pedro | **Foto do Dr. William** (página de captura e 10 estáticos de captação) e os ganchos do Otávio (prometidos para 02/12) | Página às 10h e estáticos às 14h de sex 04/12 | 03/12 |
 | P17 | Vitor | **Sorteio da Verme Friday não feito** (vencia 02/12 18h): autorização, ou remarcar | Promessa pública na campanha | 03/12 |
 | P18 | Pedro | **Biblioteca de concorrentes (11/12):** fazer só a parte VermeFree com metadados da Biblioteca de Anúncios (sem gancho dos vídeos), ou esperar prints/acesso ao Facebook? | Prazo 11/12 e regra só VermeFree | 07/12 |
@@ -28,6 +28,7 @@
 
 | Data | Quem | Decisão |
 |---|---|---|
+| 03/12 | Pedro | Parcelas: 3x sem juros em todo o site · teste A/B 50/50, só no tema do perpétuo · página da live em stand-by |
 | 02/12 | Pedro | Estáticos de campanha no estilo das 5 referências que ele mandou (intestino 3D, barriga apertada, comparativo sem/com, parasitas, órgão de plantas); Dia D 10, Lua Nova 20 e Natal 01–05 refeitos e entregues; antigos 01–05 do Natal fora do Drive |
 | 02/12 | Vitor | Sazonais sem vídeo em todas as marcas: vídeos arquivados, quantidade virou estáticos |
 | 02/12 | Pedro | **Anúncios sem preço** ("não gosto de preço nos anúncios"). Perpétuo semana 2 refeito sem preço. Copy foca em dor e benefício; a lua é visual/nome, não o argumento |

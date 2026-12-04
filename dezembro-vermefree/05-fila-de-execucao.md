@@ -77,11 +77,11 @@ Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no 
 | # | Tarefa | Id | Prazo | Dá para adiantar agora? |
 |---|---|---|---|---|
 | 34 | Webinário Dr. William: página de captura (nome, e-mail, WhatsApp → grupo) | df4a3 | **sex 04/12 10h** | ⏸️ 03/12: página pronta em `novembro-pedro/vip-site/live/` (estilo Nova Saúde, verde escuro), prévia Vercel enviada; **stand-by por decisão do Pedro**. Falta: link do grupo (Sarah), tema final (Gabriel), CRM (Sarah), publicar em vip.vermefree.com.br/live |
-| 35 | Site: corrigir informações que se contradizem (3x vs 10x, boleto, frete grátis duplicado, selo, contadores falsos) | f643d | **sex 04/12 12h** | Sim: em tema duplicado (o tema no ar não aceita edição pela API); você publica |
+| 35 | Site: corrigir informações que se contradizem | f643d | **sex 04/12 12h** | 🟡 03/12: 3x sem juros aplicado no ★ PADRÃO (commit eab63337, aguardando publicação do Pedro); boleto/selo/contador ok; falta decisão do desconto de kit (P4) |
 | 36 | Site: preparar o teste A/B da loja (levar o código do tema da Revita) | 953c2 | sex 04/12 12h | Em parte: pede o código da Revita (não mexo na Revita); revisar pixels duplicados dá |
 | 37 | Webinário: 10 estáticos de captação (1:1 e 9:16, sem preço, foto do Dr. William) | 0a321 | sex 04/12 14h | Layout sim; copy depende dos ganchos do Otávio (hoje) e da foto do Dr. William |
 | 38 | Webinário: editar as variações dos vídeos | 814d4 | sex 04/12 16h | Não: material bruto chega quinta à noite |
-| 39 | Site: informações de compra do Protocolo (bloco perto do preço + faixa normal de carrinho) | 8083c | sex 04/12 18h | Sim: levantar a faixa normal (Shopify) e montar o bloco |
+| 39 | Site: informações de compra do Protocolo | 8083c | sex 04/12 18h | 🟡 faixa normal 2,8–8,0%/sem (~4,5%); bloco mockado; A/B 50/50 próprio da VermeFree, só no perpétuo |
 | 40 | Site: informações de compra Kids 2–4 e 5–9 | d8b18 / 4b0d8 | 07/12 | Sim (mesmo bloco) |
 | 41 | Webinário: página da oferta da live + cupom LIVEDRW | c9c3f / 6f81f | 07/12 | Esqueleto sim; ficha chega quinta |
 | 42 | Remarketing: estáticos | 1ed59 | 09/12 | Depende do roteiro do Otávio |
