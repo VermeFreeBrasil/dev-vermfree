@@ -91,3 +91,5 @@ Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no 
 | 46 | Novo Protocolo VermeFree: site (nome, banner, PDP) + estáticos | 23526 / b27ee | 14/12 | Layout e troca de nome sim; lista da fórmula vem do Vitor até 11/12 |
 | 47 | Webinário semanal: página de inscrição, oferta, edição da gravação e criativos | ae18e / 356e4 / dc6ff / 1a571 | 14–15/12 | Depois da live |
 | 48 | Dia D: reverter ao perpétuo | c5c6b | 14/12 12h | Lembrete agendável |
+
+**04/12 · estáticos sem preço:** 12 peças com preço refeitas (Dia D 06/08/09, Lua Nova 05/06/07/11/16/17/18, Natal 04/09), trocadas no Drive e registradas no Alliance como entrega v2 nas três tarefas (para Vitor e Otávio).
