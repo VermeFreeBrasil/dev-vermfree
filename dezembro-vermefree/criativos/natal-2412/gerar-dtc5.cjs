@@ -46,7 +46,7 @@ const pecas = [
     <img src="${u('fotos/vf-pv2-adulto.png')}" style="position:absolute;left:320px;top:670px;width:440px">
     <div class="pill" style="top:1080px">🎁 Natal Relâmpago: <b>12% OFF + frete grátis</b> · só 24 e 25/12</div>
     ${foot('Avaliação real publicada no site (Judge.me). Resultados podem variar. ' + FINE, true)}` },
-  { slug: '09-beneficios-preco', bg: 'cream', html: `
+  { slug: '09-beneficios-oferta', bg: 'cream', html: `
     <p class="kk">Protocolo Adulto · 30 dias</p>
     <h1 class="dk" style="top:120px;font-size:78px">Barriga leve,<br><em>energia de volta.</em></h1>
     <div class="ben">
@@ -58,7 +58,7 @@ const pecas = [
     </div>
     <img src="${u('fotos/vf-pv2-adulto.png')}" style="position:absolute;right:30px;top:470px;width:470px">
     <div class="burst">−12%</div>
-    <div class="pricebox"><small>só 24 e 25/12</small><b>3x R$ 101,78</b><span>sem juros</span></div>
+    <div class="pricebox"><small>só 24 e 25/12</small><b>12% OFF</b><span>+ frete grátis</span></div>
     ${foot()}` },
   { slug: '10-notificacao-ultima-chance', bg: 'lock', html: `
     <p class="clk">23:12</p><p class="dt">sexta-feira, 25 de dezembro</p>

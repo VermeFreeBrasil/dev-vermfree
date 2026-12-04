@@ -47,23 +47,23 @@ const pecas = [
     <p class="sub w" style="top:960px;font-size:36px">Barriga inchada, cansaço, vontade de doce, coceira à noite.</p>
     <div class="pill g" style="top:1070px">Lua Nova · 10% OFF em tudo</div>
     <p class="fine w">${FINE + SINAIS}</p>` },
-  { slug: '05-7-plantas-preco', html: `${bg(4)}
+  { slug: '05-7-plantas-oferta', html: `${bg(4)}
     <h1 class="cap g" style="top:50px;font-size:96px">7 plantas.<br>Nada escondido.</h1>
     <p class="sub dk" style="top:270px;font-size:32px">Protocolo natural de 30 dias, com apoio ao fígado.</p>
     <img src="${u('fotos/vf-pv2-adulto.png')}" style="position:absolute;width:470px;left:305px;top:590px;filter:drop-shadow(0 18px 24px #0004)">
-    <div class="pricetag" style="top:1130px;left:300px;right:300px;padding:12px 20px"><b style="font-size:54px">3x R$ 104,10</b><small>Adulto · com 10% OFF até 21/12</small></div>` },
+    <div class="pricetag" style="top:1130px;left:300px;right:300px;padding:12px 20px"><b style="font-size:54px">10% OFF</b><small>em tudo · até 21/12</small></div>` },
   { slug: '06-kids-noite', html: `${bg(5)}<div class="shadetop"></div>
     <h1 class="big w" style="top:70px;font-size:96px;line-height:1.02">SONO AGITADO.<br>COCEIRA À NOITE.<br><span class="y">RANGER DE DENTES?</span></h1>
     <p class="sub w" style="top:410px;font-size:36px">Vermes e parasitas não escolhem idade.</p>
     <img src="${u('fotos/vf-pv2-kids-2a4.png')}" style="position:absolute;width:380px;left:660px;top:640px;filter:drop-shadow(0 18px 24px #0008)">
-    <div class="pricetag" style="top:1000px;left:60px"><small>VermeFree Kids, sem açúcar</small><b>3x R$ 81,00</b><small>a partir de, com 10% OFF</small></div>
+    <div class="pricetag" style="top:1000px;left:60px"><small>VermeFree Kids, sem açúcar</small><b>10% OFF</b><small>até 21/12</small></div>
     <p class="fine w">${FINE + SINAIS}</p>` },
   { slug: '07-frete-caixa', html: `${bg(6)}
     <p class="kick g" style="top:70px"><s></s>Semana da Lua Nova<s></s></p>
     <h1 class="big g" style="top:120px;font-size:130px;line-height:.95">FRETE GRÁTIS</h1>
     <p class="script r" style="top:255px;font-size:96px">acima de R$ 299</p>
     <img src="${u('fotos/vf-pv2-kit-familia.png')}" style="position:absolute;width:560px;left:260px;top:560px;filter:drop-shadow(0 18px 24px #0004)">
-    <div class="pill g" style="top:1150px;font-size:32px">Kit Família 3x R$ 345,00 · já leva frete grátis e o manual</div>` },
+    <div class="pill g" style="top:1150px;font-size:32px">Kit Família já leva frete grátis e o manual</div>` },
   { slug: '08-manual-brinde', html: `${bg(7)}
     <p class="kick g" style="top:70px"><s></s>Brinde da Lua Nova<s></s></p>
     <h1 class="big g" style="top:115px;font-size:86px;line-height:1">ACIMA DE R$ 500,<br>O MANUAL VAI JUNTO.</h1>
@@ -86,7 +86,7 @@ const pecas = [
     <h1 class="big g" style="top:80px;font-size:108px;line-height:1">APOIO AO FÍGADO</h1>
     <p class="script r" style="top:220px;font-size:100px">com silimarina.</p>
     <p class="sub dk" style="top:370px;font-size:34px">Além das 7 plantas, o protocolo cuida do fígado nos 30 dias.</p>
-    <div class="pill g" style="top:1060px">Adulto 3x R$ 104,10 com 10% OFF</div>
+    <div class="pill g" style="top:1060px">10% OFF em tudo até 21/12</div>
     ${foot2('Semana da Lua Nova · 15 a 21/12', 1)}` },
   { slug: '12-app-doses', html: `${bg(11)}
     <h1 class="big w" style="top:60px;font-size:104px;line-height:1">O APP AVISA<br><span class="lg">CADA DOSE.</span></h1>
@@ -117,19 +117,19 @@ const pecas = [
     <img src="${u('fotos/vf-pv2-adulto.png')}" style="position:absolute;width:480px;left:590px;top:470px;filter:drop-shadow(0 18px 24px #0004)">
     <div class="pill g" style="top:1000px;font-size:34px">Cuide de dentro com 10% OFF até 21/12</div>
     ${card(FINE + SINAIS)}` },
-  { slug: '16-adulto-preco', html: `<div class="dark"></div>
+  { slug: '16-adulto-oferta', html: `<div class="dark"></div>
     <p class="kick lg" style="top:70px"><s></s>Protocolo Adulto · 30 dias<s></s></p>
     <h1 class="big w" style="top:120px;font-size:120px;line-height:1">CUIDE DE DENTRO</h1>
     <p class="script rr2" style="top:250px;font-size:110px">com 10% OFF.</p>
     <img src="${u('fotos/vf-pv2-adulto.png')}" style="position:absolute;width:640px;left:220px;top:400px;filter:drop-shadow(0 0 60px #2c8a3c88)">
-    <div class="pricetag" style="top:1000px;left:300px;right:300px"><b>3x R$ 104,10</b><small>sem juros · até 21/12</small></div>
+    <div class="pricetag" style="top:1000px;left:300px;right:300px"><b>10% OFF</b><small>em tudo · até 21/12</small></div>
     ${foot2('Frete grátis acima de R$ 299')}` },
   { slug: '17-familia', html: `<div class="fullg"></div>
     <img src="${u('fotos/logo.png')}" class="logo-c">
     <h1 class="big w" style="top:120px;font-size:92px;line-height:1">UM PROTOCOLO PARA<br><span class="y">CADA UM DA CASA.</span></h1>
     <p class="sub w" style="top:340px;font-size:34px">Adulto e Kids, 30 dias, com o app avisando cada dose.</p>
     <img src="${u('fotos/vf-pv2-kit-familia.png')}" style="position:absolute;width:640px;left:220px;top:400px">
-    <div class="duo" style="top:1000px"><p><small>Kit Família</small><b>3x R$ 345,00</b></p><p><small>Kids a partir de</small><b>3x R$ 81,00</b></p></div>
+    <div class="duo" style="top:1000px"><p><small>Kit Família</small><b>Frete grátis</b></p><p><small>e de brinde</small><b>Manual PDF</b></p></div>
     ${band()}` },
   { slug: '18-kids-idades', html: `<div class="soft"></div>
     <p class="kick g" style="top:70px"><s></s>VermeFree Kids<s></s></p>
@@ -137,7 +137,7 @@ const pecas = [
     <p class="sub dk" style="top:370px;font-size:36px">Sem açúcar. Do jeito que criança aceita.</p>
     <img src="${u('fotos/vf-pv2-kids-2a4.png')}" style="position:absolute;width:470px;left:60px;top:450px">
     <img src="${u('fotos/vf-pv2-kids-5a9.png')}" style="position:absolute;width:470px;left:550px;top:450px">
-    <div class="duo" style="top:960px"><p><small>Kids 2 a 4 anos</small><b>3x R$ 81,00</b></p><p><small>Kids 5 a 9 anos</small><b>3x R$ 116,70</b></p></div>
+    <div class="duo" style="top:960px"><p><small>Kids 2 a 4 anos</small><b>10% OFF</b></p><p><small>Kids 5 a 9 anos</small><b>10% OFF</b></p></div>
     ${band()}` },
   { slug: '19-lua-nova-comecou', html: `<div class="night"></div><div class="moon"></div>
     <p class="kick lg" style="top:430px"><s></s>15 a 21 de dezembro<s></s></p>

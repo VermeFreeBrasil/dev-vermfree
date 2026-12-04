@@ -28,6 +28,7 @@
 
 | Data | Quem | Decisão |
 |---|---|---|
+| 04/12 | Pedro | **Nenhum anúncio com preço de produto, nem os de campanha** (substitui a decisão de 02/12 que mantinha preço nas campanhas). Foco: dor, benefício, urgência, condição da campanha (% OFF, frete grátis, brinde, limiares de frete/brinde). 12 peças refeitas: Dia D 06/08/09, Lua Nova 05/06/07/11/16/17/18, Natal 04/09 |
 | 03/12 | Pedro | Parcelas: 3x sem juros em todo o site · teste A/B 50/50, só no tema do perpétuo · página da live em stand-by |
 | 02/12 | Pedro | Estáticos de campanha no estilo das 5 referências que ele mandou (intestino 3D, barriga apertada, comparativo sem/com, parasitas, órgão de plantas); Dia D 10, Lua Nova 20 e Natal 01–05 refeitos e entregues; antigos 01–05 do Natal fora do Drive |
 | 02/12 | Vitor | Sazonais sem vídeo em todas as marcas: vídeos arquivados, quantidade virou estáticos |

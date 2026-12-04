@@ -40,7 +40,7 @@ const pecas = [
     <h1 class="big w" style="top:70px;font-size:100px;line-height:1">CUIDE DA CASA TODA<br><span class="rr2">NESTE NATAL.</span></h1>
     <p class="sub w" style="top:300px;font-size:36px">Vermes e parasitas não escolhem idade.</p>
     <img src="${u('fotos/vf-pv2-kit-familia.png')}" style="position:absolute;width:470px;left:305px;top:500px;filter:drop-shadow(0 18px 30px #000a)">
-    <div class="duo" style="top:1090px"><p><small>Kit Família</small><b>3x R$ 337,33</b></p><p><small>Kids a partir de</small><b>3x R$ 79,20</b></p></div>
+    <div class="duo" style="top:1090px"><p><small>Kit Família</small><b>12% OFF</b></p><p><small>Frete grátis</small><b>sem mínimo</b></p></div>
     ${fine()}` },
   { slug: '05-ultima-chance', html: `${bg(5)}
     <div class="urg">⏰ ÚLTIMA CHANCE · SEXTA 25/12</div>

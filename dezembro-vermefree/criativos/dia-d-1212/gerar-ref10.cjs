@@ -55,7 +55,7 @@ const pecas = [
     <h1 class="big g" style="top:90px;left:400px;right:50px;text-align:right;font-size:96px;line-height:1">VERMES E<br>PARASITAS<br><span class="r">NÃO ESCOLHEM<br>IDADE.</span></h1>
     <img src="${u('fotos/vf-pv2-kids-5a9.png')}" style="position:absolute;width:420px;left:610px;top:520px">
     <p class="sub dk" style="top:945px;left:560px;right:40px;text-align:right;font-size:32px">VermeFree Kids: sem açúcar,<br>dose por idade.</p>
-    <div class="pricetag" style="top:1050px;right:50px"><small>Kids a partir de</small><b>3x R$ 79,20</b><small>com 12% OFF no Dia D</small></div>
+    <div class="pricetag" style="top:1050px;right:50px"><small>VermeFree Kids</small><b>12% OFF</b><small>só no Dia D · 12 e 13/12</small></div>
     <div class="foot2 dk"><span>vermefree.com.br</span><span>Frete grátis sem mínimo · 12 e 13/12</span></div>` },
   { slug: '07-brinde-oleo', html: `<div class="soft"></div>
     <p class="kick g" style="top:70px"><s></s>Brinde do Dia D<s></s></p>
@@ -64,11 +64,11 @@ const pecas = [
     <div class="photo" style="top:500px"><img src="${u('fotos/oleo-1.png')}"><span>🎁 Grátis</span></div>
     <div class="pill g" style="top:1030px">+ 12% OFF em tudo e frete grátis</div>
     ${card()}` },
-  { slug: '08-barriga-leve-preco', html: `${bg(4)}<div class="whitefade"></div>
+  { slug: '08-barriga-leve-oferta', html: `${bg(4)}<div class="whitefade"></div>
     <h1 class="big g" style="top:80px;font-size:120px;line-height:1">BARRIGA LEVE,</h1>
     <p class="script g" style="top:210px;font-size:110px">energia de volta.</p>
     <img src="${u('fotos/vf-pv2-adulto.png')}" style="position:absolute;width:560px;left:-20px;top:690px">
-    <div class="pricetag big2" style="top:820px;right:50px"><small>Protocolo Adulto · 30 dias</small><b>3x R$ 101,78</b><small>sem juros, com 12% OFF</small></div>
+    <div class="pricetag big2" style="top:820px;right:50px"><small>Protocolo Adulto · 30 dias</small><b>12% OFF</b><small>+ frete grátis no Dia D</small></div>
     <div class="burst" style="top:640px;right:60px">−12%</div>
     <div class="foot2 dk"><span>vermefree.com.br</span><span>Dia D · 12 e 13/12 · frete grátis</span></div>` },
   { slug: '09-familia', html: `<div class="fullg"></div>
@@ -76,7 +76,7 @@ const pecas = [
     <h1 class="big w" style="top:120px;font-size:92px;line-height:1">UM PROTOCOLO PARA<br><span class="y">CADA UM DA CASA.</span></h1>
     <p class="sub w" style="top:340px;font-size:34px">Adulto e Kids, 30 dias, com o app avisando cada dose.</p>
     <img src="${u('fotos/vf-pv2-kit-familia.png')}" style="position:absolute;width:640px;left:220px;top:400px">
-    <div class="duo" style="top:1000px"><p><small>Kit Família</small><b>3x R$ 337,33</b></p><p><small>Kids a partir de</small><b>3x R$ 79,20</b></p></div>
+    <div class="duo" style="top:1000px"><p><small>Kit Família</small><b>12% OFF</b></p><p><small>Frete grátis</small><b>sem mínimo</b></p></div>
     <div class="band">DIA D · 12 e 13/12 · <b>12% OFF em tudo + frete grátis</b></div>` },
   { slug: '10-ultima-chance', html: `${bg(8)}
     <div class="urg">⏰ ÚLTIMA CHANCE · DOMINGO 13/12</div>
