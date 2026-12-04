@@ -1,6 +1,6 @@
 // Perpétuo VermeFree · semana 1 · 15 estáticos (conceito "Por dentro", ajustes do Pedro 30/11:
 // crianças sim, antes e depois sim, plantas do protocolo no lugar de alimentos genéricos, linha pet).
-// Cena do Higgsfield SEM produto; produto = PNG real do site por cima. Copy só do que o site diz. Preço só 3x igual ao site.
+// Cena do Higgsfield SEM produto; produto = PNG real do site por cima. Copy só do que o site diz. Sem preço (regra de 04/12).
 // Uso: NODE_PATH=$(npm root -g) node gerar15.cjs [4x5|9x16]
 const { chromium } = require('playwright');
 const path = require('path'), fs = require('fs');
@@ -10,7 +10,8 @@ const OUT = path.join(B, 'final-' + FMT); fs.mkdirSync(OUT, { recursive: true })
 const u = p => 'file://' + path.join(B, p);
 const C = { deep: '#153C2C', green: '#5EBC43', lime: '#C0DE96', ink: '#1D2A22', red: '#E4572E' };
 const P = { adulto: 'fotos/vf-pv2-adulto.png', k59: 'fotos/vf-pv2-kids-5a9.png', k24: 'fotos/vf-pv2-kids-2a4.png', fam: 'fotos/vf-pv2-kit-familia.png' };
-const PR = { adulto: '3x R$ 115,67 sem juros', k59: '3x R$ 129,67 sem juros', k24: '3x R$ 90,00 sem juros' };
+// 04/12 (Pedro): nenhum anúncio com preço. No lugar do preço, uma linha de benefício do site.
+const PR = { adulto: 'Protocolo de 30 dias, em 2 fases', k59: 'Dose por idade, a partir de 2 anos', k24: 'Dose por idade, a partir de 2 anos' };
 const DISC = 'Esses sinais podem ter várias causas. Na dúvida, procure um profissional de saúde.';
 const top = T ? 230 : 0; // área segura extra no 9:16
 
@@ -124,7 +125,7 @@ ${p.light ? `h1{left:110px;right:110px;background:#F7F3EAf2;border-radius:26px;p
 const prodCss = p => {
   const w = p.pw, b = top + 80;
   return { bl: `width:${w}px;left:30px;bottom:${b}px`, br: `width:${w}px;right:20px;bottom:${b}px`,
-    bc: `width:${w}px;left:50%;transform:translateX(-50%);bottom:${top + (p.ctaC ? (p.price ? 200 : 140) : 90)}px`,
+    bc: `width:${w}px;left:50%;transform:translateX(-50%);bottom:${top + (p.ctaC ? (p.note ? 200 : 140) : 90)}px`,
     cc: `width:${w}px;left:50%;transform:translateX(-50%);top:${top + 330}px` }[p.pos];
 };
 
@@ -146,7 +147,7 @@ const html = p => {
   if (p.stats) s += `<div class="stats"${p.stTop ? ` style="top:${top + p.stTop}px"` : ''}>${p.stats.map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>`;
   if (p.leg) s += `<p class="leg">${p.leg}</p>`;
   s += `<img class="prod" style="${prodCss(p)}" src="${u(P[p.prod])}">`;
-  const priceH = p.price ? `<p class="price">${PR[p.price]}${p.note ? `<small>${p.note}</small>` : ''}</p>` : '';
+  const priceH = p.note ? `<p class="price">${p.note.replace(' · ', '<small>')}</small></p>` : '';
   if (p.ctaC) s += `<div class="ctac">${priceH}<span class="pill">${p.cta} →</span></div>`;
   else s += `<div class="box" style="${p.box === 'l' ? 'left:60px' : 'right:60px;text-align:right'}${p.boxb ? ';bottom:' + (top + p.boxb) + 'px' : ''}">${p.b ? `<p class="b">${p.b}</p>` : ''}${priceH}<span class="pill">${p.cta} →</span></div>`;
   if (p.disc) s += `<p class="disc">${DISC}</p>`;

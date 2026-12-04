@@ -6,7 +6,7 @@ Tarefa: mcp-1795718189694-3-e054a (rotina, toda sexta). Sem oferta de campanha: 
 Referências do Pedro (Pinterest): intestino com parasitas, criança, alimentos, gráficos. Feito do nosso jeito: verde da marca (#153C2C, #5EBC43, #C0DE96), título Caprasimo (fonte do site), produto REAL (PNG do site por cima da cena; cena gerada no Higgsfield sem produto, para não "bugar" rótulo).
 - 30/11 (Pedro): crianças podem aparecer; antes e depois liberado (alerta dado: risco de reprovação no Meta); alimentos = as plantas do protocolo (site, "O que tem dentro"); linha pet.
 - Sinais = os da seção "Toque nos sinais" do site; rodapé: "Esses sinais podem ter várias causas. Na dúvida, procure um profissional de saúde."
-- Preço só em 3x, igual ao site: Adulto 3x R$ 115,67 · Kids 5–9 3x R$ 129,67 · Kids 2–4 3x R$ 90,00 · Kit Família sem preço.
+- 04/12 (Pedro): sem preço em nenhum anúncio. As 15 foram refeitas tirando a linha de preço (ficou só a idade nas peças Kids 04 e 06). Mesmos nomes de arquivo.
 
 
 ## 15 peças (gerar15.cjs → final-4x5/, fora do git; prova15-4x5.jpg)
