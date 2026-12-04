@@ -93,3 +93,4 @@ Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no 
 | 48 | Dia D: reverter ao perpétuo | c5c6b | 14/12 12h | Lembrete agendável |
 
 **04/12 · estáticos sem preço:** 12 peças com preço refeitas (Dia D 06/08/09, Lua Nova 05/06/07/11/16/17/18, Natal 04/09), trocadas no Drive e registradas no Alliance como entrega v2 nas três tarefas (para Vitor e Otávio).
+Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrado (del-1796421457518-fea46cc0).
