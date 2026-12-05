@@ -65,7 +65,7 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 | # | Tarefa | Id | Prazo | Observação |
 |---|---|---|---|---|
 | 31 | Otimizações · tráfego: editar os vídeos do remarketing | mcp-1796232287061-24-9973d | 09/12 | Depende do roteiro (Otávio, 04/12) e da gravação (Mafe, 07/12) |
-| 32 | Operação: montar a biblioteca de criativos de concorrentes para as UGCs fixas | mcp-1796086446382-51246f54 | 11/12 | Pede acesso à Biblioteca de Anúncios: o Facebook está bloqueado neste ambiente |
+| 32 | Operação: montar a biblioteca de criativos de concorrentes para as UGCs fixas | mcp-1796086446382-51246f54 | 11/12 | ✅ marcada feita no Alliance por outra pessoa (vista 06/12) · antes: Pede acesso à Biblioteca de Anúncios: o Facebook está bloqueado neste ambiente |
 | 33 | Otimizações · tráfego: editar os vídeos das creators para anúncio | mcp-1796232621951-21-fdf28 | 18/12 | Depende dos vídeos recebidos pela Fátima (16/12) |
 
 Arquivadas em 02/12 (sazonais sem vídeo): Dia D gravar/editar 10 vídeos · Lua Nova gravar/editar 20 vídeos · Natal gravar/editar 10 vídeos.
