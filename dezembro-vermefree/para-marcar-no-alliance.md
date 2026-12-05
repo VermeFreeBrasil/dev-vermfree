@@ -5,7 +5,7 @@ Ao marcar, mover a linha para "Já marcadas".
 
 ## Pendentes de marcar
 
-(nada pendente em 03/12)
+(nada pendente em 05/12)
 
 ## Quase lá (aprovada, falta um passo de fora)
 
@@ -18,6 +18,7 @@ Ao marcar, mover a linha para "Já marcadas".
 
 | Marcada em | Tarefa |
 |---|---|
+| 04/12 | Entregas v2 sem preço: Dia D (f1de2), Lua Nova (4b948), Natal (66fcd), Perpétuo semana 1 (e054a) · df4a3 página de captura marcada pelo Gabriel |
 | 02/12 noite | Dia D refazer 10 estáticos (f1de2, del-1796241660813) · Lua Nova refazer 20 (4b948, del-1796242574810) · Natal 01–05 novos (66fcd, del-1796243606349 + comentário) — concluídas via entrega |
 | 02/12 | Dia D: estáticos (02094) · oferta (a09bd) · brindes (c29d6) · tema (eaff9, marcado pelo Pedro) |
 | 02/12 | Lua Nova: estáticos (43e80, entrega del-1796237862654) · oferta (74f76) · tema (7b4b2) · brindes (925b4) |

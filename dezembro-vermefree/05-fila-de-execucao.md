@@ -76,10 +76,10 @@ Arquivadas em 02/12 (sazonais sem vídeo): Dia D gravar/editar 10 vídeos · Lua
 Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no total nas 3 marcas; 79 da VermeFree). Só VermeFree entra aqui.
 | # | Tarefa | Id | Prazo | Dá para adiantar agora? |
 |---|---|---|---|---|
-| 34 | Webinário Dr. William: página de captura (nome, e-mail, WhatsApp → grupo) | df4a3 | **sex 04/12 10h** | ⏸️ 03/12: página pronta em `novembro-pedro/vip-site/live/` (estilo Nova Saúde, verde escuro), prévia Vercel enviada; **stand-by por decisão do Pedro**. Falta: link do grupo (Sarah), tema final (Gabriel), CRM (Sarah), publicar em vip.vermefree.com.br/live |
+| 34 | Webinário Dr. William: página de captura (nome, e-mail, WhatsApp → grupo) | df4a3 | **sex 04/12 10h** | ✅ feita pelo Gabriel (feito no Alliance) · antes: ⏸️ 03/12: página pronta em `novembro-pedro/vip-site/live/` (estilo Nova Saúde, verde escuro), prévia Vercel enviada; **stand-by por decisão do Pedro**. Falta: link do grupo (Sarah), tema final (Gabriel), CRM (Sarah), publicar em vip.vermefree.com.br/live |
 | 35 | Site: corrigir informações que se contradizem | f643d | **sex 04/12 12h** | 🟡 03/12: 3x sem juros aplicado no ★ PADRÃO (commit eab63337, aguardando publicação do Pedro); boleto/selo/contador ok; falta decisão do desconto de kit (P4) |
 | 36 | Site: preparar o teste A/B da loja (levar o código do tema da Revita) | 953c2 | sex 04/12 12h | Em parte: pede o código da Revita (não mexo na Revita); revisar pixels duplicados dá |
-| 37 | Webinário: 10 estáticos de captação (1:1 e 9:16, sem preço, foto do Dr. William) | 0a321 | sex 04/12 14h | Layout sim; copy depende dos ganchos do Otávio (hoje) e da foto do Dr. William |
+| 37 | Webinário: 10 estáticos de captação (1:1 e 9:16, sem preço, foto do Dr. William) | 0a321 | ⚠️ sex 04/12 14h | Pedro 04/12: fazemos sem os ganchos, a partir da LP que ele vai mandar · fotos já temos |
 | 38 | Webinário: editar as variações dos vídeos | 814d4 | sex 04/12 16h | Não: material bruto chega quinta à noite |
 | 39 | Site: informações de compra do Protocolo | 8083c | sex 04/12 18h | 🟡 faixa normal 2,8–8,0%/sem (~4,5%); bloco mockado; A/B 50/50 próprio da VermeFree, só no perpétuo |
 | 40 | Site: informações de compra Kids 2–4 e 5–9 | d8b18 / 4b0d8 | 07/12 | Sim (mesmo bloco) |
@@ -91,6 +91,8 @@ Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no 
 | 46 | Novo Protocolo VermeFree: site (nome, banner, PDP) + estáticos | 23526 / b27ee | 14/12 | Layout e troca de nome sim; lista da fórmula vem do Vitor até 11/12 |
 | 47 | Webinário semanal: página de inscrição, oferta, edição da gravação e criativos | ae18e / 356e4 / dc6ff / 1a571 | 14–15/12 | Depois da live |
 | 48 | Dia D: reverter ao perpétuo | c5c6b | 14/12 12h | Lembrete agendável |
+| 49 | A/B: conferir o teste da vez e subir o próximo (rotina, toda segunda) + mãe Rotina Site | 9ddf3 / 5a455 | seg 07/12 18h | Novas (vistas 05/12). Teste nunca roda em campanha: 1º teste só depois do Natal/entre campanhas |
+| 50 | Info de compra perto do preço (bloco "Antes de comprar", adulto) | f1a77 | seg 07/12 18h | Nova (vista 05/12). Mesmo bloco do #39; o prazo é a versão pronta, a entrada no ar é na rotina de segunda |
 
 **04/12 · estáticos sem preço:** 12 peças com preço refeitas (Dia D 06/08/09, Lua Nova 05/06/07/11/16/17/18, Natal 04/09), trocadas no Drive e registradas no Alliance como entrega v2 nas três tarefas (para Vitor e Otávio).
 Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrado (del-1796421457518-fea46cc0).
