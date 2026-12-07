@@ -5,7 +5,9 @@ Ao marcar, mover a linha para "Já marcadas".
 
 ## Pendentes de marcar
 
-(nada pendente em 05/12)
+| Tarefa | Comentário sugerido |
+|---|---|
+| f643d Corrigir informações que se contradizem | (Pedro) 3x sem juros publicado em todo o site em 07/12 (cabeçalho, carrinho, seletores, vitrines, página Kids). Desconto de kit aguarda decisão do Vitor. |
 
 ## Quase lá (aprovada, falta um passo de fora)
 

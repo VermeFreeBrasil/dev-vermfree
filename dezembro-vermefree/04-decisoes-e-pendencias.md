@@ -22,7 +22,7 @@
 | P15 | Pedro (03/12: 50/50) | **Teste A/B da loja (sex 04/12 12h):** a tarefa manda levar o código do tema da Revita. Não mexo na Revita: alguém precisa mandar o código (ou o Pedro decide montar do zero) | Sem isso o teste 1 não sobe dividido | 04/12 manhã |
 | P16 | Pedro | **Foto do Dr. William** (página de captura e 10 estáticos de captação) e os ganchos do Otávio (prometidos para 02/12) | Página às 10h e estáticos às 14h de sex 04/12 | 03/12 |
 | P17 | Vitor | **Sorteio da Verme Friday não feito** (vencia 02/12 18h): autorização, ou remarcar | Promessa pública na campanha | 03/12 |
-| P19 | Pedro | **Ok para publicar o tema ★ PADRÃO** com "3x sem juros" (commit eab63337) | f643d venceu 04/12 12h | 04/12 |
+| ~~P19~~ | Pedro | ✅ resolvida 06/12 (publicado 07/12) · **Ok para publicar o tema ★ PADRÃO** com "3x sem juros" (commit eab63337) | f643d venceu 04/12 12h | 04/12 |
 | P20 | Pedro | **LP da live** para os 10 estáticos de captação · confirmar data da live (ficha: qui 10/12 20h30) | 0a321 venceu 04/12 14h | 04/12 |
 | P18 | Pedro | **Biblioteca de concorrentes (11/12):** fazer só a parte VermeFree com metadados da Biblioteca de Anúncios (sem gancho dos vídeos), ou esperar prints/acesso ao Facebook? | Prazo 11/12 e regra só VermeFree | 07/12 |
 
@@ -30,6 +30,7 @@
 
 | Data | Quem | Decisão |
 |---|---|---|
+| 06/12 | Pedro | Publicar o ★ PADRÃO com 3x sem juros e começar o bloco "Antes de comprar" |
 | 04/12 | Pedro | Estáticos de captação da live: fazemos sem os ganchos do Otávio, a partir da LP. Perpétuo semana 1 também refeito sem preço |
 | 04/12 | Pedro | **Nenhum anúncio com preço de produto, nem os de campanha** (substitui a decisão de 02/12 que mantinha preço nas campanhas). Foco: dor, benefício, urgência, condição da campanha (% OFF, frete grátis, brinde, limiares de frete/brinde). 12 peças refeitas: Dia D 06/08/09, Lua Nova 05/06/07/11/16/17/18, Natal 04/09 |
 | 03/12 | Pedro | Parcelas: 3x sem juros em todo o site · teste A/B 50/50, só no tema do perpétuo · página da live em stand-by |
