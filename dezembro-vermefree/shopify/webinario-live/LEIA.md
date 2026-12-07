@@ -19,3 +19,10 @@ Ficha da oferta do webinário no Alliance (camp-1796243026445-1f349a80) ainda va
 
 ## Página da oferta (c9c3f) · a fazer
 Escondida, fora do menu, com kit, preço, bônus, botão, contagem até 11/12 23h59 e bloco curto do Dr. William.
+
+## Página da oferta · montada 07/12 (falta publicar o tema)
+- Template `templates/page.oferta-live.liquid` no ★ PADRÃO (commit Shopify 13a37748 + ajuste), `layout none`, noindex, mesmo visual da captura aula.vermefree.com.br (Gabriel): #0b3b2c, #c6f24e, Inter Tight 800 + Inter, retrato redondo com anel lima.
+- Foto do médico: Shopify Arquivos `live-oferta-medico-circ.jpg` (cópia de aula.vermefree.com.br/dr-circ.jpg). A captura não diz o nome do médico; a oferta segue igual ("o médico da aula").
+- Página Shopify `oferta-aula-segundo-cerebro` (Page/169035038939), **não publicada**. Prévia: qualquer página publicada com `?view=oferta-live`.
+- Cards: Adulto, Kids 2–4, Kids 5–9, Kit Família, preço −10% calculado do preço atual, 3x sem juros, botão `/cart/VARIANTE:1?discount=LIVEDRW` (vai direto ao checkout com o cupom). Contagem até 11/12 23h59; depois os botões somem e aparece "a oferta da aula terminou".
+- Prévias: `prev-desktop.jpg`, `prev-celular.jpg`.
