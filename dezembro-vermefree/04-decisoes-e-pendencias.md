@@ -32,6 +32,7 @@
 | Data | Quem | Decisão |
 |---|---|---|
 | 07/12 | Pedro | Publicado ★ PADRÃO com bloco Antes de comprar (desligado) e centavo da parcela unificado. **A/B do bloco liga depois do Natal** (27/12) |
+| 07/12 | Pedro | LIVEDRW: 10% em todos os produtos, 10/12 21h a **sex 11/12 23h59**; óleo para os 20 primeiros pelo método do Dia D (ok antecipado das rodadas). Estáticos de captação (0a321) marcados feitos por decisão dele |
 | 07/12 | Pedro | Webinário: só a página da oferta (c9c3f) e a oferta + cupom (6f81f) são dele por enquanto; estáticos de captação e variações de vídeo saem da fila |
 | 06/12 | Pedro | Publicar o ★ PADRÃO com 3x sem juros e começar o bloco "Antes de comprar" |
 | 04/12 | Pedro | Estáticos de captação da live: fazemos sem os ganchos do Otávio, a partir da LP. Perpétuo semana 1 também refeito sem preço |
