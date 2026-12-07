@@ -20,9 +20,11 @@ Ficha da oferta do webinário no Alliance (camp-1796243026445-1f349a80) ainda va
 ## Página da oferta (c9c3f) · a fazer
 Escondida, fora do menu, com kit, preço, bônus, botão, contagem até 11/12 23h59 e bloco curto do Dr. William.
 
-## Página da oferta · montada 07/12 (falta publicar o tema)
-- Template `templates/page.oferta-live.liquid` no ★ PADRÃO (commit Shopify 13a37748 + ajuste), `layout none`, noindex, mesmo visual da captura aula.vermefree.com.br (Gabriel): #0b3b2c, #c6f24e, Inter Tight 800 + Inter, retrato redondo com anel lima.
-- Foto do médico: Shopify Arquivos `live-oferta-medico-circ.jpg` (cópia de aula.vermefree.com.br/dr-circ.jpg). A captura não diz o nome do médico; a oferta segue igual ("o médico da aula").
-- Página Shopify `oferta-aula-segundo-cerebro` (Page/169035038939), **não publicada**. Prévia: qualquer página publicada com `?view=oferta-live`.
-- Cards: Adulto, Kids 2–4, Kids 5–9, Kit Família, preço −10% calculado do preço atual, 3x sem juros, botão `/cart/VARIANTE:1?discount=LIVEDRW` (vai direto ao checkout com o cupom). Contagem até 11/12 23h59; depois os botões somem e aparece "a oferta da aula terminou".
-- Prévias: `prev-desktop.jpg`, `prev-celular.jpg`.
+## Página da oferta · NO AR em https://vip.vermefree.com.br/oferta (07/12, Pedro escolheu a vip)
+- Fonte: `novembro-pedro/vip-site/oferta/index.html`, gerada por `oferta/gerar.py` (preços e variantes fixos: Adulto 347 → 312,30 · Kids 2–4 270 → 243,00 · Kids 5–9 389 → 350,10 · Kit Família 1.150 → 1.035,00; se o preço mudar na loja, gerar de novo e publicar).
+- Vercel, projeto vip-vermefree, produção dpl_G3CUjDgzh1aDmetFB4ds1bwLkSK8 (manteve index.html e api/lead.js iguais aos de outubro, por sha; a página /live em stand-by NÃO foi publicada).
+- Mesmo visual da captura aula.vermefree.com.br (Gabriel), mesmo pixel da Meta (2239781696850189): PageView e InitiateCheckout no botão; UTMs da URL passam para o checkout.
+- Antes de qui 10/12 21h mostra só "A oferta abre durante a aula" (a ficha proíbe preço antes do pitch). Prévia completa: `?previa=1`. Depois de 11/12 23h59: "A oferta da aula terminou".
+- Botões: `https://vermefree.com.br/cart/VARIANTE:1?discount=LIVEDRW` (checkout com o cupom).
+- A versão montada antes na Shopify (página e template) foi apagada.
+- Prévias: `prev-desktop.jpg`, `prev-celular.jpg` (da versão Shopify, mesmo layout).

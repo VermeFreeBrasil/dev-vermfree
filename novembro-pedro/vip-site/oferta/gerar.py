@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+# Gera novembro-pedro/vip-site/oferta/index.html (página da oferta da aula ao vivo, vip.vermefree.com.br/oferta)
+import sys
+OUT = sys.argv[1]
+P = [
+ ("Protocolo Adulto", "A partir de 10 anos · 30 dias, em 2 fases", 34700, "48772143415515",
+  "https://cdn.shopify.com/s/files/1/0827/3267/9387/files/vf-adulto-v4-02-o-que-vem.jpg?v=1792956252&width=600", False),
+ ("VermeFree Kids 2 a 4 anos", "Crianças de 2 a 4 anos · dose pela idade, 30 dias", 27000, "48772145250523",
+  "https://cdn.shopify.com/s/files/1/0827/3267/9387/files/vf-kids-v4-01-sono.jpg?v=1792960020&width=600", False),
+ ("VermeFree Kids 5 a 9 anos", "Crianças de 5 a 9 anos · dose pela idade, 30 dias", 38900, "48772147085531",
+  "https://cdn.shopify.com/s/files/1/0827/3267/9387/files/vf-kids-v4-01-sono.jpg?v=1792960020&width=600", False),
+ ("Kit Família", "2 adultos + 2 crianças, no mesmo ciclo", 115000, "48772149739739",
+  "https://cdn.shopify.com/s/files/1/0827/3267/9387/files/produto-card-4-kit-familia-crop.png?v=1778699873&width=600", True),
+]
+def brl(c):
+    s = f"{c/100:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    return "R$ " + s
+cards = ""
+for n, w, cents, vid, img, top in P:
+    por = cents * 90 // 100
+    parc = (por + 1) // 3
+    cards += f'''      <div class="card{' top' if top else ''}">
+        <span class="tag">10% OFF</span>{'<span class="tag alt">Casa toda</span>' if top else ''}
+        <img src="{img}" alt="{n}" width="300" height="300" loading="lazy">
+        <h3>{n}</h3>
+        <p class="who">{w}</p>
+        <s>de {brl(cents)}</s>
+        <div class="por">{brl(por)}</div>
+        <div class="parc">ou 3x de {brl(parc)} sem juros</div>
+        <a class="btn buy" href="https://vermefree.com.br/cart/{vid}:1?discount=LIVEDRW">QUERO ESTE</a>
+      </div>
+'''
+
+HTML = r'''<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Oferta exclusiva da aula · VermeFree</title>
+<meta name="description" content="Oferta exclusiva para quem assistiu à aula ao vivo sobre saúde intestinal.">
+<!--
+  07/12 (Pedro, tarefa c9c3f): página da oferta exclusiva da aula ao vivo (Webinário Dr. William), em vip.vermefree.com.br/oferta.
+  Mesmo visual da página de captura aula.vermefree.com.br (Gabriel): #0b3b2c, #c6f24e, Inter Tight 800 + Inter, retrato redondo com anel lima.
+  Oferta: cupom LIVEDRW, 10% em tudo, de qui 10/12 21h a sex 11/12 23h59 (America/Sao_Paulo).
+  Antes das 21h de 10/12 a página mostra só "a oferta abre durante a aula" (a ficha proíbe preço antes do pitch).
+  Prévia antes da hora: ?previa=1 . Depois de 11/12 23h59: "a oferta da aula terminou".
+  Botões: https://vermefree.com.br/cart/VARIANTE:1?discount=LIVEDRW (checkout com o cupom aplicado).
+  Preços fixos aqui (Adulto 347, Kids 2-4 270, Kids 5-9 389, Kit Família 1.150); se mudar na loja, gerar de novo.
+-->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2239781696850189');fbq('track','PageView');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0b3b2c;--lime:#c6f24e;--green:#2c8a5c;--paper:#f6f8f2;--card:#fff;--ink:#14201a;--mute:#4b5a51;--line:#dde4dc;--soft:#eaf3e3}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+a{color:var(--green)}
+.band{padding-block:clamp(36px,6vw,84px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1160px;margin:0 auto}
+.btn{display:inline-block;border:0;border-radius:12px;padding:16px 28px;background:var(--lime);color:#0b2a1f;font:800 17px/1.2 "Inter Tight",sans-serif;letter-spacing:.01em;cursor:pointer;text-align:center;text-decoration:none;min-height:52px}
+.btn:hover{filter:brightness(1.05)}
+.btn:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.btn.dark{background:var(--deep);color:#f2f7ee}
+.hero{background:var(--deep);color:#f2f7ee;padding-top:calc(env(safe-area-inset-top,0px) + clamp(32px,5vw,80px))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:center}
+.date{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;background:rgba(198,242,78,.14);color:var(--lime);border:1px solid rgba(198,242,78,.35);padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.date b{white-space:nowrap}
+.hero h1{font-size:clamp(30px,4.3vw,54px);font-weight:800;margin:20px 0 16px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.sub{font-size:clamp(16px,1.5vw,19px);color:#cfe0d4;max-width:32em;margin:0}
+.cd{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.cd div{background:rgba(255,255,255,.07);border:1px solid rgba(198,242,78,.25);border-radius:12px;padding:8px 12px;text-align:center;min-width:64px}
+.cd b{display:block;font:800 26px/1.1 "Inter Tight",sans-serif;color:var(--lime)}
+.cd span{font-size:12px;color:#a9c4b2;text-transform:uppercase;letter-spacing:.06em}
+.hero .btn{margin-top:24px}
+.note{margin-top:10px;font-size:13px;color:#a9c4b2}
+.portrait{display:grid;justify-items:center;gap:18px;text-align:center}
+.ring{position:relative;width:min(100%,360px);aspect-ratio:1}
+.ring svg{position:absolute;inset:-6%;width:112%;height:112%}
+.ring img{position:absolute;inset:6%;width:88%;height:88%;border-radius:50%;object-fit:cover;border:5px solid var(--lime)}
+.portrait p{margin:0;font-size:15px;color:#dbe8dd;max-width:20em;line-height:1.4}
+.portrait b{display:block;color:var(--lime);font-size:13px;font-weight:600;margin-bottom:3px}
+.sec-h{text-align:center;max-width:720px;margin:0 auto 34px}
+.sec-h h2{font-size:clamp(28px,3.6vw,44px)}
+.sec-h p{margin:10px 0 0;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px;text-align:center}
+.card.top{border-color:var(--green);box-shadow:0 10px 30px rgba(11,59,44,.12)}
+.tag{position:absolute;top:12px;left:12px;z-index:1;background:var(--lime);color:#0b2a1f;font:800 13px/1 "Inter Tight",sans-serif;padding:6px 10px;border-radius:999px}
+.tag.alt{left:auto;right:12px;background:var(--deep);color:var(--lime)}
+.card img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:12px;background:var(--soft);margin-bottom:12px}
+.card h3{font-size:20px;letter-spacing:-.01em}
+.card .who{font-size:14px;color:var(--mute);margin:6px 0 12px;line-height:1.4;min-height:2.8em}
+.card s{color:var(--mute);font-size:14px}
+.card .por{font:800 28px/1.1 "Inter Tight",sans-serif;color:var(--deep);margin:2px 0}
+.card .parc{font-size:14px;color:var(--mute);margin-bottom:14px}
+.card .btn{margin-top:auto;width:100%;padding:14px 16px;font-size:16px}
+.bonus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.bn{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}
+.bn .i{width:52px;height:52px;border-radius:14px;background:var(--deep);display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+.bn h3{font-size:19px;line-height:1.25;letter-spacing:-.01em;margin-bottom:6px}
+.bn p{margin:0;color:var(--mute);font-size:15.5px;line-height:1.5}
+.phases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:860px;margin:0 auto}
+.ph{background:var(--deep);color:#eef5ea;border-radius:18px;padding:24px}
+.ph small{display:inline-block;color:var(--lime);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.ph h3{font-size:22px;margin-bottom:6px}
+.ph p{margin:0;color:#cfe0d4;font-size:15.5px}
+.info{max-width:860px;margin:16px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:15px;color:var(--mute)}
+.info b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.cta3{margin-top:30px;display:grid;justify-items:center;gap:10px;text-align:center}
+.when{color:var(--mute);font-size:14px}
+.state{background:var(--soft);border:1.5px solid var(--green);border-radius:16px;padding:26px 22px;text-align:center;max-width:640px;margin:0 auto}
+.state h2{font-size:clamp(24px,3vw,30px);margin-bottom:8px}
+.state p{margin:0 0 14px;color:var(--mute)}
+footer{background:#e9eee6;color:var(--mute);font-size:13px;line-height:1.55}
+footer .wrap{display:grid;gap:8px}
+footer b{color:var(--ink)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){
+.hero .wrap{grid-template-columns:minmax(0,1fr);gap:14px}
+.portrait{order:-1;gap:8px}
+.ring{width:min(46vw,190px)}
+.ring img{border-width:4px}
+.portrait p{font-size:13px}
+.bonus,.phases,.info{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+.hero{padding-top:calc(env(safe-area-inset-top,0px) + 22px)}
+.hero h1{font-size:clamp(25px,7vw,30px);line-height:1.18;margin:12px 0 10px}
+.sub{font-size:15px;line-height:1.5}
+.hero .btn,.cta3 .btn{width:100%}
+.date{font-size:13px;padding:5px 12px}
+.grid{grid-template-columns:minmax(0,1fr)}
+.card{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 14px;text-align:left;align-items:start}
+.card img{grid-row:span 5;margin:0;align-self:start;height:auto}
+.card .who{min-height:0;margin:2px 0 6px}
+.card .btn{grid-column:1/-1;margin-top:10px}
+.cd b{font-size:22px}
+}
+@media(prefers-reduced-motion:no-preference){.flow{stroke-dasharray:10 18;animation:flow 8s linear infinite}@keyframes flow{to{stroke-dashoffset:-280}}}
+</style>
+</head>
+<body>
+
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <span class="date">Oferta exclusiva da aula · <b>só até sexta, 11/12 às 23h59</b></span>
+      <h1>Você viu na aula o método em 2 fases. <em>Agora é a sua vez</em> de cuidar do seu segundo cérebro.</h1>
+      <p class="sub" data-on>Só para quem assistiu: 10% de desconto em todos os protocolos VermeFree, com o manual da desparasitação de brinde e óleo de alho para os 20 primeiros pedidos.</p>
+      <p class="sub" data-pre hidden>A oferta exclusiva abre durante a aula ao vivo, na quinta, 10/12. Fique no grupo e na aula para receber o link.</p>
+      <div class="cd" data-cd data-on aria-label="Tempo até o fim da oferta"><div><b data-d>00</b><span>dias</span></div><div><b data-h>00</b><span>horas</span></div><div><b data-m>00</b><span>min</span></div><div><b data-s>00</b><span>seg</span></div></div>
+      <a class="btn" href="#protocolos" data-on>QUERO APROVEITAR A OFERTA</a>
+      <div class="note" data-on>Desconto já aplicado no botão · 3x sem juros no cartão ou Pix</div>
+    </div>
+    <div class="portrait">
+      <div class="ring">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="#c6f24e" stroke-width=".6" opacity=".5"/><circle class="flow" cx="50" cy="50" r="48" fill="none" stroke="#c6f24e" stroke-width="1.2" stroke-linecap="round"/></svg>
+        <img src="https://cdn.shopify.com/s/files/1/0827/3267/9387/files/live-oferta-medico-circ.jpg?v=1796666525&width=720" alt="Médico que deu a aula, de jaleco branco" width="360" height="360">
+      </div>
+      <p><b>Quem deu a aula</b>Médico especialista em saúde intestinal e desparasitação natural, em parceria com a VermeFree</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="protocolos">
+  <div class="wrap">
+    <div class="state" data-pre hidden><h2>A oferta abre durante a aula</h2><p>Quinta-feira, 10/12. Aula ao vivo às 20h30 (horário de Brasília). O link chega no grupo e no WhatsApp.</p></div>
+    <div class="state" data-off hidden><h2>A oferta da aula terminou</h2><p>O desconto exclusivo valeu até sexta, 11/12 às 23h59. Os protocolos continuam no site da VermeFree.</p><a class="btn dark" href="https://vermefree.com.br/">Ir para o site da VermeFree</a></div>
+    <div data-on>
+      <div class="sec-h">
+        <h2>Escolha o seu protocolo</h2>
+        <p>Um protocolo natural para cada idade da casa. O desconto de 10% entra sozinho quando você clica no botão.</p>
+      </div>
+      <div class="grid">
+__CARDS__      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--card);border-top:1px solid var(--line)" data-on>
+  <div class="wrap">
+    <div class="sec-h"><h2>O que vem junto, só nesta oferta</h2></div>
+    <div class="bonus">
+      <div class="bn"><div class="i">🏷️</div><h3>10% de desconto em tudo</h3><p>Em todos os protocolos e no Kit Família, já aplicado no botão de compra. Vale até sexta, 11/12 às 23h59.</p></div>
+      <div class="bn"><div class="i">📘</div><h3>Manual da desparasitação</h3><p>O manual da desparasitação em PDF, de brinde em todo pedido da oferta.</p></div>
+      <div class="bn"><div class="i">🧄</div><h3>Óleo de alho de brinde</h3><p>Para os 20 primeiros pedidos da oferta, 1 por pedido, enviado junto com o protocolo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-h"><h2>O método em 2 fases</h2><p>O que o médico mostrou na aula: a ordem faz toda a diferença.</p></div>
+    <div class="phases">
+      <div class="ph"><small>Fase 1 · 15 dias</small><h3>Preparar o corpo</h3><p>Primeiro o corpo é preparado, com apoio ao fígado.</p></div>
+      <div class="ph"><small>Fase 2 · 15 dias</small><h3>Limpar o intestino</h3><p>Depois vem a limpeza do intestino, com o app avisando cada dose.</p></div>
+    </div>
+    <div class="info">
+      <div><b>Pagamento</b>3x sem juros no cartão, ou à vista no Pix.</div>
+      <div><b>Entrega</b>Enviado em até 3 dias úteis. Frete grátis acima de R$ 399.</div>
+      <div><b>Garantia de 7 dias</b>Você tem 7 dias depois de receber para desistir, com o produto lacrado.</div>
+      <div><b>Ficou com dúvida?</b>Uma pessoa de verdade responde no <a href="https://wa.me/553131573845?text=Ol%C3%A1%2C%20vim%20da%20aula%20e%20tenho%20uma%20d%C3%BAvida" target="_blank" rel="noopener">WhatsApp</a>, em até 4h úteis.</div>
+    </div>
+    <div class="cta3" data-on>
+      <a class="btn" href="#protocolos">ESCOLHER MEU PROTOCOLO</a>
+      <div class="when">Oferta exclusiva da aula · termina sexta-feira, 11/12 às 23h59 (horário de Brasília)</div>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <div><b>VermeFree</b> · <a href="https://vermefree.com.br/policies/privacy-policy" style="color:inherit">Política de Privacidade</a></div>
+    <div>O conteúdo da aula é educativo e não substitui consulta médica. Gestantes, lactantes e pessoas em uso de medicação contínua devem consultar um profissional de saúde antes de iniciar qualquer protocolo.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var INI=new Date('2026-12-10T21:00:00-03:00').getTime(), FIM=new Date('2026-12-11T23:59:59-03:00').getTime();
+  var previa=/[?&]previa=1/.test(location.search);
+  var all=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+  var q=function(s){return document.querySelector(s)};
+  function show(sel,on){all(sel).forEach(function(e){e.hidden=!on})}
+  function pad(n){return (n<10?'0':'')+n}
+  function fase(){var t=Date.now(); if(t>=FIM) return 'off'; if(t<INI && !previa) return 'pre'; return 'on'}
+  function tick(){
+    var f=fase();
+    show('[data-on]',f==='on'); show('[data-pre]',f==='pre'); show('[data-off]',f==='off');
+    if(f!=='on') return f!=='off';
+    var s=Math.max(0,Math.floor((FIM-Date.now())/1000));
+    q('[data-d]').textContent=pad(Math.floor(s/86400));
+    q('[data-h]').textContent=pad(Math.floor(s%86400/3600));
+    q('[data-m]').textContent=pad(Math.floor(s%3600/60));
+    q('[data-s]').textContent=pad(s%60);
+    return true;
+  }
+  if(tick()){var t=setInterval(function(){if(!tick())clearInterval(t)},1000);}
+  all('a.buy').forEach(function(a){
+    a.addEventListener('click',function(){try{fbq('track','InitiateCheckout',{content_name:a.closest('.card').querySelector('h3').textContent,currency:'BRL'})}catch(e){}
+      var u=new URL(a.href), qs=new URLSearchParams(location.search);
+      ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){if(qs.get(k))u.searchParams.set(k,qs.get(k))});
+      a.href=u.toString();});
+  });
+})();
+</script>
+</body>
+</html>
+'''
+open(OUT, "w").write(HTML.replace("__CARDS__", cards))
+print("ok", OUT)
