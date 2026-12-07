@@ -33,3 +33,7 @@ Escondida, fora do menu, com kit, preço, bônus, botão, contagem até 11/12 23
 - 1 kit R$ 312,30 · 2 kits R$ 624,60 · 3 kits R$ 936,90 (−10%); a partir de 2 kits mostra "frete grátis neste pedido" (≥ R$ 399).
 - Botão: `https://vermefree.com.br/cart/48772143415515:QTD?discount=LIVEDRW`. Kids e Kit Família saíram da página.
 - sha1 do oferta/index.html v2: aedee6572c6e5185a6938f411c2d7d9d9071dac6 · prévias `prev-v2-desktop.jpg`, `prev-v2-celular.jpg`. Publicada em produção 07/12: dpl_CEkqATjsVkZm6eTWS7vnVjiU2uaM (conferida no ar).
+
+## v3 (07/12, pedido do Pedro): parcela, cupom, economia e urgência em destaque · publicada
+- Parcela grande como preço principal (3x sem juros), à vista menor; selo "CUPOM LIVEDRW · 10% OFF já aplicado"; "Você economiza R$ X"; faixa vermelha fixa no topo com contagem; "termina sexta 23h59 · faltam…" sob o botão; barra fixa no celular com a parcela e a contagem.
+- sha1 412a553e9f229b6b79fa8c475097cf4816c45b00 · produção dpl_4YcLfbxxEJiTSD2krqiyNwE42is4 (conferida no ar) · prévias `prev-v3-celular.jpg`, `prev-v3-desktop.jpg`.
