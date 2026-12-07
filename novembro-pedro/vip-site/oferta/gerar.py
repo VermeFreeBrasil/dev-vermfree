@@ -15,19 +15,33 @@ P = [
 def brl(c):
     s = f"{c/100:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
     return "R$ " + s
-cards = ""
-for n, w, cents, vid, img, top in P:
-    por = cents * 90 // 100
+ADULTO_CENTS, ADULTO_VID = 34700, "48772143415515"
+ADULTO_IMG = "https://cdn.shopify.com/s/files/1/0827/3267/9387/files/vf-adulto-v4-02-o-que-vem.jpg?v=1792956252&width=900"
+opts = ""
+for q, nome, sub, tag in [(1, "1 kit", "1 pessoa · 30 dias", ""), (2, "2 kits", "2 pessoas da casa", ""), (3, "3 kits", "3 pessoas da casa", "")]:
+    full = ADULTO_CENTS * q
+    por = full * 90 // 100
     parc = (por + 1) // 3
-    cards += f'''      <div class="card{' top' if top else ''}">
-        <span class="tag">10% OFF</span>{'<span class="tag alt">Casa toda</span>' if top else ''}
-        <img src="{img}" alt="{n}" width="300" height="300" loading="lazy">
-        <h3>{n}</h3>
-        <p class="who">{w}</p>
-        <s>de {brl(cents)}</s>
-        <div class="por">{brl(por)}</div>
-        <div class="parc">ou 3x de {brl(parc)} sem juros</div>
-        <a class="btn buy" href="https://vermefree.com.br/cart/{vid}:1?discount=LIVEDRW">QUERO ESTE</a>
+    opts += f'''          <label class="opt"><input type="radio" name="kits" value="{q}"{' checked' if q == 1 else ''} data-full="{brl(full)}" data-por="{brl(por)}" data-parc="{brl(parc)}" data-frete="{1 if por >= 39900 else 0}"><span class="ob"><b>{nome}</b><small>{sub}</small><em>{brl(por)}</em></span></label>
+'''
+p1 = ADULTO_CENTS * 90 // 100
+cards = f'''      <div class="prod">
+        <div class="pimg"><span class="tag">10% OFF</span><img src="{ADULTO_IMG}" alt="Protocolo VermeFree Adulto: Tintura, Óleo de Orégano, Ornitina e Silimarina" width="450" height="450"></div>
+        <div class="pinfo">
+          <h3>Protocolo VermeFree Adulto</h3>
+          <p class="who">Tintura, Óleo de Orégano, Ornitina e Silimarina · a partir de 10 anos · 30 dias, em 2 fases · 1 kit por pessoa</p>
+          <p class="lbl">Quantos kits você quer levar?</p>
+          <div class="opts">
+{opts}          </div>
+          <div class="sum">
+            <s data-xfull>de {brl(ADULTO_CENTS)}</s>
+            <div class="por" data-xpor>{brl(p1)}</div>
+            <div class="parc">ou 3x de <span data-xparc>{brl((p1 + 1) // 3)}</span> sem juros</div>
+            <div class="frete" data-xfrete hidden>🚚 Frete grátis neste pedido</div>
+          </div>
+          <a class="btn buy" data-buy href="https://vermefree.com.br/cart/{ADULTO_VID}:1?discount=LIVEDRW">QUERO MEU PROTOCOLO</a>
+          <p class="mini">Desconto de 10% já aplicado no checkout · 3x sem juros no cartão ou Pix</p>
+        </div>
       </div>
 '''
 
@@ -45,8 +59,8 @@ HTML = r'''<!doctype html>
   Oferta: cupom LIVEDRW, 10% em tudo, de qui 10/12 21h a sex 11/12 23h59 (America/Sao_Paulo).
   Antes das 21h de 10/12 a página mostra só "a oferta abre durante a aula" (a ficha proíbe preço antes do pitch).
   Prévia antes da hora: ?previa=1 . Depois de 11/12 23h59: "a oferta da aula terminou".
-  Botões: https://vermefree.com.br/cart/VARIANTE:1?discount=LIVEDRW (checkout com o cupom aplicado).
-  Preços fixos aqui (Adulto 347, Kids 2-4 270, Kids 5-9 389, Kit Família 1.150); se mudar na loja, gerar de novo.
+  Botão: https://vermefree.com.br/cart/48772143415515:QTD?discount=LIVEDRW (checkout com o cupom aplicado).
+  07/12 (Pedro): só o Protocolo Adulto, com seletor de 1, 2 ou 3 kits. Preço fixo aqui (Adulto 347); se mudar na loja, gerar de novo.
 -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -101,6 +115,28 @@ a{color:var(--green)}
 .card .por{font:800 28px/1.1 "Inter Tight",sans-serif;color:var(--deep);margin:2px 0}
 .card .parc{font-size:14px;color:var(--mute);margin-bottom:14px}
 .card .btn{margin-top:auto;width:100%;padding:14px 16px;font-size:16px}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;max-width:980px;margin:0 auto;background:var(--card);border:1.5px solid var(--green);border-radius:22px;padding:clamp(16px,3vw,32px);box-shadow:0 10px 30px rgba(11,59,44,.10)}
+.pimg{position:relative}
+.pimg img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;background:var(--soft);display:block}
+.pinfo h3{font-size:clamp(24px,2.6vw,32px)}
+.pinfo .who{color:var(--mute);font-size:15px;margin:8px 0 16px;line-height:1.45}
+.lbl{font-weight:700;margin:0 0 8px;font-size:15px}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.opt{cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.ob{display:grid;gap:2px;text-align:center;border:1.5px solid var(--line);border-radius:14px;padding:12px 6px;background:var(--paper);transition:border-color .15s,background .15s}
+.ob b{font:800 18px/1.1 "Inter Tight",sans-serif}
+.ob small{font-size:12px;color:var(--mute);line-height:1.3}
+.ob em{font-style:normal;font-weight:700;font-size:14px;color:var(--deep)}
+.opt input:checked+.ob{border-color:var(--deep);background:var(--soft);box-shadow:inset 0 0 0 1px var(--deep)}
+.opt input:focus-visible+.ob{outline:3px solid var(--green);outline-offset:2px}
+.sum{margin:18px 0 14px}
+.sum s{color:var(--mute);font-size:15px}
+.sum .por{font:800 clamp(32px,3.6vw,40px)/1.05 "Inter Tight",sans-serif;color:var(--deep);margin:2px 0}
+.sum .parc{color:var(--mute);font-size:15px}
+.frete{display:inline-block;margin-top:8px;background:var(--soft);color:var(--deep);font-weight:700;font-size:14px;border-radius:999px;padding:5px 12px}
+.pinfo .btn{width:100%}
+.mini{margin:8px 0 0;text-align:center;color:var(--mute);font-size:13px}
 .bonus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .bn{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}
 .bn .i{width:52px;height:52px;border-radius:14px;background:var(--deep);display:grid;place-items:center;font-size:24px;margin-bottom:14px}
@@ -124,6 +160,8 @@ footer .wrap{display:grid;gap:8px}
 footer b{color:var(--ink)}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){
+.prod{grid-template-columns:minmax(0,1fr)}
+.pimg{max-width:420px;margin:0 auto;width:100%}
 .hero .wrap{grid-template-columns:minmax(0,1fr);gap:14px}
 .portrait{order:-1;gap:8px}
 .ring{width:min(46vw,190px)}
@@ -154,7 +192,7 @@ footer b{color:var(--ink)}
     <div>
       <span class="date">Oferta exclusiva da aula · <b>só até sexta, 11/12 às 23h59</b></span>
       <h1>Você viu na aula o método em 2 fases. <em>Agora é a sua vez</em> de cuidar do seu segundo cérebro.</h1>
-      <p class="sub" data-on>Só para quem assistiu: 10% de desconto em todos os protocolos VermeFree, com o manual da desparasitação de brinde e óleo de alho para os 20 primeiros pedidos.</p>
+      <p class="sub" data-on>Só para quem assistiu: 10% de desconto no Protocolo VermeFree Adulto, em 1, 2 ou 3 kits, com o manual da desparasitação de brinde e óleo de alho para os 20 primeiros pedidos.</p>
       <p class="sub" data-pre hidden>A oferta exclusiva abre durante a aula ao vivo, na quinta, 10/12. Fique no grupo e na aula para receber o link.</p>
       <div class="cd" data-cd data-on aria-label="Tempo até o fim da oferta"><div><b data-d>00</b><span>dias</span></div><div><b data-h>00</b><span>horas</span></div><div><b data-m>00</b><span>min</span></div><div><b data-s>00</b><span>seg</span></div></div>
       <a class="btn" href="#protocolos" data-on>QUERO APROVEITAR A OFERTA</a>
@@ -176,11 +214,10 @@ footer b{color:var(--ink)}
     <div class="state" data-off hidden><h2>A oferta da aula terminou</h2><p>O desconto exclusivo valeu até sexta, 11/12 às 23h59. Os protocolos continuam no site da VermeFree.</p><a class="btn dark" href="https://vermefree.com.br/">Ir para o site da VermeFree</a></div>
     <div data-on>
       <div class="sec-h">
-        <h2>Escolha o seu protocolo</h2>
-        <p>Um protocolo natural para cada idade da casa. O desconto de 10% entra sozinho quando você clica no botão.</p>
+        <h2>Garanta o seu protocolo</h2>
+        <p>Escolha quantos kits quer levar: 1 kit por pessoa. O desconto de 10% entra sozinho quando você clica no botão.</p>
       </div>
-      <div class="grid">
-__CARDS__      </div>
+      __CARDS__
     </div>
   </div>
 </section>
@@ -189,7 +226,7 @@ __CARDS__      </div>
   <div class="wrap">
     <div class="sec-h"><h2>O que vem junto, só nesta oferta</h2></div>
     <div class="bonus">
-      <div class="bn"><div class="i">🏷️</div><h3>10% de desconto em tudo</h3><p>Em todos os protocolos e no Kit Família, já aplicado no botão de compra. Vale até sexta, 11/12 às 23h59.</p></div>
+      <div class="bn"><div class="i">🏷️</div><h3>10% de desconto</h3><p>No Protocolo VermeFree Adulto, em 1, 2 ou 3 kits, já aplicado no botão de compra. Vale até sexta, 11/12 às 23h59.</p></div>
       <div class="bn"><div class="i">📘</div><h3>Manual da desparasitação</h3><p>O manual da desparasitação em PDF, de brinde em todo pedido da oferta.</p></div>
       <div class="bn"><div class="i">🧄</div><h3>Óleo de alho de brinde</h3><p>Para os 20 primeiros pedidos da oferta, 1 por pedido, enviado junto com o protocolo.</p></div>
     </div>
@@ -210,7 +247,7 @@ __CARDS__      </div>
       <div><b>Ficou com dúvida?</b>Uma pessoa de verdade responde no <a href="https://wa.me/553131573845?text=Ol%C3%A1%2C%20vim%20da%20aula%20e%20tenho%20uma%20d%C3%BAvida" target="_blank" rel="noopener">WhatsApp</a>, em até 4h úteis.</div>
     </div>
     <div class="cta3" data-on>
-      <a class="btn" href="#protocolos">ESCOLHER MEU PROTOCOLO</a>
+      <a class="btn" href="#protocolos">GARANTIR MEU PROTOCOLO</a>
       <div class="when">Oferta exclusiva da aula · termina sexta-feira, 11/12 às 23h59 (horário de Brasília)</div>
     </div>
   </div>
@@ -244,12 +281,17 @@ __CARDS__      </div>
     return true;
   }
   if(tick()){var t=setInterval(function(){if(!tick())clearInterval(t)},1000);}
-  all('a.buy').forEach(function(a){
-    a.addEventListener('click',function(){try{fbq('track','InitiateCheckout',{content_name:a.closest('.card').querySelector('h3').textContent,currency:'BRL'})}catch(e){}
-      var u=new URL(a.href), qs=new URLSearchParams(location.search);
-      ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){if(qs.get(k))u.searchParams.set(k,qs.get(k))});
-      a.href=u.toString();});
-  });
+  var buy=q('[data-buy]');
+  function sel(){var r=q('input[name=kits]:checked'); if(!r||!buy) return;
+    q('[data-xfull]').textContent='de '+r.dataset.full; q('[data-xpor]').textContent=r.dataset.por; q('[data-xparc]').textContent=r.dataset.parc;
+    q('[data-xfrete]').hidden=r.dataset.frete!=='1';
+    buy.href='https://vermefree.com.br/cart/48772143415515:'+r.value+'?discount=LIVEDRW';}
+  all('input[name=kits]').forEach(function(i){i.addEventListener('change',sel)}); sel();
+  if(buy) buy.addEventListener('click',function(){var r=q('input[name=kits]:checked');
+    try{fbq('track','InitiateCheckout',{content_name:'Protocolo VermeFree Adulto',num_items:+(r?r.value:1),currency:'BRL'})}catch(e){}
+    var u=new URL(buy.href), qs=new URLSearchParams(location.search);
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){if(qs.get(k))u.searchParams.set(k,qs.get(k))});
+    buy.href=u.toString();});
 })();
 </script>
 </body>
