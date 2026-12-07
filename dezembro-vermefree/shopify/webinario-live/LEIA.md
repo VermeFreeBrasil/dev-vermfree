@@ -32,4 +32,4 @@ Escondida, fora do menu, com kit, preço, bônus, botão, contagem até 11/12 23
 ## v2 (07/12, pedido do Pedro): só o Protocolo Adulto + seletor de 1, 2 ou 3 kits
 - 1 kit R$ 312,30 · 2 kits R$ 624,60 · 3 kits R$ 936,90 (−10%); a partir de 2 kits mostra "frete grátis neste pedido" (≥ R$ 399).
 - Botão: `https://vermefree.com.br/cart/48772143415515:QTD?discount=LIVEDRW`. Kids e Kit Família saíram da página.
-- sha1 do oferta/index.html v2: aedee6572c6e5185a6938f411c2d7d9d9071dac6 · prévias `prev-v2-desktop.jpg`, `prev-v2-celular.jpg`. Publicação na Vercel aguardando a autorização do Pedro.
+- sha1 do oferta/index.html v2: aedee6572c6e5185a6938f411c2d7d9d9071dac6 · prévias `prev-v2-desktop.jpg`, `prev-v2-celular.jpg`. Publicada em produção 07/12: dpl_CEkqATjsVkZm6eTWS7vnVjiU2uaM (conferida no ar).
