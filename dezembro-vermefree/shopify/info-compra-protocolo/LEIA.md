@@ -7,3 +7,14 @@ Leitura: a variação normal semana a semana é grande (≈3 a 8 pontos); um tes
 ## Versão B (bloco "Antes de comprar", logo abaixo do preço)
 Para quem é (a partir de 10 anos, 1 kit por pessoa, 30 dias, contraindicações) · Pagamento (3x sem juros ou Pix) · Entrega (até 3 dias úteis, prazo pelo CEP, frete grátis acima de R$ 399) · Garantia 7 dias · Dúvidas (WhatsApp humano, até 4h úteis). Tudo tirado de textos que já estão na PDP. Mock: `bloco-mock.html`, prévia `bloco-prev.jpg`.
 Pendente: regra de parcelas (decisão da tarefa f643d) e o código de A/B (tarefa 953c2). Não sobe durante o Dia D (12–13/12).
+
+## 07/12 · montado no ★ PADRÃO (169143533787), desligado
+- 3x sem juros publicado em 07/12 (f643d marcada feita).
+- `snippets/vf-antes-de-comprar.liquid`: bloco abaixo do botão COMPRAR AGORA (render dentro de `vf-pdp-buy-c`), só Adulto, Kids 2–4 e Kids 5–9. Sem preço no texto ("3x sem juros no cartão, ou à vista no Pix").
+- Liga/desliga na seção vf-pdp-main de cada template de produto: **Bloco Antes de comprar** = Desligado (padrão) · Teste A/B 50/50 · Todos veem. Frete grátis mínimo configurável (padrão 399).
+- Prévia sem ligar o teste: `?vf_info=b` na URL do produto (e `?vf_info=a` para a versão atual).
+- Grupo A/B guardado no navegador (localStorage `vf_ab_info`), enviado como atributo do carrinho `_vf_ab_info` (aparece nos pedidos) e como evento `vf_ab_info` (Shopify.analytics.publish e dataLayer).
+- Medição de "adicionar ao carrinho" por grupo: pedidos já saem com o grupo; para sessões por grupo falta um pixel personalizado ouvindo `vf_ab_info` (propor ao Pedro).
+- Regra da tarefa: teste não roda em campanha. Antecipação do Dia D começa 08/12 → ligar só depois da Lua Nova/Natal, ou no intervalo que o Pedro decidir na rotina de segunda (9ddf3).
+- 07/12: parcela 3x arredondada igual no site todo (antes a barra fixa mostrava 115,66 e o card 115,67): `divided_by: 3` → `plus: 1 | divided_by: 3` e `Math.floor(x/3)` → `Math.round(x/3)`. Commit Shopify eeaeacf9, **aguardando publicação** junto com o bloco (desligado).
+- Conferido na prévia (?vf_info=b): Adulto e Kids 5–9 ok. Prévia: `bloco-no-site.jpg`.

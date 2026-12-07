@@ -81,7 +81,7 @@ Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no 
 | 36 | Site: preparar o teste A/B da loja (levar o código do tema da Revita) | 953c2 | sex 04/12 12h | Em parte: pede o código da Revita (não mexo na Revita); revisar pixels duplicados dá |
 | 37 | Webinário: 10 estáticos de captação (1:1 e 9:16, sem preço, foto do Dr. William) | 0a321 | ⚠️ sex 04/12 14h | Pedro 04/12: fazemos sem os ganchos, a partir da LP que ele vai mandar · fotos já temos |
 | 38 | Webinário: editar as variações dos vídeos | 814d4 | sex 04/12 16h | Não: material bruto chega quinta à noite |
-| 39 | Site: informações de compra do Protocolo | 8083c | sex 04/12 18h | 🟡 faixa normal 2,8–8,0%/sem (~4,5%); bloco mockado; A/B 50/50 próprio da VermeFree, só no perpétuo |
+| 39 | Site: informações de compra do Protocolo | 8083c | sex 04/12 18h | 🟡 07/12: bloco montado no ★ PADRÃO, desligado (liga por configuração: A/B 50/50 ou todos), prévia ?vf_info=b · aguarda ok para publicar e decisão de quando ligar · antes: 🟡 faixa normal 2,8–8,0%/sem (~4,5%); bloco mockado; A/B 50/50 próprio da VermeFree, só no perpétuo |
 | 40 | Site: informações de compra Kids 2–4 e 5–9 | d8b18 / 4b0d8 | 07/12 | Sim (mesmo bloco) |
 | 41 | Webinário: página da oferta da live + cupom LIVEDRW | c9c3f / 6f81f | 07/12 | Esqueleto sim; ficha chega quinta |
 | 42 | Remarketing: estáticos | 1ed59 | 09/12 | Depende do roteiro do Otávio |
