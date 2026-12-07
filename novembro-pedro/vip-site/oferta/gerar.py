@@ -22,7 +22,7 @@ for q, nome, sub, tag in [(1, "1 kit", "1 pessoa · 30 dias", ""), (2, "2 kits",
     full = ADULTO_CENTS * q
     por = full * 90 // 100
     parc = (por + 1) // 3
-    opts += f'''          <label class="opt"><input type="radio" name="kits" value="{q}"{' checked' if q == 1 else ''} data-full="{brl(full)}" data-por="{brl(por)}" data-parc="{brl(parc)}" data-frete="{1 if por >= 39900 else 0}"><span class="ob"><b>{nome}</b><small>{sub}</small><em>{brl(por)}</em></span></label>
+    opts += f'''          <label class="opt"><input type="radio" name="kits" value="{q}"{' checked' if q == 1 else ''} data-full="{brl(full)}" data-por="{brl(por)}" data-parc="{brl(parc)}" data-eco="{brl(full - por)}" data-frete="{1 if por >= 39900 else 0}"><span class="ob"><b>{nome}</b><small>{sub}</small><em>3x {brl(parc)}</em></span></label>
 '''
 p1 = ADULTO_CENTS * 90 // 100
 cards = f'''      <div class="prod">
@@ -34,13 +34,16 @@ cards = f'''      <div class="prod">
           <div class="opts">
 {opts}          </div>
           <div class="sum">
+            <div class="cup"><span class="code">CUPOM LIVEDRW</span><span>10% OFF já aplicado</span></div>
             <s data-xfull>de {brl(ADULTO_CENTS)}</s>
-            <div class="por" data-xpor>{brl(p1)}</div>
-            <div class="parc">ou 3x de <span data-xparc>{brl((p1 + 1) // 3)}</span> sem juros</div>
+            <div class="parcbig"><small>3x de</small> <span data-xparc>{brl((p1 + 1) // 3)}</span> <small>sem juros</small></div>
+            <div class="avista">ou <b data-xpor>{brl(p1)}</b> à vista no Pix</div>
+            <div class="eco">Você economiza <b data-xeco>{brl(ADULTO_CENTS - p1)}</b></div>
             <div class="frete" data-xfrete hidden>🚚 Frete grátis neste pedido</div>
           </div>
           <a class="btn buy" data-buy href="https://vermefree.com.br/cart/{ADULTO_VID}:1?discount=LIVEDRW">QUERO MEU PROTOCOLO</a>
-          <p class="mini">Desconto de 10% já aplicado no checkout · 3x sem juros no cartão ou Pix</p>
+          <p class="urg">⏰ Termina sexta, 11/12 às 23h59 · faltam <span data-cdtxt></span></p>
+          <p class="mini">🧄 Óleo de alho de brinde só para os 20 primeiros pedidos · 📘 Manual em PDF em todo pedido</p>
         </div>
       </div>
 '''
@@ -131,6 +134,25 @@ a{color:var(--green)}
 .opt input:checked+.ob{border-color:var(--deep);background:var(--soft);box-shadow:inset 0 0 0 1px var(--deep)}
 .opt input:focus-visible+.ob{outline:3px solid var(--green);outline-offset:2px}
 .sum{margin:18px 0 14px}
+.cup{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px;font-size:14px;font-weight:600;color:var(--deep)}
+.cup .code{background:var(--deep);color:var(--lime);font:800 14px/1 "Inter Tight",sans-serif;letter-spacing:.06em;padding:8px 12px;border-radius:8px;border:1.5px dashed var(--lime)}
+.parcbig{font:800 clamp(40px,5vw,52px)/1.05 "Inter Tight",sans-serif;color:var(--deep);margin:4px 0 2px}
+.parcbig small{font:700 18px/1 Inter,sans-serif;color:var(--deep)}
+.avista{color:var(--mute);font-size:16px}
+.avista b{color:var(--ink)}
+.eco{display:inline-block;margin-top:8px;background:#fff4d6;color:#7a4b00;font-weight:700;font-size:14px;border-radius:999px;padding:5px 12px;margin-right:6px}
+.urg{margin:10px 0 0;text-align:center;font-weight:700;font-size:14px;color:#a3260f}
+.ubar{position:sticky;top:0;z-index:20;background:#a3260f;color:#fff;text-align:center;font-weight:700;font-size:14px;padding:9px 12px}
+.ubar b{color:#ffe08a}
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;align-items:center;justify-content:space-between;gap:10px;background:var(--deep);color:#f2f7ee;padding:10px max(12px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+.sbar .sp{line-height:1.15}
+.sbar .sp b{display:block;font:800 20px/1.1 "Inter Tight",sans-serif;color:var(--lime)}
+.sbar .sp small{font-size:12px;color:#cfe0d4}
+.sbar .btn{min-height:46px;padding:12px 16px;font-size:15px;white-space:nowrap}
+.hoff{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.hoff .code{background:var(--lime);color:#0b2a1f;font:800 15px/1 "Inter Tight",sans-serif;letter-spacing:.06em;padding:9px 12px;border-radius:8px}
+.hoff .hp{color:#f2f7ee;font-weight:600}
+.hoff .hp b{font:800 22px/1 "Inter Tight",sans-serif;color:var(--lime)}
 .sum s{color:var(--mute);font-size:15px}
 .sum .por{font:800 clamp(32px,3.6vw,40px)/1.05 "Inter Tight",sans-serif;color:var(--deep);margin:2px 0}
 .sum .parc{color:var(--mute);font-size:15px}
@@ -170,6 +192,14 @@ footer b{color:var(--ink)}
 .bonus,.phases,.info{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
+.sbar:not([hidden]){display:flex}
+.parcbig{font-size:34px}
+.parcbig small{font-size:15px}
+.parcbig span{white-space:nowrap}
+.ob em{font-size:12.5px}
+.ob small{font-size:11px}
+.ubar{font-size:12.5px;padding:7px 10px}
+body{padding-bottom:76px}
 .hero{padding-top:calc(env(safe-area-inset-top,0px) + 22px)}
 .hero h1{font-size:clamp(25px,7vw,30px);line-height:1.18;margin:12px 0 10px}
 .sub{font-size:15px;line-height:1.5}
@@ -187,6 +217,8 @@ footer b{color:var(--ink)}
 </head>
 <body>
 
+<div class="ubar" data-on>⏰ Oferta exclusiva da aula termina em <b data-cdtxt></b> · cupom LIVEDRW já aplicado</div>
+
 <section class="hero band">
   <div class="wrap">
     <div>
@@ -194,6 +226,7 @@ footer b{color:var(--ink)}
       <h1>Você viu na aula o método em 2 fases. <em>Agora é a sua vez</em> de cuidar do seu segundo cérebro.</h1>
       <p class="sub" data-on>Só para quem assistiu: 10% de desconto no Protocolo VermeFree Adulto, em 1, 2 ou 3 kits, com o manual da desparasitação de brinde e óleo de alho para os 20 primeiros pedidos.</p>
       <p class="sub" data-pre hidden>A oferta exclusiva abre durante a aula ao vivo, na quinta, 10/12. Fique no grupo e na aula para receber o link.</p>
+      <div class="hoff" data-on><span class="code">CUPOM LIVEDRW · 10% OFF</span><span class="hp">a partir de <b>3x de __PARC1__</b> sem juros</span></div>
       <div class="cd" data-cd data-on aria-label="Tempo até o fim da oferta"><div><b data-d>00</b><span>dias</span></div><div><b data-h>00</b><span>horas</span></div><div><b data-m>00</b><span>min</span></div><div><b data-s>00</b><span>seg</span></div></div>
       <a class="btn" href="#protocolos" data-on>QUERO APROVEITAR A OFERTA</a>
       <div class="note" data-on>Desconto já aplicado no botão · 3x sem juros no cartão ou Pix</div>
@@ -253,6 +286,8 @@ footer b{color:var(--ink)}
   </div>
 </section>
 
+<div class="sbar" data-on><div class="sp"><b data-sparc>3x de __PARC1__</b><small>sem juros · acaba em <span data-cdtxt></span></small></div><a class="btn" href="#protocolos">QUERO</a></div>
+
 <footer class="band" style="padding-block:28px">
   <div class="wrap">
     <div><b>VermeFree</b> · <a href="https://vermefree.com.br/policies/privacy-policy" style="color:inherit">Política de Privacidade</a></div>
@@ -278,13 +313,16 @@ footer b{color:var(--ink)}
     q('[data-h]').textContent=pad(Math.floor(s%86400/3600));
     q('[data-m]').textContent=pad(Math.floor(s%3600/60));
     q('[data-s]').textContent=pad(s%60);
+    var txt=(Math.floor(s/86400)>0?Math.floor(s/86400)+'d ':'')+pad(Math.floor(s%86400/3600))+'h '+pad(Math.floor(s%3600/60))+'min '+pad(s%60)+'s';
+    all('[data-cdtxt]').forEach(function(e){e.textContent=txt});
     return true;
   }
   if(tick()){var t=setInterval(function(){if(!tick())clearInterval(t)},1000);}
   var buy=q('[data-buy]');
   function sel(){var r=q('input[name=kits]:checked'); if(!r||!buy) return;
     q('[data-xfull]').textContent='de '+r.dataset.full; q('[data-xpor]').textContent=r.dataset.por; q('[data-xparc]').textContent=r.dataset.parc;
-    q('[data-xfrete]').hidden=r.dataset.frete!=='1';
+    q('[data-xfrete]').hidden=r.dataset.frete!=='1'; q('[data-xeco]').textContent=r.dataset.eco;
+    var sp=q('[data-sparc]'); if(sp) sp.textContent='3x de '+r.dataset.parc;
     buy.href='https://vermefree.com.br/cart/48772143415515:'+r.value+'?discount=LIVEDRW';}
   all('input[name=kits]').forEach(function(i){i.addEventListener('change',sel)}); sel();
   if(buy) buy.addEventListener('click',function(){var r=q('input[name=kits]:checked');
@@ -297,5 +335,6 @@ footer b{color:var(--ink)}
 </body>
 </html>
 '''
+HTML = HTML.replace("__PARC1__", brl((p1 + 1) // 3))
 open(OUT, "w").write(HTML.replace("__CARDS__", cards))
 print("ok", OUT)
