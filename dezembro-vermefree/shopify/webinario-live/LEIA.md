@@ -37,3 +37,8 @@ Escondida, fora do menu, com kit, preço, bônus, botão, contagem até 11/12 23
 ## v3 (07/12, pedido do Pedro): parcela, cupom, economia e urgência em destaque · publicada
 - Parcela grande como preço principal (3x sem juros), à vista menor; selo "CUPOM LIVEDRW · 10% OFF já aplicado"; "Você economiza R$ X"; faixa vermelha fixa no topo com contagem; "termina sexta 23h59 · faltam…" sob o botão; barra fixa no celular com a parcela e a contagem.
 - sha1 412a553e9f229b6b79fa8c475097cf4816c45b00 · produção dpl_4YcLfbxxEJiTSD2krqiyNwE42is4 (conferida no ar) · prévias `prev-v3-celular.jpg`, `prev-v3-desktop.jpg`.
+
+## ALUNO12 pausado durante a oferta da live (Pedro, 07/12)
+- ALUNO12 (12%, DiscountCodeNode/1708558516443) tinha fim em 15/12; endsAt mudado para **qui 10/12 21h00** (para sozinho na abertura do LIVEDRW).
+- Volta agendada (send_later trig_01WC9Vd1KbLSpTteHmAViyKU): sáb 12/12 00h01 → endsAt de novo 15/12 02:59:59Z (fim original).
+- Também existe LIVE8 (8%) ativo; não mexido (menor que o LIVEDRW).
