@@ -24,12 +24,14 @@
 | P17 | Vitor | **Sorteio da Verme Friday não feito** (vencia 02/12 18h): autorização, ou remarcar | Promessa pública na campanha | 03/12 |
 | ~~P19~~ | Pedro | ✅ resolvida 06/12 (publicado 07/12) · **Ok para publicar o tema ★ PADRÃO** com "3x sem juros" (commit eab63337) | f643d venceu 04/12 12h | 04/12 |
 | P20 | Pedro | **LP da live** para os 10 estáticos de captação · confirmar data da live (ficha: qui 10/12 20h30) | 0a321 venceu 04/12 14h | 04/12 |
+| P21 | Pedro | **Levar o 3x sem juros para os temas de campanha e para a cópia que volta 14/12** (duplicados antes da correção, ainda com "10x") | Dia D entra 12/12 00h | 07/12 |
 | P18 | Pedro | **Biblioteca de concorrentes (11/12):** fazer só a parte VermeFree com metadados da Biblioteca de Anúncios (sem gancho dos vídeos), ou esperar prints/acesso ao Facebook? | Prazo 11/12 e regra só VermeFree | 07/12 |
 
 ## Decisões tomadas
 
 | Data | Quem | Decisão |
 |---|---|---|
+| 07/12 | Pedro | Publicado ★ PADRÃO com bloco Antes de comprar (desligado) e centavo da parcela unificado. **A/B do bloco liga depois do Natal** (27/12) |
 | 06/12 | Pedro | Publicar o ★ PADRÃO com 3x sem juros e começar o bloco "Antes de comprar" |
 | 04/12 | Pedro | Estáticos de captação da live: fazemos sem os ganchos do Otávio, a partir da LP. Perpétuo semana 1 também refeito sem preço |
 | 04/12 | Pedro | **Nenhum anúncio com preço de produto, nem os de campanha** (substitui a decisão de 02/12 que mantinha preço nas campanhas). Foco: dor, benefício, urgência, condição da campanha (% OFF, frete grátis, brinde, limiares de frete/brinde). 12 peças refeitas: Dia D 06/08/09, Lua Nova 05/06/07/11/16/17/18, Natal 04/09 |

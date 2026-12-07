@@ -18,3 +18,5 @@ Pendente: regra de parcelas (decisão da tarefa f643d) e o código de A/B (taref
 - Regra da tarefa: teste não roda em campanha. Antecipação do Dia D começa 08/12 → ligar só depois da Lua Nova/Natal, ou no intervalo que o Pedro decidir na rotina de segunda (9ddf3).
 - 07/12: parcela 3x arredondada igual no site todo (antes a barra fixa mostrava 115,66 e o card 115,67): `divided_by: 3` → `plus: 1 | divided_by: 3` e `Math.floor(x/3)` → `Math.round(x/3)`. Commit Shopify eeaeacf9, **aguardando publicação** junto com o bloco (desligado).
 - Conferido na prévia (?vf_info=b): Adulto e Kids 5–9 ok. Prévia: `bloco-no-site.jpg`.
+- 07/12 ~10h30: **publicado** no ★ PADRÃO (bloco desligado + centavo). Pedro: ligar o A/B **depois do Natal** (lembrete agendado para 27/12 09h, trig_01AhYTGMoTRrrkmLxVLgHkQ4).
+- ⚠️ Os temas que entram depois foram duplicados do ★ PADRÃO em 01–02/12, antes da correção: a cópia que volta em 14/12, 22/12 e 26/12 (169687220443) ainda tem "10x de" em 12 arquivos e não tem o bloco. Dia D (169686139099), Lua Nova (169733456091) e Natal (169742696667) provavelmente também. Levar 3x + centavo (+ bloco desligado na cópia) para os 4, com ok do Pedro.
