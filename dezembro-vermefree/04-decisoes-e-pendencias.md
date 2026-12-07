@@ -32,6 +32,7 @@
 | Data | Quem | Decisão |
 |---|---|---|
 | 07/12 | Pedro | Publicado ★ PADRÃO com bloco Antes de comprar (desligado) e centavo da parcela unificado. **A/B do bloco liga depois do Natal** (27/12) |
+| 07/12 | Pedro | Webinário: só a página da oferta (c9c3f) e a oferta + cupom (6f81f) são dele por enquanto; estáticos de captação e variações de vídeo saem da fila |
 | 06/12 | Pedro | Publicar o ★ PADRÃO com 3x sem juros e começar o bloco "Antes de comprar" |
 | 04/12 | Pedro | Estáticos de captação da live: fazemos sem os ganchos do Otávio, a partir da LP. Perpétuo semana 1 também refeito sem preço |
 | 04/12 | Pedro | **Nenhum anúncio com preço de produto, nem os de campanha** (substitui a decisão de 02/12 que mantinha preço nas campanhas). Foco: dor, benefício, urgência, condição da campanha (% OFF, frete grátis, brinde, limiares de frete/brinde). 12 peças refeitas: Dia D 06/08/09, Lua Nova 05/06/07/11/16/17/18, Natal 04/09 |
