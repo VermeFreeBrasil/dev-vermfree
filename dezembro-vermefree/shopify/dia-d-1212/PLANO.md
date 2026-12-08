@@ -48,3 +48,10 @@ Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00
 - Testado no tema Dia D: Adulto 21 avaliações = páginas 10 + 10 + 1; Kids 5–9 (2 avaliações) sem barra.
 - Falta no ★ PADRÃO: tema publicado não aceita escrita pela API.
 - **Cópia do ★ PADRÃO com a correção (01/12, ok do Pedro):** "★ PADRÃO + todas as avaliações · volta em 14/12" (OnlineStoreTheme/169687220443), duplicada do ★ PADRÃO 169143533787 em 01/12 ~14h15. Recebeu só `vf-jdgm-paginas` (novo) e a linha no fim de `vf-jdgm-rev-media-assets`. Testado: Adulto 10 + 10 + 1, Kids 5–9 sem barra. **É o tema que volta ao ar em 14/12 00h** no lugar do ★ PADRÃO (Supreme). Se alguém mexer no ★ PADRÃO até lá, a mudança precisa ser repetida na cópia.
+
+## Conferência 08/12 (só leitura, antes do Vitor checar em 09/12)
+- Ficha v3 (26/11) igual ao montado, **ainda sem aprovação para execução**.
+- Descontos: 12% OFF (automático) e frete grátis sem mínimo = SCHEDULED, 12/12 00h → 13/12 23h59. Presente15, Quiz 3 kits 15% e Upsell Óleo 15% saem sozinhos em 11/12 23h59 e voltam em 14/12 (lembrete, com ok).
+- Temas: Dia D (169686139099) e a cópia que volta 14/12 (169687220443) já com 3x sem juros (07/12). Publicação no Supreme (12/12 00h e 14/12 00h) é do Pedro: não dá para conferir daqui.
+- Agendados neste chat: conferência 12/12 00h05 e 14/12 00h05 (esta atualizada para esperar a cópia), influenciadoras 5→2% (12/12 00h05) e 2→5% + reativar cupons (14/12 00h05), óleo 12/12 08h/13h/20h, 13/12 10h, final 14/12 09h.
+- LIVEDRW sai 11/12 23h59 (antes do Dia D); ALUNO12 volta 12/12 00h01 (não soma com o 12%: classe pedido sem combinação).
