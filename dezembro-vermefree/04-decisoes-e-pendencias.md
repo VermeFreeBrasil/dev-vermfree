@@ -25,6 +25,9 @@
 | ~~P19~~ | Pedro | ✅ resolvida 06/12 (publicado 07/12) · **Ok para publicar o tema ★ PADRÃO** com "3x sem juros" (commit eab63337) | f643d venceu 04/12 12h | 04/12 |
 | P20 | Pedro | **LP da live** para os 10 estáticos de captação · confirmar data da live (ficha: qui 10/12 20h30) | 0a321 venceu 04/12 14h | 04/12 |
 | ~~P21~~ | Pedro | ✅ feito 07/12 · **Levar o 3x sem juros para os temas de campanha e para a cópia que volta 14/12** (duplicados antes da correção, ainda com "10x") | Dia D entra 12/12 00h | 07/12 |
+| P22 | Vitor | Ficha da oferta do webinário vazia/sem aprovação; tempo da oferta do webinário semanal (356e4) | 15/12 | 07/12 |
+| P23 | Sarah | Quem envia o manual em PDF para quem compra com LIVEDRW? | qui 10/12 | 07/12 |
+| P24 | Vitor | Valor do cupom do direct (83fc4) | qua 09/12 | 07/12 |
 | P18 | Pedro | **Biblioteca de concorrentes (11/12):** fazer só a parte VermeFree com metadados da Biblioteca de Anúncios (sem gancho dos vídeos), ou esperar prints/acesso ao Facebook? | Prazo 11/12 e regra só VermeFree | 07/12 |
 
 ## Decisões tomadas

@@ -81,13 +81,13 @@ Fonte: Alliance, status "a fazer"/"fazendo" com responsável Pedro Lage (244 no 
 | 36 | Site: preparar o teste A/B da loja (levar o código do tema da Revita) | 953c2 | sex 04/12 12h | Em parte: pede o código da Revita (não mexo na Revita); revisar pixels duplicados dá |
 | 37 | Webinário: 10 estáticos de captação (1:1 e 9:16, sem preço, foto do Dr. William) | 0a321 | ⚠️ sex 04/12 14h | Pedro 04/12: fazemos sem os ganchos, a partir da LP que ele vai mandar · fotos já temos |
 | 38 | Webinário: editar as variações dos vídeos | 814d4 | sex 04/12 16h | Não: material bruto chega quinta à noite |
-| 39 | Site: informações de compra do Protocolo | 8083c | sex 04/12 18h | 🟡 07/12: bloco montado no ★ PADRÃO, desligado (liga por configuração: A/B 50/50 ou todos), prévia ?vf_info=b · aguarda ok para publicar e decisão de quando ligar · antes: 🟡 faixa normal 2,8–8,0%/sem (~4,5%); bloco mockado; A/B 50/50 próprio da VermeFree, só no perpétuo |
+| 39 | Site: informações de compra do Protocolo | 8083c | sex 04/12 18h | ✅ marcada 07/12 (bloco publicado desligado, A/B liga 27/12) · antes 🟡 07/12: bloco montado no ★ PADRÃO, desligado (liga por configuração: A/B 50/50 ou todos), prévia ?vf_info=b · aguarda ok para publicar e decisão de quando ligar · antes: 🟡 faixa normal 2,8–8,0%/sem (~4,5%); bloco mockado; A/B 50/50 próprio da VermeFree, só no perpétuo |
 | 40 | Site: informações de compra Kids 2–4 e 5–9 | d8b18 / 4b0d8 | 07/12 | Sim (mesmo bloco) |
 | 41 | Webinário: página da oferta da live + cupom LIVEDRW | c9c3f / 6f81f | 07/12 | Esqueleto sim; ficha chega quinta |
 | 42 | Remarketing: estáticos | 1ed59 | 09/12 | Depende do roteiro do Otávio |
 | 43 | Cupom do direct · níveis no Creator Club | 83fc4 / bdc5f | 09/12 | Dependem do valor do Vitor e do pedido da Fátima |
 | 44 | Growth: dados estruturados · Judge.me (fazendo) · LP comparativa · manifesto | 3afb5 / 4acd4 / e980c / 76679 | 03/12 e 09/12 | Prints seus; LP e manifesto dependem da Sintonia/sócios |
-| 45 | App: corrigir login e link no obrigado | 6a34a | 11/12 | A investigar |
+| 45 | App: corrigir login e link no obrigado | 6a34a | 11/12 | 🟡 07/12 levantamento (`shopify/app-login/LEVANTAMENTO.md`): login sem código, funciona pelo e-mail da compra; falta o link no obrigado (painel Checkout / e-mail / Sarah) |
 | 46 | Novo Protocolo VermeFree: site (nome, banner, PDP) + estáticos | 23526 / b27ee | 14/12 | Layout e troca de nome sim; lista da fórmula vem do Vitor até 11/12 |
 | 47 | Webinário semanal: página de inscrição, oferta, edição da gravação e criativos | ae18e / 356e4 / dc6ff / 1a571 | 14–15/12 | Depois da live |
 | 48 | Dia D: reverter ao perpétuo | c5c6b | 14/12 12h | Lembrete agendável |

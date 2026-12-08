@@ -1,6 +1,6 @@
 # Status · placar do mês
 
-Atualizado em: **07/12/2026** (fila detalhada em `05-fila-de-execucao.md`) (montagem do mês, a partir do Alliance OS).
+Atualizado em: **08/12/2026** (fila detalhada em `05-fila-de-execucao.md`) (montagem do mês, a partir do Alliance OS).
 
 Legenda: ⬜ falta · 🟡 fazendo · ✅ feito · ⛔ travado (depende de alguém) · ⏸️ remarcar · **(mãe)** = tarefa-mãe, só fecha com as filhas fechadas.
 
@@ -15,7 +15,7 @@ A coluna **Status** é o status no Alliance em 26/11. A coluna **Obs** registra 
 | Natal Relâmpago | arquivados 02/12 | 10 | entregue 02/12 · aprovação 21/12 12h | ✅ 10 (sem preço, v2 04/12) |
 | Rotina (só VF) | UGCs fixas | 15 do perpétuo (VF + Botanika, P8) | sex 04/12 18h | ✅ s1 e s2 sem preço (s1 refeita 04/12) · s3 18/12 |
 | **Total campanhas** | **0** | **40** | | ✅ 40 |
-| Webinário Dr. William | variações (10 ganchos × 5 corpos × 2 CTAs) | 10 de captação | sex 04/12 16h e 14h | ⚠️ estáticos aguardam a LP do Pedro · vídeos aguardam brutos |
+| Webinário Dr. William | variações (10 ganchos × 5 corpos × 2 CTAs) | 10 de captação | sex 04/12 16h e 14h | ✅ estáticos fechados (Pedro, 07/12) · vídeos dependem da gravação do Gabriel |
 
 
 ## Herdado de novembro · NÃO FAZER AQUI (chat de novembro)

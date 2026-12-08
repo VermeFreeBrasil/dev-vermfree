@@ -7,7 +7,7 @@ Ao marcar, mover a linha para "Já marcadas".
 
 | Tarefa | Comentário sugerido |
 |---|---|
-| f643d Corrigir informações que se contradizem | (Pedro) 3x sem juros publicado em todo o site em 07/12 (cabeçalho, carrinho, seletores, vitrines, página Kids). Desconto de kit aguarda decisão do Vitor. |
+| (nada pendente em 08/12) | |
 
 ## Quase lá (aprovada, falta um passo de fora)
 
@@ -20,6 +20,7 @@ Ao marcar, mover a linha para "Já marcadas".
 
 | Marcada em | Tarefa |
 |---|---|
+| 07/12 | f643d, a765b, 8083c, d8b18, 4b0d8, 0a321, 6f81f, c9c3f (com comentário) |
 | 04/12 | Entregas v2 sem preço: Dia D (f1de2), Lua Nova (4b948), Natal (66fcd), Perpétuo semana 1 (e054a) · df4a3 página de captura marcada pelo Gabriel |
 | 02/12 noite | Dia D refazer 10 estáticos (f1de2, del-1796241660813) · Lua Nova refazer 20 (4b948, del-1796242574810) · Natal 01–05 novos (66fcd, del-1796243606349 + comentário) — concluídas via entrega |
 | 02/12 | Dia D: estáticos (02094) · oferta (a09bd) · brindes (c29d6) · tema (eaff9, marcado pelo Pedro) |
