@@ -28,6 +28,8 @@
 | P22 | Vitor | Ficha da oferta do webinário vazia/sem aprovação; tempo da oferta do webinário semanal (356e4) | 15/12 | 07/12 |
 | P23 | Sarah | Quem envia o manual em PDF para quem compra com LIVEDRW? | qui 10/12 | 07/12 |
 | P24 | Vitor | Valor do cupom do direct (83fc4) | qua 09/12 | 07/12 |
+| P25 | Vitor/Pedro | **Desconto de kit (5% 2 kits / 10% 3+) voltou em 08/12 19h**: soma com os 12% do Dia D (e campanhas); não soma com cupom de influenciadora. Decidir: pausar kit nas campanhas (sugerido) e se influenciadora soma | sáb 12/12 00h | 08/12 |
+| P26 | Pedro | Confirmar Supreme: Dia D 12/12 00h e cópia "+ todas as avaliações" 14/12 00h | sex 11/12 | 08/12 |
 | P18 | Pedro | **Biblioteca de concorrentes (11/12):** fazer só a parte VermeFree com metadados da Biblioteca de Anúncios (sem gancho dos vídeos), ou esperar prints/acesso ao Facebook? | Prazo 11/12 e regra só VermeFree | 07/12 |
 
 ## Decisões tomadas
