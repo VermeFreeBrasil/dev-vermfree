@@ -9,7 +9,7 @@ Uso:
       --texto1 "..." --texto2 "..." --cor "#1f5c2e" --saida OUT.mp4 [--w 1080 --h 1920] [--dur 13]
 """
 import argparse, subprocess
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 FPS = 30
 FONTE = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
@@ -23,7 +23,7 @@ def cobrir(im, w, h, zoom=1.0, cy=0.5):
     return r.crop((x, y, x + w, y + h))
 
 
-def caixa_texto(txt, largura_max, tam, cor):
+def caixa_texto(txt, largura_max, tam, cor, fundo="#ffffff"):
     f = ImageFont.truetype(FONTE, tam)
     while f.getlength(txt) > largura_max - 2 * int(tam * 0.9) and tam > 20:
         tam -= 2
@@ -34,7 +34,7 @@ def caixa_texto(txt, largura_max, tam, cor):
     bw, bh = tw + 2 * pad_x, asc + desc + 2 * pad_y
     im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle((0, 0, bw - 1, bh - 1), radius=bh // 2, fill=(255, 255, 255, 240))
+    d.rounded_rectangle((0, 0, bw - 1, bh - 1), radius=bh // 2, fill=ImageColor.getrgb(fundo) + (240,))
     d.text((pad_x, pad_y), txt, font=f, fill=cor)
     return im
 
@@ -73,6 +73,8 @@ def main():
     for k in ("hero", "grupo", "final", "logo", "texto1", "texto2", "saida"):
         ap.add_argument("--" + k, required=True)
     ap.add_argument("--cor", default="#1f5c2e")
+    ap.add_argument("--cor1", default=None, help="cor do texto 1 (padrão: --cor)")
+    ap.add_argument("--caixa1", default="#ffffff", help="cor da caixa do texto 1")
     ap.add_argument("--w", type=int, default=1080)
     ap.add_argument("--h", type=int, default=1920)
     ap.add_argument("--dur", type=float, default=13.0)
@@ -90,7 +92,7 @@ def main():
     logo_s = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS)
     lw2 = int(W * 0.55)
     logo_g = logo.resize((lw2, int(logo.height * lw2 / logo.width)), Image.LANCZOS)
-    t1 = caixa_texto(a.texto1, int(W * 0.9), 60 if not quadrado else 52, a.cor)
+    t1 = caixa_texto(a.texto1, int(W * 0.9), 60 if not quadrado else 52, a.cor1 or a.cor, a.caixa1)
     t2 = caixa_texto(a.texto2, int(W * 0.9), 52 if not quadrado else 44, a.cor)
 
     # tempos
