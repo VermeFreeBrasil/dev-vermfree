@@ -8,9 +8,12 @@ Regra: cupom de influenciadora 2% sempre; soma com o desconto de kit (5% em 2 ki
 ## Feito (09/12, teste)
 - JULIACOLARES (DiscountCodeNode/1686139175131): 5% → **2%**, items todos (classe PEDIDO), combina com pedido/produto/frete. Pedro testa no celular com 3 kits.
 
-## Falta (aguarda ok do Pedro depois do teste)
-1. Outros ~32 cupons de influenciadora (classe produto, 5%): mesmo ajuste (2%, items todos). DRANAI e KAMI já são de pedido: só 5% → 2%.
-2. Campanhas (Dia D 1725466575067, Lua Nova 1725728850139, Natal 1725774495963, todas PEDIDO com combina-pedido = não): passar combina-pedido para **sim**, senão o cupom (agora de pedido) não entra nas campanhas.
-3. Para os outros cupons não somarem (com campanha, cupom de influenciadora e kit): 5OFF, ANOVASAUDE10, LIVE8, ALUNO10 (hoje combinam com pedido) e VOLTA, OBRIGADO10 → combina-pedido = não e combina-produto = não.
-4. Apagar/ajustar os lembretes de influenciadora 5%↔2% do Dia D, Lua Nova e Natal.
-5. Pendente separado: kit soma com os 12% do Dia D (pausar kit nas campanhas?).
+## Aplicado (09/12, ok do Pedro: "pode aplicar")
+1. **33 cupons de influenciadora** (os 30 de `../influenciadoras-5pct/LEIA.md` + DRAVANESSALUDWIG, DRANAI, KAMI): 2%, items todos (classe PEDIDO), combinam com pedido/produto/frete. Sem erro.
+2. **Campanhas** Dia D (1725466575067), Lua Nova (1725728850139), Natal (1725774495963): combina-pedido = sim (o cupom de influenciadora entra junto).
+3. **Travados** (não somam com campanha, cupom de influenciadora nem kit): 5OFF, ANOVASAUDE10, LIVE8, ALUNO10 (frete continua somando) · VOLTA e OBRIGADO10 (frete continua sem somar, como antes).
+4. **Lembretes** de influenciadora 5%↔2% (Dia D, Lua Nova, Natal) reescritos: agora só conferem/reativam os outros cupons; influenciadora não muda mais.
+
+## Ainda aberto
+- Kit (5%/10%, produto, combina-pedido = sim) soma com os 12%/10% das campanhas → pausar nas campanhas? (aguarda decisão)
+- Influenciadora agora também desconta no óleo de alho (pedido inteiro).
