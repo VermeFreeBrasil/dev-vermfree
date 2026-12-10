@@ -73,3 +73,4 @@ Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00
 - Ficaram 6 arquivos `assets/xfer-*.txt` no tema antigo 169686139099 (sem uso; a API não deixa apagar). Pode apagar pelo admin ou ignorar.
 - O tema antigo do Dia D tinha o pixel Parkour **ligado**; o PADRÃO (08/12) e o 5b deixam desligado (igual ao site no ar hoje).
 - ⚠️ Lua Nova (169733456091) e Natal (169742696667) também foram feitos sobre o ★ PADRÃO antigo: mesma situação, refazer sobre o PADRÃO (08/12) antes de 15/12.
+- **10/12 noite (Pedro):** no tema 5b, o montador "Monte o pedido da casa" da home saiu; no lugar entrou a vitrine "Mais Vendidos" do PADRÃO (08/12) com visual do Dia D (cards escuros, selo e preço em vermelho, -12%, botão verde). A seção #vf-protocolos é movida para dentro de #ve-monte por script (os botões "Comprar" que apontam para #ve-monte continuam funcionando). Parcela da vitrine arredondada (101,79). Commit 1fd92343.
