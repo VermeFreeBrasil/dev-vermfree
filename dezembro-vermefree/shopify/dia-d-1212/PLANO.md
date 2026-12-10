@@ -55,3 +55,12 @@ Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00
 - Temas: Dia D (169686139099) e a cópia que volta 14/12 (169687220443) já com 3x sem juros (07/12). Publicação no Supreme (12/12 00h e 14/12 00h) é do Pedro: não dá para conferir daqui.
 - Agendados neste chat: conferência 12/12 00h05 e 14/12 00h05 (esta atualizada para esperar a cópia), influenciadoras 5→2% (12/12 00h05) e 2→5% + reativar cupons (14/12 00h05), óleo 12/12 08h/13h/20h, 13/12 10h, final 14/12 09h.
 - LIVEDRW sai 11/12 23h59 (antes do Dia D); ALUNO12 volta 12/12 00h01 (não soma com o 12%: classe pedido sem combinação).
+
+## Conferência 10/12 (só leitura, pedido do Pedro)
+- **Descontos ok:** 12% (ORDER, todos os itens) e frete grátis sem mínimo SCHEDULED 12/12 00h → 13/12 23h59. Presente15, QUIZ15 e OLEO20 saem 11/12 23h59. LIVEDRW 10/12 21h → 11/12 23h59. ALUNO12 pausado (volta 12/12 00h01, 12% classe produto, não soma).
+- **Somam com os 12%:** 33 cupons de influenciadora (2%, pedido) ✅ ficha · **descontos de kit 5% (2) e 10% (3+)** (produto, ativos desde 08/12) ⚠️ fora da ficha.
+- **Não somam (fica o maior):** 5OFF, LIVE8, ANOVASAUDE10, ALUNO10, VOLTA, VOLTA5, VOLTA10-*, OBRIGADO10, AVALIEI5/10, VERMEFREE10 (até 13/12), QUIZ10, QUIZ12 (12%, até 14/12), ALUNO12, bump do óleo 15%, CASA5.
+- **Preços:** Adulto 347 → 305,36 (3x 101,79) · Kids 2–4 270 → 237,60 · Kids 5–9 389 → 342,32 · Família 1.150 → 1.012,00. Tema Dia D mostra 3 un. = R$ 916,08 e 5 un. = R$ 1.526,80 (12%), mas o checkout cobraria 10% do kit + 12% = R$ 824,47 e R$ 1.374,12: o site mostra um valor e o checkout cobra outro.
+- **Contador:** antes de 12/12 conta até a abertura; de 12/12 00h conta até 13/12 23h59:59. Ok.
+- ⚠️ **Tema no ar mudou:** desde 08/12 ~19h o MAIN é "PADRÃO (08/12)" (169970335963), criado fora deste chat, com ~20 arquivos diferentes do ★ PADRÃO (home com "Mais Vendidos", barra de anúncio, PDP, templates). O tema do Dia D e a cópia que volta 14/12 (169687220443) foram feitos sobre o ★ PADRÃO de 07/12 e **não têm essas mudanças**. Voltar a cópia em 14/12 desfaria o trabalho de 08/12.
+- Supreme (agendamento dos temas) não dá para conferir daqui.
