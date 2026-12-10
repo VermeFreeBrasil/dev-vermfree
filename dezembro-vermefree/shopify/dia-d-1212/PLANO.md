@@ -64,3 +64,12 @@ Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00
 - **Contador:** antes de 12/12 conta até a abertura; de 12/12 00h conta até 13/12 23h59:59. Ok.
 - ⚠️ **Tema no ar mudou:** desde 08/12 ~19h o MAIN é "PADRÃO (08/12)" (169970335963), criado fora deste chat, com ~20 arquivos diferentes do ★ PADRÃO (home com "Mais Vendidos", barra de anúncio, PDP, templates). O tema do Dia D e a cópia que volta 14/12 (169687220443) foram feitos sobre o ★ PADRÃO de 07/12 e **não têm essas mudanças**. Voltar a cópia em 14/12 desfaria o trabalho de 08/12.
 - Supreme (agendamento dos temas) não dá para conferir daqui.
+
+## Ajustes de 10/12 à tarde (ok do Pedro)
+- **Descontos de kit pausados no Dia D:** 1656398315739 (10% 3+) e 1704147189979 (5% 2) com endsAt 12/12 02:59:59Z. Religar 14/12 00h01 (lembrete trig_012uSyAV5sVsc7w8HTxHtJz1, endsAt null). Assim o checkout bate com o tema (12% em 1, 3 e 5 unidades).
+- **Tema novo do Dia D:** "5b · Dia D (sobre PADRÃO 08/12) · publicar 12/12 00h" (OnlineStoreTheme/170065199323), duplicado do tema no ar "PADRÃO (08/12)" (169970335963) + Dia D: vf-1111-promo/kits/cart, vf-diad-vermelho, vf-sem-datas-lua, vf-jdgm-paginas (+ render em vf-jdgm-rev-media-assets), parcela 3x arredondada em vf-kit-selector/vf-protocolos-velaris/page.protocolos-kids, "Mais Vendidos" da home com 12% riscado. Commit 9ed93dc1. Prévia conferida (home e PDP Adulto).
+- **Supreme:** 12/12 00h publicar o **5b** (não o "5 · Dia D" antigo 169686139099) · 14/12 00h voltar o **PADRÃO (08/12)** (169970335963), não a cópia 169687220443.
+- Conferências 12/12 e 14/12 e o lembrete pós Dia D atualizados com os temas novos.
+- Ficaram 6 arquivos `assets/xfer-*.txt` no tema antigo 169686139099 (sem uso; a API não deixa apagar). Pode apagar pelo admin ou ignorar.
+- O tema antigo do Dia D tinha o pixel Parkour **ligado**; o PADRÃO (08/12) e o 5b deixam desligado (igual ao site no ar hoje).
+- ⚠️ Lua Nova (169733456091) e Natal (169742696667) também foram feitos sobre o ★ PADRÃO antigo: mesma situação, refazer sobre o PADRÃO (08/12) antes de 15/12.
