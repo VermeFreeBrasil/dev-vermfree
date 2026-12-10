@@ -29,6 +29,7 @@
 | P23 | Sarah | Quem envia o manual em PDF para quem compra com LIVEDRW? | qui 10/12 | 07/12 |
 | P24 | Vitor | Valor do cupom do direct (83fc4) | qua 09/12 | 07/12 |
 | P25 | Vitor/Pedro | **Desconto de kit (5% 2 kits / 10% 3+) voltou em 08/12 19h**: soma com os 12% do Dia D (e campanhas); não soma com cupom de influenciadora. Decidir: pausar kit nas campanhas (sugerido) e se influenciadora soma | sáb 12/12 00h | 08/12 |
+| P27 | Pedro | **Brinde da live em dobro?** Outro chat criou em 09/12 23h35 o agendamento "Brinde Óleo de Alho · 20 primeiros LIVEDRW" (edita o pedido e adiciona o óleo, tag brinde-oleo-alho-live). Este chat já tem as rodadas da live (tag brinde-live-oleo). Manter só um | qui 10/12 20h | 10/12 |
 | P26 | Pedro | Confirmar Supreme: Dia D 12/12 00h e cópia "+ todas as avaliações" 14/12 00h | sex 11/12 | 08/12 |
 | P18 | Pedro | **Biblioteca de concorrentes (11/12):** fazer só a parte VermeFree com metadados da Biblioteca de Anúncios (sem gancho dos vídeos), ou esperar prints/acesso ao Facebook? | Prazo 11/12 e regra só VermeFree | 07/12 |
 
@@ -36,6 +37,7 @@
 
 | Data | Quem | Decisão |
 |---|---|---|
+| 09/12 | Pedro (grupo: Vanessa, Gabriel) | **Opção C:** influenciadora 2% fixo no pedido, somando com kit, campanhas e frete; demais cupons não somam com campanha nem com kit. Aplicada 09/12 |
 | 07/12 | Pedro | Publicado ★ PADRÃO com bloco Antes de comprar (desligado) e centavo da parcela unificado. **A/B do bloco liga depois do Natal** (27/12) |
 | 07/12 | Pedro | LIVEDRW: 10% em todos os produtos, 10/12 21h a **sex 11/12 23h59**; óleo para os 20 primeiros pelo método do Dia D (ok antecipado das rodadas). Estáticos de captação (0a321) marcados feitos por decisão dele |
 | 07/12 | Pedro | Webinário: só a página da oferta (c9c3f) e a oferta + cupom (6f81f) são dele por enquanto; estáticos de captação e variações de vídeo saem da fila |
