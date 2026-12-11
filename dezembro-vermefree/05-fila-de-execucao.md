@@ -108,3 +108,5 @@ Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrad
 
 **09/12:** influenciadoras opção C aplicada (2% no pedido, somam com kit e campanhas; outros cupons travados; lembretes reescritos). Ainda aberto: pausar desconto de kit nas campanhas (P25) e teste de carrinho real.
 **10/12 (abertura):** Alliance sem tarefa nova, mudada ou arquivada desde 09/12. Atrasadas: 3afb5/4acd4 (prints), nota fiscal (iv9t8), A/B rotina (9ddf3/5a455, só depois do Natal), LP comparativa/manifesto/mãe Growth (e980c/76679/520da, Sintonia/sócios), cupom do direct (83fc4, Vitor), escada Creator Club (bdc5f, Fátima), remarketing (1ed59, Otávio). Vencem 11/12 18h: app (6a34a) e UGCs fixas (9n6lr, brutos chegam hoje). ⚠️ agendamento duplicado do brinde da live (ver diário 09/12, P27).
+
+**10/12:** Dia D conferido; kit pausado; tema 5b (170065199323) pronto. **11/12 16h:** sessão voltou; brinde da live: 5 pedidos pagos com LIVEDRW marcados (tags brinde-live-oleo + brinde-oleo-alho-live e nota).

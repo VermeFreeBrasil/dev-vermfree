@@ -37,6 +37,7 @@
 
 | Data | Quem | Decisão |
 |---|---|---|
+| 10/12 | Pedro | Pausar os descontos de kit no Dia D (volta 14/12 00h01). Tema do Dia D refeito sobre o PADRÃO (08/12) ("5b"), com a vitrine Mais Vendidos no lugar do montador. Supreme: 12/12 0h publicar o 5b; 14/12 0h voltar o PADRÃO (08/12) |
 | 09/12 | Pedro (grupo: Vanessa, Gabriel) | **Opção C:** influenciadora 2% fixo no pedido, somando com kit, campanhas e frete; demais cupons não somam com campanha nem com kit. Aplicada 09/12 |
 | 07/12 | Pedro | Publicado ★ PADRÃO com bloco Antes de comprar (desligado) e centavo da parcela unificado. **A/B do bloco liga depois do Natal** (27/12) |
 | 07/12 | Pedro | LIVEDRW: 10% em todos os produtos, 10/12 21h a **sex 11/12 23h59**; óleo para os 20 primeiros pelo método do Dia D (ok antecipado das rodadas). Estáticos de captação (0a321) marcados feitos por decisão dele |
