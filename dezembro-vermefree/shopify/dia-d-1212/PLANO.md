@@ -74,3 +74,10 @@ Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00
 - O tema antigo do Dia D tinha o pixel Parkour **ligado**; o PADRÃO (08/12) e o 5b deixam desligado (igual ao site no ar hoje).
 - ⚠️ Lua Nova (169733456091) e Natal (169742696667) também foram feitos sobre o ★ PADRÃO antigo: mesma situação, refazer sobre o PADRÃO (08/12) antes de 15/12.
 - **10/12 noite (Pedro):** no tema 5b, o montador "Monte o pedido da casa" da home saiu; no lugar entrou a vitrine "Mais Vendidos" do PADRÃO (08/12) com visual do Dia D (cards escuros, selo e preço em vermelho, -12%, botão verde). A seção #vf-protocolos é movida para dentro de #ve-monte por script (os botões "Comprar" que apontam para #ve-monte continuam funcionando). Parcela da vitrine arredondada (101,79). Commit 1fd92343.
+
+## Conferência final 11/12 ~16h30 (pedido do Pedro)
+- Descontos: 12% e frete SCHEDULED 12/12 00h → 13/12 23h59 · kit 5%/10% ACTIVE até 11/12 23h59 (pausa ok) · Presente15, QUIZ15, OLEO20 e LIVEDRW terminam 11/12 23h59 · ALUNO12 expirado (volta 12/12 00h01, não soma).
+- Produtos ativos e à venda: Adulto 347, Kids 2–4 270, Kids 5–9 389, Kit Família 1.150 (riscado 1.353). Óleo de alho: **sem estoque no site** (indisponível para venda; estoque −111). O brinde é por tag/nota, não depende do site, mas precisa ter óleo físico (P5, Vitor).
+- Tema 5b: em 11/12 02h49–02h51 outra sessão aplicou as mesmas mudanças no PADRÃO (08/12) e no 5b (carrinho lateral novo, pdp-main, montador, cta-final, theme.liquid…). Comparação arquivo a arquivo: o 5b é igual ao tema no ar, mais só os arquivos do Dia D. theme.liquid ainda renderiza o vf-1111-promo (barra, home, pdp).
+- Link da PDP agora "Ver todos os protocolos com 12% OFF →" (commit 9a1217ad).
+- Carrinho lateral novo (vf-cart-drawer) não tem o visual do Dia D; os descontos automáticos aparecem nele normalmente.
