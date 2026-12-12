@@ -110,3 +110,5 @@ Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrad
 **10/12 (abertura):** Alliance sem tarefa nova, mudada ou arquivada desde 09/12. Atrasadas: 3afb5/4acd4 (prints), nota fiscal (iv9t8), A/B rotina (9ddf3/5a455, só depois do Natal), LP comparativa/manifesto/mãe Growth (e980c/76679/520da, Sintonia/sócios), cupom do direct (83fc4, Vitor), escada Creator Club (bdc5f, Fátima), remarketing (1ed59, Otávio). Vencem 11/12 18h: app (6a34a) e UGCs fixas (9n6lr, brutos chegam hoje). ⚠️ agendamento duplicado do brinde da live (ver diário 09/12, P27).
 
 **10/12:** Dia D conferido; kit pausado; tema 5b (170065199323) pronto. **11/12 16h:** sessão voltou; brinde da live: 5 pedidos pagos com LIVEDRW marcados (tags brinde-live-oleo + brinde-oleo-alho-live e nota).
+
+**12/12 (abertura):** Alliance: novas irz5t (A/B da vez, 14/12) e a4855 (15 estáticos 11/12, marcada feita por outra pessoa). Atrasadas desde 11/12: 6a34a (app: textos no painel, Pedro) e 9n6lr (UGCs fixas; os vídeos da Ludi feitos em 11/12 podem fechar esta tarefa — confirmar).
