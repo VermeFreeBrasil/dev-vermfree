@@ -42,3 +42,4 @@ Escondida, fora do menu, com kit, preço, bônus, botão, contagem até 11/12 23
 - ALUNO12 (12%, DiscountCodeNode/1708558516443) tinha fim em 15/12; endsAt mudado para **qui 10/12 21h00** (para sozinho na abertura do LIVEDRW).
 - Volta agendada (send_later trig_01WC9Vd1KbLSpTteHmAViyKU): sáb 12/12 00h01 → endsAt de novo 15/12 02:59:59Z (fim original).
 - Também existe LIVE8 (8%) ativo; não mexido (menor que o LIVEDRW).
+- 12/12 00h01: ALUNO12 reativado (ACTIVE, fim 15/12 02:59:59Z, como antes). Brinde da live: 8 de 20 na rodada de 11/12 22h (#5228 já com o óleo como item, pelo agendamento do outro chat).
