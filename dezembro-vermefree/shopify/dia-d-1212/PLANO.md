@@ -81,3 +81,4 @@ Lembretes agendados neste chat: 12/12 00h05 (influenciadoras 5%→2%) e 14/12 00
 - Tema 5b: em 11/12 02h49–02h51 outra sessão aplicou as mesmas mudanças no PADRÃO (08/12) e no 5b (carrinho lateral novo, pdp-main, montador, cta-final, theme.liquid…). Comparação arquivo a arquivo: o 5b é igual ao tema no ar, mais só os arquivos do Dia D. theme.liquid ainda renderiza o vf-1111-promo (barra, home, pdp).
 - Link da PDP agora "Ver todos os protocolos com 12% OFF →" (commit 9a1217ad).
 - Carrinho lateral novo (vf-cart-drawer) não tem o visual do Dia D; os descontos automáticos aparecem nele normalmente.
+- 14/12 00h01: descontos de kit (5% e 10%) religados, ACTIVE sem data de fim.
