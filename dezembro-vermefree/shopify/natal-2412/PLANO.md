@@ -19,3 +19,11 @@ Usa o método de `../dia-d-1212/brinde-oleo.md` com a tag brinde-natal-oleo. Rod
 
 ## Criativos
 5 estáticos em `../../criativos/natal-2412/`.
+
+## 15/12 · tema novo "8 · Natal Relâmpago (sobre PADRÃO 08/12) · publicar 24/12 00h" (OnlineStoreTheme/170254237915)
+- Duplicado do 5b (Dia D sobre PADRÃO 08/12: carrinho sem drawer, caixa do óleo no carrinho, Kids legível, Kit Família fora da barra/PDP/menu, vitrine Mais Vendidos, index discount_pct 12/12/12/0). Mesma oferta do Dia D (12%, frete grátis, óleo 100 primeiros).
+- Trocas: "Dia D" → "Natal Relâmpago", 12 e 13/12 → 24 e 25/12, INI 24/12 00h, FIM 25/12 23h59, barra "vem aí" desde 22/12, 🌙 → 🎄, hero "Comece o ano novo leve. 12% OFF nos protocolos, só 48h.", "12% OFF em tudo" → "nos protocolos", FAQ com Kit Família 15% fixo.
+- md5 no servidor: kits 1f841a84 · cart 3e82a457 · vermelho 26aa4aea · promo atualizado (barra do topo) em 15/12.
+- Prévia (?preview_theme_id=170254237915&vf_diad=on): `prints/prev-8-natal-celular.jpg`. Adulto R$ 305,36; Kit Família R$ 1.150 sem desconto.
+- O tema antigo "7 · Natal" (169742696667) NÃO deve ir ao ar. Lembretes de 22/12, 24/12 e 26/12 atualizados para o tema 8 e para voltar ao PADRÃO (08/12).
+- Supreme (Pedro): 24/12 00h publicar o tema 8; 26/12 00h voltar ao PADRÃO (08/12).
