@@ -112,3 +112,6 @@ Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrad
 **10/12:** Dia D conferido; kit pausado; tema 5b (170065199323) pronto. **11/12 16h:** sessão voltou; brinde da live: 5 pedidos pagos com LIVEDRW marcados (tags brinde-live-oleo + brinde-oleo-alho-live e nota).
 
 **12/12 (abertura):** Alliance: novas irz5t (A/B da vez, 14/12) e a4855 (15 estáticos 11/12, marcada feita por outra pessoa). Atrasadas desde 11/12: 6a34a (app: textos no painel, Pedro) e 9n6lr (UGCs fixas; os vídeos da Ludi feitos em 11/12 podem fechar esta tarefa — confirmar).
+
+**14/12:** feitos e marcados: c5c6b, d29da, c29d6 (+ comentário em 6f81f); 2ª live: estáticos (f5216), vídeos (97a81, 3 cortes novos), página de captura (2e4c8), mãe d52d5. Remarketing (1ed59) parado no roteiro do Otávio (P31). Brenda/Otávio recusado (Revita).
+**15/12 (abertura):** tema 6b não publicado (P29). Vencem hoje 18h: página da oferta da 2ª live (8a647) e cupom + brinde da live (b96ef).

@@ -29,6 +29,9 @@
 | P23 | Sarah | Quem envia o manual em PDF para quem compra com LIVEDRW? | qui 10/12 | 07/12 |
 | P24 | Vitor | Valor do cupom do direct (83fc4) | qua 09/12 | 07/12 |
 | P25 | Vitor/Pedro | **Desconto de kit (5% 2 kits / 10% 3+) voltou em 08/12 19h**: soma com os 12% do Dia D (e campanhas); não soma com cupom de influenciadora. Decidir: pausar kit nas campanhas (sugerido) e se influenciadora soma | sáb 12/12 00h | 08/12 |
+| P29 | Pedro | **Tema da Lua Nova não entrou:** às 00h05 de 15/12 o MAIN ainda era PADRÃO (08/12); o 6b (170197745883) segue não publicado. Publicar pelo Supreme ou com ok para este chat | ter 15/12 manhã | 15/12 |
+| P30 | Vitor | **2ª live: tarefas de criativos arquivadas às 15h11 de 14/12** (f5216, 97a81, d52d5). Captação mudou de plano? | ter 15/12 | 14/12 |
+| P31 | Otávio | **Remarketing (1ed59):** roteiro não existe no Drive/Alliance. Quantos estáticos e quais ângulos, ou arquivar | ter 15/12 | 14/12 |
 | P27 | Pedro | **Brinde da live em dobro?** Outro chat criou em 09/12 23h35 o agendamento "Brinde Óleo de Alho · 20 primeiros LIVEDRW" (edita o pedido e adiciona o óleo, tag brinde-oleo-alho-live). Este chat já tem as rodadas da live (tag brinde-live-oleo). Manter só um | qui 10/12 20h | 10/12 |
 | P26 | Pedro | Confirmar Supreme: Dia D 12/12 00h e cópia "+ todas as avaliações" 14/12 00h | sex 11/12 | 08/12 |
 | P18 | Pedro | **Biblioteca de concorrentes (11/12):** fazer só a parte VermeFree com metadados da Biblioteca de Anúncios (sem gancho dos vídeos), ou esperar prints/acesso ao Facebook? | Prazo 11/12 e regra só VermeFree | 07/12 |
