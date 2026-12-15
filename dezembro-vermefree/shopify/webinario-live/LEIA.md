@@ -43,3 +43,8 @@ Escondida, fora do menu, com kit, preço, bônus, botão, contagem até 11/12 23
 - Volta agendada (send_later trig_01WC9Vd1KbLSpTteHmAViyKU): sáb 12/12 00h01 → endsAt de novo 15/12 02:59:59Z (fim original).
 - Também existe LIVE8 (8%) ativo; não mexido (menor que o LIVEDRW).
 - 12/12 00h01: ALUNO12 reativado (ACTIVE, fim 15/12 02:59:59Z, como antes). Brinde da live: 8 de 20 na rodada de 11/12 22h (#5228 já com o óleo como item, pelo agendamento do outro chat).
+
+## 2ª live Dr. William · qui 17/12 20h30 (15/12, ok do Pedro: "usa o LIVEDRW mesmo")
+- LIVEDRW (DiscountCodeNode/1727144591579) reprogramado: SCHEDULED de **qui 17/12 21h00** a **sáb 19/12 23h59:59** (2026-12-18T00:00:00Z → 2026-12-20T02:59:59Z). 10%, agora classe PRODUTO só em Adulto, Kids 2–4, Kids 5–9 e Óleo (**Kit Família fora**, regra do Pedro de 14/12). Não soma com outro desconto de produto/pedido (a Lua Nova 10% roda junto até 21/12: vale o melhor); soma com frete.
+- Brinde: contagem **recomeça** (20 primeiros pagos válidos da janela), tag `brinde-live2-oleo`, nota "🎁 BRINDE 2ª LIVE DR. WILLIAM: enviar 1 óleo de alho". Rodadas (send_later nesta sessão): 17/12 23h · 18/12 10h, 16h, 22h · 19/12 12h, 22h · 20/12 09h30 final (propõe fechar b96ef). O agendamento do outro chat da 1ª live não está ativo.
+- Página vip.vermefree.com.br/oferta: datas trocadas (abre qui 17/12 21h, fecha sáb 19/12 23h59) e frete grátis acima de R$ 299 (regra da Lua Nova, válida até 21/12; 1 kit já ganha frete). gerar.py igual ao index.html. Produção dpl_DLgii2eWri5wxUPaVCTADhpNeUFm (sha1 617354939afa6f81ded8aecd67ec1a0a36040b3b conferido na Vercel).
