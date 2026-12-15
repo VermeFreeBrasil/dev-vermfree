@@ -17,3 +17,8 @@ JULIANA · BRUNA · VICTORIA · FLANADONATO · LUDI · RENATORUSSI · JULIACOLAR
 | MAGNO (0 usos), DEBORAHBOFF (1 uso) | creator **desativada** no Creator Club, cupom **ainda ativo** na Shopify | desconto sem parceria |
 
 Observação: o Creator Club tem 82 creators ativas na VermeFree e a Shopify tem ~35 cupons de creator; várias creators estão sem cupom (ex.: Juliana Francisquini, Bruna Pires Esteves). A ferramenta não lista todas de uma vez; lista completa precisa vir da Fátima.
+
+## Aplicado (15/12, ok do Pedro: "pode ajustar os 4")
+- VERME (1728212631771) e SUZINUTRI (1729262518491): 5% → **2%** (pedido inteiro, soma com pedido/produto/frete). Lidos de volta: ACTIVE, 0.02.
+- MAGNO (1686139076827) e DEBORAHBOFF (1710175027419): **desativados** (discountCodeDeactivate → EXPIRED). Para reativar: discountCodeActivate.
+- Pendente com a Fátima: ligar ANNANICACIO, JUDUARTEMENDES, DREGLIFE, DRGIBRAN e DRAFLAVIA a creators da VermeFree no Creator Club; padrão do Creator Club criar cupom em 5% (deveria ser 2%).
