@@ -20,6 +20,7 @@ Ao marcar, mover a linha para "Já marcadas".
 
 | Marcada em | Tarefa |
 |---|---|
+| 15/12 | 8a647, b96ef, 091d0, rec-…901b12a3 (perpétuo), 9n6lr (feitas com comentário) · 20d16 (só comentário) |
 | 14/12 | c5c6b, d29da, c29d6, f5216, 97a81, 2e4c8, d52d5 (feitas com comentário) · 6f81f (só comentário) |
 | 07/12 | f643d, a765b, 8083c, d8b18, 4b0d8, 0a321, 6f81f, c9c3f (com comentário) |
 | 04/12 | Entregas v2 sem preço: Dia D (f1de2), Lua Nova (4b948), Natal (66fcd), Perpétuo semana 1 (e054a) · df4a3 página de captura marcada pelo Gabriel |

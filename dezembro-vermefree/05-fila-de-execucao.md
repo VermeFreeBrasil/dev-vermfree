@@ -115,3 +115,5 @@ Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrad
 
 **14/12:** feitos e marcados: c5c6b, d29da, c29d6 (+ comentário em 6f81f); 2ª live: estáticos (f5216), vídeos (97a81, 3 cortes novos), página de captura (2e4c8), mãe d52d5. Remarketing (1ed59) parado no roteiro do Otávio (P31). Brenda/Otávio recusado (Revita).
 **15/12 (abertura):** tema 6b não publicado (P29). Vencem hoje 18h: página da oferta da 2ª live (8a647) e cupom + brinde da live (b96ef).
+
+**15/12 (fim):** feitos: tema 6b publicado (Pedro) + home "nos protocolos"; 2ª live (LIVEDRW 17–19/12 sem Kit Família, 7 rodadas do óleo, página da oferta); tabela de dose (doc para Sintonia); 30 estáticos de dor no Drive; vídeos da Ludi; cupons creators (VERME/SUZINUTRI 2%, MAGNO/DEBORAHBOFF desativados); tema 8 Natal + 5 lembretes corrigidos. Abertos: 1ed59 remarketing (Otávio), 83fc4 cupom do direct (Vitor), 20d16 cupons (Fátima), fdf28 vídeos creators (Fátima), irz5t A/B (pós-Natal).
