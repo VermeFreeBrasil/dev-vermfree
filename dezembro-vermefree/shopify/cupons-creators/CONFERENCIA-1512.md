@@ -22,3 +22,14 @@ Observação: o Creator Club tem 82 creators ativas na VermeFree e a Shopify tem
 - VERME (1728212631771) e SUZINUTRI (1729262518491): 5% → **2%** (pedido inteiro, soma com pedido/produto/frete). Lidos de volta: ACTIVE, 0.02.
 - MAGNO (1686139076827) e DEBORAHBOFF (1710175027419): **desativados** (discountCodeDeactivate → EXPIRED). Para reativar: discountCodeActivate.
 - Pendente com a Fátima: ligar ANNANICACIO, JUDUARTEMENDES, DREGLIFE, DRGIBRAN e DRAFLAVIA a creators da VermeFree no Creator Club; padrão do Creator Club criar cupom em 5% (deveria ser 2%).
+
+## 16/12 · cupons de influenciadora não somam mais entre si
+
+- Problema: o pedido #5296 usou 5 cupons de influenciadora ao mesmo tempo (JULIACOLARES, LUDI, FLANADONATO, OSVALDO, JULIANA). Pagou R$ 772,75 quando deveria ter pago uns R$ 841, uma perda de cerca de R$ 68.
+- Causa: os cupons são da classe "pedido" e estavam com "combina com outros descontos de pedido" ligado.
+- Correção, aprovada pelo Pedro: nos 35 cupons de influenciadora (33 ativos, mais MAGNO e DEBORAHBOFF, que estão expirados), "combina com pedido" foi desligado. "Combina com produto" e "combina com frete" continuam ligados.
+- Resultado:
+  - o cliente usa **1 cupom de influenciadora por pedido**;
+  - o cupom continua somando com a Lua Nova, os kits, o LIVEDRW, o Natal e o frete grátis.
+- Conferência: nenhum cupom de pedido ativo na loja combina com outro cupom de pedido (5OFF, VOLTA, ALUNO10, LIVE8 e os demais já estavam desligados).
+- Atenção: cupom novo criado pelo Creator Club vem com "combina com pedido" ligado e 5%. Ao aparecer, ajustar para 2% e desligar a combinação.
