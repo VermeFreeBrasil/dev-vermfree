@@ -48,3 +48,15 @@ Escondida, fora do menu, com kit, preço, bônus, botão, contagem até 11/12 23
 - LIVEDRW (DiscountCodeNode/1727144591579) reprogramado: SCHEDULED de **qui 17/12 21h00** a **sáb 19/12 23h59:59** (2026-12-18T00:00:00Z → 2026-12-20T02:59:59Z). 10%, agora classe PRODUTO só em Adulto, Kids 2–4, Kids 5–9 e Óleo (**Kit Família fora**, regra do Pedro de 14/12). Não soma com outro desconto de produto/pedido (a Lua Nova 10% roda junto até 21/12: vale o melhor); soma com frete.
 - Brinde: contagem **recomeça** (20 primeiros pagos válidos da janela), tag `brinde-live2-oleo`, nota "🎁 BRINDE 2ª LIVE DR. WILLIAM: enviar 1 óleo de alho". Rodadas (send_later nesta sessão): 17/12 23h · 18/12 10h, 16h, 22h · 19/12 12h, 22h · 20/12 09h30 final (propõe fechar b96ef). O agendamento do outro chat da 1ª live não está ativo.
 - Página vip.vermefree.com.br/oferta: datas trocadas (abre qui 17/12 21h, fecha sáb 19/12 23h59) e frete grátis acima de R$ 299 (regra da Lua Nova, válida até 21/12; 1 kit já ganha frete). gerar.py igual ao index.html. Produção dpl_DLgii2eWri5wxUPaVCTADhpNeUFm (sha1 617354939afa6f81ded8aecd67ec1a0a36040b3b conferido na Vercel).
+
+### Teste da 2ª live (16/12)
+- Página de oferta: testada no celular em modo prévia (?previa=1). Os botões de 1, 2 e 3 kits levam ao carrinho com LIVEDRW e mostram R$ 312,30, 624,60 e 936,90. Frete grátis aparece em todos, o contador fecha sábado 19/12 23h59 e não há erro na página.
+- LIVEDRW está agendado de 18/12 00:00Z a 20/12 02:59:59Z, com 10% nos 4 produtos (Kit Família fora). Combina só com o frete.
+- Produto Adulto: R$ 347, ativo, vendendo.
+- Lua Nova (10% automático) vai até 22/12 e não soma com o LIVEDRW. O cliente paga 10% de qualquer jeito, mas o checkout pode avisar "não foi possível usar LIVEDRW". O preço fica certo. Há um lembrete para conferir no carrinho às 21h05 de 17/12.
+- Cupom de influenciadora não soma com o LIVEDRW (os dois não combinam com desconto de pedido).
+- Rodadas do brinde de óleo (tag brinde-live2-oleo, 20 primeiros):
+  - 17/12 23h;
+  - 18/12 10h, 16h e 22h;
+  - 19/12 12h e 22h;
+  - conferência final 20/12 09h30.
