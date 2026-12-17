@@ -50,3 +50,20 @@ Contraindicado (site, Kids): crianças com sensibilidade ao álcool; na dúvida,
 8. **Silimarina:** "após o café e após o jantar" (página) e "manhã e noite" (resumo). Confirmar "após as refeições".
 
 Depois da validação: atualizar as 3 páginas (tarefas de teste da tabela de dose do Protocolo, Kids 2–4 e Kids 5–9) e corrigir o texto do Kit Família.
+
+## Versão das páginas · estrutura pronta em 17/12 (tarefas 1c8f7, edfde, 09f6d, mãe 8eaa0)
+
+- **Onde:** tema PADRÃO (08/12) (169970335963), o que volta ao ar em 26/12. Commit 9a6b0866.
+- **Snippet** `vf-dose-tabela`, renderizado no topo de `vf-pdp-como-tomar` (Adulto) e `vf-pdp-como-tomar-kids` (Kids 2–4 e 5–9). O bloco "Quanto e quando tomar" tem:
+  - tabela de dose por fase (Adulto) ou por idade (Kids), com os passos das 2 tinturas;
+  - "Nos primeiros dias" e "Quem não pode tomar", copiados do FAQ atual de cada produto;
+  - aviso do app.
+- **Desligado** (`assign modo = 'off'`). Prévia: `?vf_dose=b` na URL do produto (com `preview_theme_id=169970335963`).
+- **Teste A/B:**
+  - `ab` divide 50/50 e grava `_vf_ab_dose` no carrinho;
+  - `all` mostra para todos;
+  - ligar só depois da validação da Sintonia e no intervalo sem campanha.
+- **Falta:**
+  - (1) a Sintonia validar os números e os 8 pontos acima, e eu trocar no snippet;
+  - (2) anotar em cada subtarefa a faixa normal de conversão e de reembolso por idade errada dos períodos sem campanha;
+  - (3) corrigir o texto da Ornitina no Kit Família.
