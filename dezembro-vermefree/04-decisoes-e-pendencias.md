@@ -29,6 +29,8 @@
 | P23 | Sarah | Quem envia o manual em PDF para quem compra com LIVEDRW? | qui 10/12 | 07/12 |
 | P24 | Vitor | Valor do cupom do direct (83fc4) | qua 09/12 | 07/12 |
 | P25 | Vitor/Pedro | **Desconto de kit (5% 2 kits / 10% 3+) voltou em 08/12 19h**: soma com os 12% do Dia D (e campanhas); não soma com cupom de influenciadora. Decidir: pausar kit nas campanhas (sugerido) e se influenciadora soma | sáb 12/12 00h | 08/12 |
+| P34 | Pedro | **Estoque do óleo de alho em −126** na Shopify (vende com CONTINUE). Confirmar o estoque físico antes do brinde da live (17–19/12) e do Natal | qui 17/12 | 16/12 |
+| P35 | Fátima | **Links de indicação da aula:** conferir a planilha (15 creators que venderam em nov/dez) e mandar a cada uma antes da aula de 17/12 20h30; conferir o cadastro da Sabrina Ferreira (cupom DRROBSON) | qui 17/12 18h | 16/12 |
 | P32 | Fátima | **Cupons no Creator Club:** ligar ANNANICACIO, JUDUARTEMENDES, DREGLIFE, DRGIBRAN e DRAFLAVIA a creators da VermeFree; Creator Club cria cupom novo em 5% (regra 2%) | sex 18/12 | 15/12 |
 | P33 | Sintonia (via Vitor) | **Tabela de dose:** 8 pontos (faixas 3 e 6 anos, Ornitina 3x no Kit Família, dose do óleo) — doc 1oIR09qTlD-f5CaPPGnxQcyk3nC8zHHctHNg6xPTzJ98 | — | 15/12 |
 | P29 | Pedro | ~~Resolvida 15/12 (Pedro publicou)~~ **Tema da Lua Nova não entrou:** às 00h05 de 15/12 o MAIN ainda era PADRÃO (08/12); o 6b (170197745883) segue não publicado. Publicar pelo Supreme ou com ok para este chat | ter 15/12 manhã | 15/12 |
