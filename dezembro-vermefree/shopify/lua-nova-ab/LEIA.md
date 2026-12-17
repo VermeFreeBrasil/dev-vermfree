@@ -9,7 +9,8 @@ Motivo: dezembro é o pior mês de conversão desde o lançamento. A ideia é te
   - botões de comprar vermelhos;
   - PDP: 10% em 1, 2 ou 3 kits (desconto de kit pausado na Lua Nova); frete grátis acima de R$ 299;
   - carrinho: régua de frete em R$ 299, sem o aviso de desconto de kit.
-  - banner vermelho "As promoções desta semana" logo antes do bloco dos médicos, na home e nas PDPs do Adulto e dos Kids (snippet `vf-lua-banner`, render no topo de `vf-curadoria`, commit 5778d212): 10% OFF, frete grátis acima de R$ 299 e manual em PDF acima de R$ 500, com contagem e botão;
+  - banner em imagem feito no Higgsfield (17/12; arquivos da Shopify vf-lua-nova-banner-desktop.jpg 2240x960 e vf-lua-nova-banner-mobile.jpg 1080x1350), no lugar do banner em código;
+  - (antes) banner vermelho "As promoções desta semana" logo antes do bloco dos médicos, na home e nas PDPs do Adulto e dos Kids (snippet `vf-lua-banner`, render no topo de `vf-curadoria`, commit 5778d212): 10% OFF, frete grátis acima de R$ 299 e manual em PDF acima de R$ 500, com contagem e botão;
   - Kit Família fica fora (15% fixo).
   - Tudo marcado com `LUA-CLEAN` no código, e o snippet novo é `vf-lua-clean`.
   - `?vf_lua=off` esconde a promoção para teste.
