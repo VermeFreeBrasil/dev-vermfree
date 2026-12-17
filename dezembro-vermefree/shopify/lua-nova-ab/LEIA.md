@@ -25,3 +25,7 @@ Motivo: dezembro é o pior mês de conversão desde o lançamento. A ideia é te
   - a prévia do tema 9 segue ao navegar, sem barra de prévia;
   - carrinho com R$ 312,30 (Lua Nova aplicada) e atributo B;
   - o checkout abre normal.
+- **Publicado em 17/12, por volta das 15h15** (ok do Pedro), com o tema 6b republicado com `vf-ab-split`.
+  - Teste no site real: 12 visitantes novos ficaram 4 em A e 8 em B. O sorteio é aleatório e o cookie fica.
+  - Um visitante do grupo B continua no tema 9 na PDP e no carrinho, que é marcado B. O grupo A tem o carrinho marcado A.
+- Lembretes: parcial em 19/12 às 10h13 e resultado final em 22/12 às 10h13.
