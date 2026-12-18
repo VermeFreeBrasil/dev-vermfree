@@ -39,3 +39,12 @@ Planilha: "Painel [Criativos] — Webinário Semanal" (1PRfJJTp0QE7Wjc7gPl_jjAjb
 - O horário continua 20h30? Texto "Próxima terça-feira · 20h30" (igual aos estáticos e à página)?
 - Quantos novos ele quer (sugestão: 3 vídeos + 5 estáticos)?
 - O CTA1 "chance de suplemento grátis" dos AD021–AD036 vale?
+
+## 1ª entrega (18/12): 3 vídeos com terça, aguardando aprovação do Pedro
+- Mesma montagem dos cortes da 2ª live: corpo do Dr. William + cartela de 4,5 s, agora "Próxima terça-feira · 20h30". Template em scratchpad/live2/terca/card.html.
+- Os corpos não citam dia (conferido nos frames e na transcrição).
+- Arquivos (1080p, scratchpad/live2/terca):
+  - AD037_01_DrWilliam_AULA_VID_TOPO_METODO_N (ORDEM, 44,9 s);
+  - AD038_01_DrWilliam_AULA_VID_TOPO_SEM-EXPLICACAO_N (EXAME, 41,9 s);
+  - AD039_01_DrWilliam_AULA_VID_TOPO_SINAIS_N (SINAIS, 49,2 s).
+- Falta, depois do ok: subir no Drive (720p pelo limite de 7 MB do conector, ou 1080p com o DRIVE_UPLOAD_TOKEN), registrar no Gerador e avisar o Otávio.
