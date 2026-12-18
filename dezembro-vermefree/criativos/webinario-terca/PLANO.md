@@ -1,0 +1,41 @@
+# Captação do webinário semanal: ads de terça (pedido do Otávio, 18/12)
+
+Pedido (áudio do Otávio):
+- trocar os ads que falam "quinta" para "terça", sem data específica, porque a captação roda sempre;
+- criar outros parecidos com eles, para teste.
+
+Planilha: "Painel [Criativos] — Webinário Semanal" (1PRfJJTp0QE7Wjc7gPl_jjAjbiu2gIKe43CCVsYswXCU), aba Gerador. Próximo número livre: AD037. Produto AULA, nomenclatura na aba Regras.
+
+## O que já existe
+- **Estáticos AD011–AD020:**
+  - versão _01 já diz "Próxima terça-feira · 20h30" (sem data). Conferido no AD011_01 e no AD012_01;
+  - versão _02 diz "quinta" (2ª live). Pronto para usar: não precisa editar.
+- **Vídeos AD021–AD036** (VF-DRWILLIAM g1–g4 × c1–c4 × cta1/2):
+  - não citam dia;
+  - o CTA1 promete "chance de suplemento grátis" (não está na ficha). Ponto para o Otávio ou o Vitor confirmar.
+- **3 cortes da 2ª live** (VF-LIVE2-DRWILLIAM ORDEM 45s, EXAME 42s, SINAIS 49s, Drive 1AaLpli86hLf5mk0GZxplZqJdoKgP3GDK): a cartela final diz "Quinta, 17/12 · 20h30". **São estes que precisam virar terça.** Ainda não estão na planilha.
+- Página de captura aula.vermefree.com.br já diz "Próxima terça-feira às 20h30".
+- Brutos do Dr. William: 8 dos 32 vídeos em scratchpad/live2/vid (o resto no Drive). Cartela em scratchpad/live2/card.
+
+## Plano
+1. **3 cortes da live → terça (1ª entrega para aprovação).** Mesma montagem, com a cartela "Aula gratuita e ao vivo · Próxima terça-feira · 20h30". Viram AD037 (ORDEM · METODO), AD038 (EXAME · SEM-EXPLICACAO) e AD039 (SINAIS · SINAIS), todos _01 N.
+2. **Novos vídeos parecidos (3 a 5):** só falas do Dr. William, ganchos e corpos ainda não usados nos cortes, a mesma cartela de terça e sem "suplemento grátis". Exemplos:
+   - G3 (avós de 6 em 6 meses) + C4 (2 fases);
+   - G4 (200 mil ovos) + C3 (exame de 1 amostra);
+   - G1 (tudo normal) + C2 (vermífugo de farmácia).
+3. **Novos estáticos parecidos (5):** mesmo visual dos AD011–AD020 e copy só das falas do Dr. William / estáticos aprovados. Ângulos ainda não usados na captação:
+   - ROTINA (de 6 em 6 meses);
+   - COMPARACAO (vermífugo de farmácia age em poucos tipos);
+   - CURIOSIDADE (200 mil ovos por dia);
+   - SEM-EXPLICACAO (exame de 1 amostra);
+   - PRATICIDADE.
+   Formatos: 4:5 e 9:16.
+4. **Entrega:**
+   - Drive, subpasta nova "Terça · captação perpétua" em [13] Webinário Semanal;
+   - linhas no Gerador (com ok);
+   - mensagem pronta para o Otávio.
+
+## A confirmar
+- O horário continua 20h30? Texto "Próxima terça-feira · 20h30" (igual aos estáticos e à página)?
+- Quantos novos ele quer (sugestão: 3 vídeos + 5 estáticos)?
+- O CTA1 "chance de suplemento grátis" dos AD021–AD036 vale?
