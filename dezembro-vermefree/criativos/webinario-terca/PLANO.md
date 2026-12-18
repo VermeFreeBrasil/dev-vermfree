@@ -48,3 +48,7 @@ Planilha: "Painel [Criativos] — Webinário Semanal" (1PRfJJTp0QE7Wjc7gPl_jjAjb
   - AD038_01_DrWilliam_AULA_VID_TOPO_SEM-EXPLICACAO_N (EXAME, 41,9 s);
   - AD039_01_DrWilliam_AULA_VID_TOPO_SINAIS_N (SINAIS, 49,2 s).
 - Falta, depois do ok: subir no Drive (720p pelo limite de 7 MB do conector, ou 1080p com o DRIVE_UPLOAD_TOKEN), registrar no Gerador e avisar o Otávio.
+- v2 (18/12, pedido do Pedro): o "Eu sou o Dr. William Araújo" cortado seco para a cartela ficava ruim.
+  - Os vídeos agora terminam na frase anterior, cortados em 39,55 s / 27,50 s (b2) / 43,30 s, com 0,2 s de fade no áudio.
+  - Entram na cartela com transição de 0,5 s.
+  - Durações: 43,6 s / 40,4 s / 47,3 s.
