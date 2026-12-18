@@ -41,7 +41,7 @@ cards = f'''      <div class="prod">
             <div class="eco">Você economiza <b data-xeco>{brl(ADULTO_CENTS - p1)}</b></div>
             <div class="frete" data-xfrete hidden>🚚 Frete grátis neste pedido</div>
           </div>
-          <a class="btn buy" data-buy href="https://vermefree.com.br/cart/{ADULTO_VID}:1?discount=LIVEDRW">QUERO MEU PROTOCOLO</a>
+          <a class="btn buy" data-buy href="https://vermefree.com.br/cart/{ADULTO_VID}:1?discount=LIVEDRW&attributes%5Borigem%5D=live2-drwilliam">QUERO MEU PROTOCOLO</a>
           <p class="urg">⏰ Termina sábado, 19/12 às 23h59 · faltam <span data-cdtxt></span></p>
           <p class="mini">🧄 Óleo de alho de brinde só para os 20 primeiros pedidos · 📘 Manual em PDF em todo pedido</p>
         </div>
@@ -62,7 +62,7 @@ HTML = r'''<!doctype html>
   Oferta: cupom LIVEDRW, 10% em tudo, de qui 17/12 21h a sáb 19/12 23h59 (2ª live; 1ª live foi 10 a 11/12) (America/Sao_Paulo).
   Antes das 21h de 17/12 a página mostra só "a oferta abre durante a aula" (a ficha proíbe preço antes do pitch).
   Prévia antes da hora: ?previa=1 . Depois de 19/12 23h59: "a oferta da aula terminou".
-  Botão: https://vermefree.com.br/cart/48772143415515:QTD?discount=LIVEDRW (checkout com o cupom aplicado).
+  Botão: https://vermefree.com.br/cart/48772143415515:QTD?discount=LIVEDRW&attributes%5Borigem%5D=live2-drwilliam (checkout com o cupom aplicado).
   07/12 (Pedro): só o Protocolo Adulto, com seletor de 1, 2 ou 3 kits. Preço fixo aqui (Adulto 347); se mudar na loja, gerar de novo.
 -->
 <script>
@@ -323,7 +323,7 @@ body{padding-bottom:76px}
     q('[data-xfull]').textContent='de '+r.dataset.full; q('[data-xpor]').textContent=r.dataset.por; q('[data-xparc]').textContent=r.dataset.parc;
     q('[data-xfrete]').hidden=r.dataset.frete!=='1'; q('[data-xeco]').textContent=r.dataset.eco;
     var sp=q('[data-sparc]'); if(sp) sp.textContent='3x de '+r.dataset.parc;
-    buy.href='https://vermefree.com.br/cart/48772143415515:'+r.value+'?discount=LIVEDRW';}
+    buy.href='https://vermefree.com.br/cart/48772143415515:'+r.value+'?discount=LIVEDRW&attributes%5Borigem%5D=live2-drwilliam';}
   all('input[name=kits]').forEach(function(i){i.addEventListener('change',sel)}); sel();
   if(buy) buy.addEventListener('click',function(){var r=q('input[name=kits]:checked');
     try{fbq('track','InitiateCheckout',{content_name:'Protocolo VermeFree Adulto',num_items:+(r?r.value:1),currency:'BRL'})}catch(e){}
