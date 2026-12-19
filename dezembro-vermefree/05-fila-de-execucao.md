@@ -121,3 +121,5 @@ Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrad
 **16/12 (fim):** feitos: cupons de influenciadora não somam mais entre si (35 cupons, erro do #5296); teste da 2ª live (página, LIVEDRW, rodadas do óleo); plano e planilha de rastreio de indicação da aula (Fátima). Pendentes: UGCs fixas (rec-…0c74d39c, sex 18/12 18h, brutos chegam hoje); 20d16 revisar cupons (sex 18/12, depende do P32 da Fátima); fdf28 vídeos das creators (sex 18/12, depende da Fátima); tabela de dose (23/12, Sintonia). Atrasadas: 83fc4 (Vitor), 1ed59 (Otávio), irz5t (A/B, só depois do Natal).
 
 **17/12 (fim):** feitos: teste A/B 50/50 da Lua Nova no ar (até 21/12 23h59; parcial 19/12, final 22/12); estrutura da tabela de dose (1c8f7/edfde/09f6d) desligada, aguardando a Sintonia; 2ª live testada. Travados: rec-…0c74d39c UGCs fixas (sem brutos); 20d16 (Fátima, 5 cupons); fdf28 (Fátima); brinde live2 (decisão do Pedro).
+
+**18/12 (fim):** brinde da live com a marca de origem (2/20); vídeos de terça AD037–AD039 aprovados (sem Drive); teste A/B empatado em pedidos (6×6). Vencidas sem entrega de terceiros: rec-…0c74d39c (UGCs, Vitor), 20d16 e fdf28 (Fátima).
