@@ -123,3 +123,5 @@ Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrad
 **17/12 (fim):** feitos: teste A/B 50/50 da Lua Nova no ar (até 21/12 23h59; parcial 19/12, final 22/12); estrutura da tabela de dose (1c8f7/edfde/09f6d) desligada, aguardando a Sintonia; 2ª live testada. Travados: rec-…0c74d39c UGCs fixas (sem brutos); 20d16 (Fátima, 5 cupons); fdf28 (Fátima); brinde live2 (decisão do Pedro).
 
 **18/12 (fim):** brinde da live com a marca de origem (2/20); vídeos de terça AD037–AD039 aprovados (sem Drive); teste A/B empatado em pedidos (6×6). Vencidas sem entrega de terceiros: rec-…0c74d39c (UGCs, Vitor), 20d16 e fdf28 (Fátima).
+
+**19/12 (fim):** sem conversa com o Pedro; brinde da live em 3/20; A/B segue até 21/12 23h59. Pendências do Pedro inalteradas (óleo, A/B, cupons 2%/5%).
