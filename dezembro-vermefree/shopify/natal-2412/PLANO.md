@@ -43,7 +43,7 @@ Usa o método de `../dia-d-1212/brinde-oleo.md` com a tag brinde-natal-oleo. Rod
 - ⚠️ **Selo errado no Kit Família:** no card da vitrine Mais Vendidos o kit aparece com "-12%".
   - Causa: o CSS em `snippets/vf-1111-promo.liquid:279` põe "-12%" depois de todo preço riscado (`.vf-mv__was::after`).
   - O preço riscado do kit é o compare-at de R$ 1.353, então o selo sai errado.
-  - Correção proposta: no card do kit, trocar o selo por "-15%" (desconto fixo dele) ou tirar. **Aguarda o ok do Pedro.**
+  - **Corrigido em 21/12** (Pedro: "o kit família sempre está com 15% e não entra nas promos nem acumula"), commit 1954aad8 no tema 8: o card do kit mostra "-15%" em verde e o preço sem o vermelho da promoção.
 
 ### Lembretes, ficha e estoque
 - **Lembretes agendados:** abertura 24/12 00h05 (2), rodadas do óleo (24/12 08h, 13h e 20h; 25/12 10h), conferência final 26/12 09h e fim do Natal 26/12 00h05 (2).
