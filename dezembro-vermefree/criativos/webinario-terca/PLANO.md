@@ -71,3 +71,7 @@ Textos da v1 (referência):
   - AD043 SEM-EXPLICACAO: "Negativo não quer dizer que não tem." (exame de 1 amostra)
   - AD044 SINAIS: "Ele te rouba aos poucos…" (com a foto do Dr. William)
 - Próximo NUMEROAD livre depois destes: AD045.
+- **Drive (21/12, ok do Pedro):** pasta "AD040–AD044 · Estáticos aula terça (21-12)" (1gbdUJbEGNu8tZOf_sZ5PoZj7Y06MRNS-), dentro de [1] Criativos do [13] Webinário Semanal.
+  - 4:5 na raiz da pasta, 9:16 na subpasta 9x16.
+  - 10 JPG subidos, tamanhos conferidos.
+  - Falta: linhas AD040–AD044 no Gerador (pedir ok).
