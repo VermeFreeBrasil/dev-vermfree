@@ -53,7 +53,16 @@ Planilha: "Painel [Criativos] — Webinário Semanal" (1PRfJJTp0QE7Wjc7gPl_jjAjb
   - Entram na cartela com transição de 0,5 s.
   - Durações: 43,6 s / 40,4 s / 47,3 s.
 
-## 5 estáticos novos (21/12): AD040–AD044, aguardando aprovação do Pedro
+## 5 estáticos novos (21/12): AD040–AD044
+v1 (`gerar5-estaticos.cjs`) recusada pelo Pedro ("não gostei de nada"). Ele escolheu o caminho "imagem forte".
+**v2 (`gerar5-v2.cjs`), aguardando aprovação:** cena 3D/foto do Higgsfield em `ia/` (fora do git), título grande em caixa alta e pouco texto.
+- AD040 ROTINA: cachorro no veterinário. "Ele toma em dia. E você?"
+- AD041 COMPARACAO: 1 comprimido diante de centenas de parasitas.
+- AD042 CURIOSIDADE: lombriga com ovos. "200 mil ovos por dia."
+- AD043 SEM-EXPLICACAO: exame NEGATIVO com lupa.
+- AD044 SINAIS: parasitas ladrões. "Ele te rouba aos poucos."
+
+Textos da v1 (referência):
 - `gerar5-estaticos.cjs` gera os 4:5 em `final/` e os 9:16 em `final/9x16/`. Prova em `prova5.jpg`.
 - Mesmo visual dos AD011–AD020. A copy vem só das falas do Dr. William, sem "suplemento grátis".
   - AD040 ROTINA: "Quando foi a última vez que você tomou?" (avós de 6 em 6 meses, cachorro, você)
