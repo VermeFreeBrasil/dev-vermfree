@@ -35,3 +35,4 @@ Ao marcar, mover a linha para "Já marcadas".
 21/12 | rec-1797342763590-30004380: FEITO, entrega del-1797864729452-f5cbe985 para o Otávio e tarefa concluída
 21/12 | 83fc4: FEITO (comentário DIRECT5 + concluída)
 21/12 | fdf28: FEITO (comentário com os anúncios da Ludi + concluída)
+21/12 | 96a0f (Instagram reserva · criativos): entrega dos 10 stories (pasta 146ONK42KueB9kvfAcMBlFRYKuDLZgnsZ), quando o Pedro der ok

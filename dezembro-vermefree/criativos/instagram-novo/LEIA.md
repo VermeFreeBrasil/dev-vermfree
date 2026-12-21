@@ -29,3 +29,8 @@
 | 03 | Perfil novo | Mão segurando o celular com o perfil novo na tela e o selo "NOVO" |
 | 04 | Esse não / esse sim | O antigo riscado e o novo circulado |
 | 05 | Saída oficial | Placa de estrada |
+
+**Drive (21/12, ok do Pedro):** pasta "Instagram novo @vermefreeoficial · 10 stories 9:16 (21-12)", 146ONK42KueB9kvfAcMBlFRYKuDLZgnsZ, dentro de [05] Comunicação Transversal.
+- 01–05: v2.
+- 06–10: v1, também mandada a pedido do Pedro.
+- Tamanhos conferidos.
