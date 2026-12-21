@@ -32,4 +32,4 @@ Ao marcar, mover a linha para "Já marcadas".
 | 02/12 | #19 Padronizar dash (e4026) + mãe KPI · DADOS (37e96); metas e COGS seguem com o Vitor |
 | 01/12 | #3 Regras do mês · #4 Reverter Verme Week · #6 Reverter Free Monday |
 | 30/11 | #13 Rodapé · #14 Página Kids · #9 Aviso números (fechada sem publicar) · #17 Estáticos semana 1 |
-21/12 | rec-1797342763590-30004380: entrega dos 15 estáticos do perpétuo semana 4 (link da pasta 1fI2NrN5mgDWqcr1XCXqTnYlcnOY2I4-8)
+21/12 | rec-1797342763590-30004380: FEITO, entrega del-1797864729452-f5cbe985 para o Otávio e tarefa concluída

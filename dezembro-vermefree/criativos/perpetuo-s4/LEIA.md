@@ -31,3 +31,4 @@
   Os formatos acima são os estáticos DTC que mais rodam no mercado, adaptados à VermeFree.
 
 **Drive (21/12, ok do Pedro):** pasta "Perpétuo · Semana 4 · 15 estáticos (21-12)", 1fI2NrN5mgDWqcr1XCXqTnYlcnOY2I4-8, dentro de [05] Comunicação Transversal. Os 15 PNG da v2 foram subidos e os tamanhos batem com os arquivos locais.
+Alliance: entrega del-1797864729452-f5cbe985 para o Otávio e tarefa concluída (21/12).
