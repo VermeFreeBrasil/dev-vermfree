@@ -55,7 +55,7 @@ Planilha: "Painel [Criativos] — Webinário Semanal" (1PRfJJTp0QE7Wjc7gPl_jjAjb
 
 ## 5 estáticos novos (21/12): AD040–AD044
 v1 (`gerar5-estaticos.cjs`) recusada pelo Pedro ("não gostei de nada"). Ele escolheu o caminho "imagem forte".
-**v2 (`gerar5-v2.cjs`), aguardando aprovação:** cena 3D/foto do Higgsfield em `ia/` (fora do git), título grande em caixa alta e pouco texto.
+**v2 (`gerar5-v2.cjs`), aguardando aprovação. Pedro gostou e pediu o Dr. William: entrou um selo com a foto, o nome e o CRM em todas.** cena 3D/foto do Higgsfield em `ia/` (fora do git), título grande em caixa alta e pouco texto.
 - AD040 ROTINA: cachorro no veterinário. "Ele toma em dia. E você?"
 - AD041 COMPARACAO: 1 comprimido diante de centenas de parasitas.
 - AD042 CURIOSIDADE: lombriga com ovos. "200 mil ovos por dia."
