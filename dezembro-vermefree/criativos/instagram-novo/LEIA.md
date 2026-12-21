@@ -18,3 +18,14 @@
 5. Endereço novo
 
 **Pendência na mãe:** o Vitor ainda precisa confirmar o @. Aqui usamos @vermefreeoficial, conforme o Otávio.
+
+## v2 (21/12): Pedro achou a v1 "convencional demais"
+`gerar5-v2.cjs` gera `final-v2/` e `prova5-v2.jpg`. Cenas do Higgsfield em `ia/` (fora do git).
+
+| Nº | Conceito | Imagem |
+|---|---|---|
+| 01 | Mudamos de casa | Caixas de mudança com a etiqueta do antigo riscada e a placa "nova casa" com o novo |
+| 02 | Aviso oficial | Fitas de "aviso oficial" e selo de perfil oficial |
+| 03 | Perfil novo | Mão segurando o celular com o perfil novo na tela e o selo "NOVO" |
+| 04 | Esse não / esse sim | O antigo riscado e o novo circulado |
+| 05 | Saída oficial | Placa de estrada |
