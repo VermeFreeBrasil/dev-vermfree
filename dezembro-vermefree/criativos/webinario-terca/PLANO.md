@@ -52,3 +52,13 @@ Planilha: "Painel [Criativos] — Webinário Semanal" (1PRfJJTp0QE7Wjc7gPl_jjAjb
   - Os vídeos agora terminam na frase anterior, cortados em 39,55 s / 27,50 s (b2) / 43,30 s, com 0,2 s de fade no áudio.
   - Entram na cartela com transição de 0,5 s.
   - Durações: 43,6 s / 40,4 s / 47,3 s.
+
+## 5 estáticos novos (21/12): AD040–AD044, aguardando aprovação do Pedro
+- `gerar5-estaticos.cjs` gera os 4:5 em `final/` e os 9:16 em `final/9x16/`. Prova em `prova5.jpg`.
+- Mesmo visual dos AD011–AD020. A copy vem só das falas do Dr. William, sem "suplemento grátis".
+  - AD040 ROTINA: "Quando foi a última vez que você tomou?" (avós de 6 em 6 meses, cachorro, você)
+  - AD041 COMPARACAO: "O comprimido de farmácia foi feito para outra coisa." (até 17 tipos × centenas)
+  - AD042 CURIOSIDADE: "200.000 ovos por dia."
+  - AD043 SEM-EXPLICACAO: "Negativo não quer dizer que não tem." (exame de 1 amostra)
+  - AD044 SINAIS: "Ele te rouba aos poucos…" (com a foto do Dr. William)
+- Próximo NUMEROAD livre depois destes: AD045.
