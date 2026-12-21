@@ -75,3 +75,14 @@ Textos da v1 (referência):
   - 4:5 na raiz da pasta, 9:16 na subpasta 9x16.
   - 10 JPG subidos, tamanhos conferidos.
   - Falta: linhas AD040–AD044 no Gerador (pedir ok).
+
+## 3 vídeos novos (21/12): AD045–AD047, aguardando aprovação
+- Cada vídeo junta um gancho e um corpo do Dr. William que nunca rodaram juntos.
+- O vídeo termina antes de "Eu sou o Dr. William" e do CTA1 do suplemento grátis.
+- Depois entra a cartela de terça, com fade de 0,5 s. Montagem: scratchpad live2/terca2/mk.sh.
+
+| Nº | Ângulo | Gancho | Corpo | Corte | Duração |
+|---|---|---|---|---|---|
+| AD045 | ROTINA | g3 avós de 6 em 6 meses (g3-c1, 0–9,20 s) | c4 a ordem: fígado antes (g1-c4, 9,22–39,48 s) | — | 43,5 s |
+| AD046 | CURIOSIDADE | g4 200 mil ovos (g4-c1, 0–8,90 s) | c3 exame de 1 amostra (g1-c3, 9,14–36,62 s) | — | 40,4 s |
+| AD047 | COMPARACAO | g2 cansaço que o café não resolve (g2-c1, 0–14,55 s) | c2 vermífugo de farmácia (g1-c2, 9,20–36,82 s) | — | 46,2 s |
