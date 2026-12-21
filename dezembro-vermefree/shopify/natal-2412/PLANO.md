@@ -27,3 +27,26 @@ Usa o método de `../dia-d-1212/brinde-oleo.md` com a tag brinde-natal-oleo. Rod
 - Prévia (?preview_theme_id=170254237915&vf_diad=on): `prints/prev-8-natal-celular.jpg`. Adulto R$ 305,36; Kit Família R$ 1.150 sem desconto.
 - O tema antigo "7 · Natal" (169742696667) NÃO deve ir ao ar. Lembretes de 22/12, 24/12 e 26/12 atualizados para o tema 8 e para voltar ao PADRÃO (08/12).
 - Supreme (Pedro): 24/12 00h publicar o tema 8; 26/12 00h voltar ao PADRÃO (08/12).
+
+## Conferência 21/12 (pedido do Pedro)
+
+### Descontos
+- **Natal 12%** (1725774495963) e **frete grátis sem mínimo** (1725774528731): SCHEDULED, de 24/12 03:00Z a 26/12 02:59:59Z.
+  - Valem para Adulto, Kids 2–4, Kids 5–9 e Óleo. O Kit Família fica fora.
+- **Influenciadoras em 2%:** somam com o Natal (productDiscounts true).
+- **Não somam com o Natal:** 5OFF, VOLTA10-*, DIRECT5 e LIVEDRW. O LIVEDRW vai até 24/12 23h59.
+- **Kit Família:** R$ 1.150 com compare-at de R$ 1.353 (15% fixo). Estoque do kit em −53.
+
+### Tema 8 (170254237915)
+- **Datas e textos:** INI 24/12 00h, FIM 25/12 23h59, barra "vem aí" desde 22/12. Brinde: 100 primeiros pedidos. FAQ certo.
+- **Comparação com o 6b (no ar):** só `layout/theme.liquid` (script do A/B) e `templates/index.json` (home da campanha) diferem. Todas as correções de PDP e carrinho estão no tema 8.
+- ⚠️ **Selo errado no Kit Família:** no card da vitrine Mais Vendidos o kit aparece com "-12%".
+  - Causa: o CSS em `snippets/vf-1111-promo.liquid:279` põe "-12%" depois de todo preço riscado (`.vf-mv__was::after`).
+  - O preço riscado do kit é o compare-at de R$ 1.353, então o selo sai errado.
+  - Correção proposta: no card do kit, trocar o selo por "-15%" (desconto fixo dele) ou tirar. **Aguarda o ok do Pedro.**
+
+### Lembretes, ficha e estoque
+- **Lembretes agendados:** abertura 24/12 00h05 (2), rodadas do óleo (24/12 08h, 13h e 20h; 25/12 10h), conferência final 26/12 09h e fim do Natal 26/12 00h05 (2).
+- **Ficha v5:** sem mudança desde 26/11.
+- **Óleo de alho:** estoque em −138. Ainda sem a resposta do Gabriel sobre o estoque físico para os 100 brindes.
+- **Supreme:** falta o Pedro agendar 24/12 00h (tema 8) e 26/12 00h (PADRÃO 08/12).
