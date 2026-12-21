@@ -125,3 +125,5 @@ Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrad
 **18/12 (fim):** brinde da live com a marca de origem (2/20); vídeos de terça AD037–AD039 aprovados (sem Drive); teste A/B empatado em pedidos (6×6). Vencidas sem entrega de terceiros: rec-…0c74d39c (UGCs, Vitor), 20d16 e fdf28 (Fátima).
 
 **19/12 (fim):** sem conversa com o Pedro; brinde da live em 3/20; A/B segue até 21/12 23h59. Pendências do Pedro inalteradas (óleo, A/B, cupons 2%/5%).
+
+**20/12 (fim):** brinde live2 fechado (5/20, R$ 3.110,51). **21/12 (abertura):** conferência geral enviada ao Pedro. 4 decisões pendentes para a virada de 22/12: Supreme (PADRÃO 22/12, Natal 24/12, volta 26/12), cupons de influenciadora 2% ou 5%, LIVEDRW × Natal, estoque do óleo (−138).
