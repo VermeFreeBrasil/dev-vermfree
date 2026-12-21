@@ -76,7 +76,7 @@ Textos da v1 (referência):
   - 10 JPG subidos, tamanhos conferidos.
   - Falta: linhas AD040–AD044 no Gerador (pedir ok).
 
-## 3 vídeos novos (21/12): AD045–AD047, aguardando aprovação
+## 3 vídeos novos (21/12): AD045–AD047, aprovados e no Drive (1IxCgjSqNM-8USA8d8MbLOpB2KjEdB4JW, em [1] Criativos; 720p, menos de 7 MB cada, tamanhos conferidos). O 1080p fica no scratchpad, em live2/terca2.
 - Cada vídeo junta um gancho e um corpo do Dr. William que nunca rodaram juntos.
 - O vídeo termina antes de "Eu sou o Dr. William" e do CTA1 do suplemento grátis.
 - Depois entra a cartela de terça, com fade de 0,5 s. Montagem: scratchpad live2/terca2/mk.sh.
