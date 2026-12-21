@@ -63,6 +63,7 @@
 | 01/12 | Pedro | Dia D: 12% + frete grátis agendados; Presente15, Quiz 15% e Upsell Óleo 15% pausados nos 2 dias; influenciadoras 5%→2%→5% na mão com lembrete |
 | 01/12 | Pedro | Óleo de alho 100 primeiros: rodadas de marcação agendadas, ok antecipado para aplicar tag e nota |
 | 01/12 | Pedro | Dash etapa 2: seguir sem esperar o Vitor, metas em branco; publicado |
+| 21/12 | Pedro | Cupons de influenciadora seguem em **2% fixo** depois da Lua Nova e do Natal (as tarefas ab3f3/ba1fd dizem 5%: não aplicar) |
 | 26/11 | Fátima (via Vitor, fichas) | Calendário estratégico de dezembro aprovado: Dia D 12% (era 15%) · Natal com frete grátis sem mínimo |
 | 26/11 | Fátima (via Vitor, fichas) | Regra de cupons nas campanhas pontuais, igual nas 3 marcas: só influenciadora soma (2%); 1ª compra, Nova Saúde, roleta e recompra não somam. Fora das campanhas tudo volta (influenciadora a 5%) |
 | 30/11 | Vitor (arquivamentos de 26–27/11) | Sem lotes universais em dezembro: os lotes 1 (04/12) e 3 (18/12) de 8 vídeos + 8 estáticos foram arquivados em 26/11. Duplicatas da Lua Nova também arquivadas (as ativas seguem). Conferência de brinde da Poly arquivada (P13) |
