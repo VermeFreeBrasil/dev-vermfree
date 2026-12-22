@@ -9,7 +9,7 @@
 | **Tema no ar** | PADRÃO (08/12) (169970335963), com o Instagram @vermefreeoficial no rodapé e nos dados do Google |
 | **Natal Relâmpago** | 12% (1725774495963) e frete grátis sem mínimo (1725774528731) SCHEDULED de 24/12 00h a 25/12 23h59 |
 | **Natal · tema** | Tema 8 (170254237915) pronto. Publicação pelo Supreme (Pedro): **24/12 00h** e volta ao PADRÃO (08/12) em **26/12 00h**. ⚠️ Falta confirmar que os dois horários estão agendados |
-| **GAP Nova Saúde** | NOVASAUDE15DEZ SCHEDULED de 28/12 00h a 29/12 23h59. ⚠️ Está em 15% **em todo o site, incluindo o Kit Família**, o que bate de frente com a regra "Kit Família nunca entra em promoção". A configuração tem tarefa própria: avisar o responsável |
+| **GAP Nova Saúde** | NOVASAUDE15DEZ SCHEDULED de 28/12 00h a 29/12 23h59. Está em 15% em todo o site, incluindo o Kit Família. O Pedro decidiu em 22/12 deixar como está |
 | **Cupons do perpétuo** | Presente15, Quiz 3 e 2 kits, ALUNO12 e Upsell Óleo ativos até 23/12 23h59. Pausam no Natal e voltam em 26/12 (trig_015AmdZ9kQTJfHQfV6zC8Q5A). Kits até 23/12 23h59, voltam em 26/12 00h01 (trig_01TUe1mWDF34ngXSrnDJyXeW) |
 | **Influenciadoras** | 2% fixo, somam com campanha e não somam entre si |
 | **Recuperação** | VOLTA10-DDMM agendados de 23/12 a 02/01. Os do mês seguinte saem no lembrete de 26/12 |
