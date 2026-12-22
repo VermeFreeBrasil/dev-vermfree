@@ -127,3 +127,14 @@ Perpétuo semana 1 (15) também refeito sem preço, trocado no Drive e registrad
 **19/12 (fim):** sem conversa com o Pedro; brinde da live em 3/20; A/B segue até 21/12 23h59. Pendências do Pedro inalteradas (óleo, A/B, cupons 2%/5%).
 
 **20/12 (fim):** brinde live2 fechado (5/20, R$ 3.110,51). **21/12 (abertura):** conferência geral enviada ao Pedro. 4 decisões pendentes para a virada de 22/12: Supreme (PADRÃO 22/12, Natal 24/12, volta 26/12), cupons de influenciadora 2% ou 5%, LIVEDRW × Natal, estoque do óleo (−138).
+
+**21/12 (fim):** perpétuo semana 4 v2 entregue e concluído. Webinário: 5 estáticos (AD040–044) e 3 vídeos (AD045–047) no Drive. 83fc4 (DIRECT5) e fdf28 concluídas. Natal conferido (selo do kit corrigido no tema 8). Instagram reserva: 10 stories entregues (51fdb feita; a mãe 96a0f espera a aprovação do Otávio, 4a276). Instagram do site trocado nos temas PADRÃO e Natal.
+
+**22/12 (abertura):**
+- **Alliance:**
+  - Entraram 940f6 "Recesso: conferir a loja e montar o plano para erro" (qua 23/12 18h) e a mãe 6ab9e (01/01).
+  - Saíram 83fc4 e fdf28 (feitas).
+- **Virada 00h:**
+  - Lua Nova expirada, PADRÃO (08/12) no ar.
+  - Kits religados até 24/12 02:59:59Z.
+  - Os 5 cupons (Presente15, Quiz 3 e 2 kits, ALUNO12, Upsell Óleo) ainda expirados, esperando o ok do Pedro.

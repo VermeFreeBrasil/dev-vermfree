@@ -116,6 +116,7 @@ Reuniões fixas: daily às 09h40 (exceto quinta) · KPI na quinta às 10h35 · V
 
 ### QUA 23/12
 - **18h** · Lua Nova · pós-campanha (tarefa-mãe)
+- **18h** · Recesso: conferir a loja + plano para erro de site/checkout (940f6, nova 22/12)
 - Perpétuo (sem antecipação do Natal)
 
 ### QUI 24/12 · NATAL RELÂMPAGO

@@ -76,3 +76,6 @@
 | 26/11 | Pedro | Nenhuma tarefa de novembro neste chat: só de 01/12 em diante. Free Monday, Verme Friday, sorteio e regras do mês (prazo 27/11) ficam com o chat de novembro |
 | 26/11 | Pedro | Rotina de novembro desligada no fim de 30/11. A de dezembro (C) aprovada, e as conferências de virada (D) também |
 | 26/11 | Pedro | Montar o mês a partir do Alliance: A (trazer as pastas), B (arquivos), C (rotina das 08h37), D (conferências de virada), um por um, antes de executar |
+| 21/12 | Pedro | Kit Família sempre 15% fixo, fora das promoções e sem acumular com elas (selo -15% no tema 8 do Natal) |
+| 21/12 | Pedro | Cupom do direct: DIRECT5, 5%, 1 uso, sem Kit Família, não soma com outros descontos (83fc4 fechada) |
+| 21/12 | Pedro | Instagram do site → @vermefreeoficial nos temas PADRÃO (08/12) e Natal (o @ ainda está pendente de confirmação do Vitor na mãe 76639) |
