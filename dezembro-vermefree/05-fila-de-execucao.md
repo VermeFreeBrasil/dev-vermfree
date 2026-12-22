@@ -8,6 +8,8 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 ---
 
+## 22/12 (fechamento): dia fechado; pendentes Gerador AD040–AD047 e tabela de dose (Sintonia).
+
 ## A · HOJE 30/11 (entra no ar 01/12 00h)
 
 | # | Tarefa | Id | Prazo | Situação | Próximo passo |
