@@ -36,4 +36,4 @@ Ao marcar, mover a linha para "Já marcadas".
 21/12 | 83fc4: FEITO (comentário DIRECT5 + concluída)
 21/12 | fdf28: FEITO (comentário com os anúncios da Ludi + concluída)
 21/12 | 51fdb (Instagram reserva · criar estáticos): FEITO, entrega del-1797887713993-14854ab3 para o Otávio. A mãe 96a0f fecha quando o Otávio aprovar (4a276)
-22/12 | ab3f3: pronta para fechar (Lua Nova expirada, PADRÃO no ar, kits e 5 cupons religados, influenciadoras em 2%)
+22/12 | ab3f3: FEITO (comentário + concluída)
