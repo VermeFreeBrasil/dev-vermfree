@@ -1,6 +1,6 @@
 # Recesso de fim de ano · conferência da loja e plano para erro (tarefa 940f6, qua 23/12 18h)
 
-Rascunho de 22/12. **Os responsáveis e contatos de cada dia precisam ser confirmados pelo Pedro e pelo Vitor.** Até lá ficam em branco.
+22/12: o Pedro definiu que ele mesmo e o Claude olham a loja. Fica uma conferência automática às 09h em cada dia; o resultado chega no chat e o Pedro decide qualquer correção.
 
 ## 1. Conferência da loja (22/12, ~12h)
 
@@ -25,10 +25,10 @@ Rascunho de 22/12. **Os responsáveis e contatos de cada dia precisam ser confir
 
 | Dia | Responsável | Horários de conferência | Contato |
 |---|---|---|---|
-| Qui 24/12 (Natal abre) | ______ | 00h05 (automática) · 09h · 14h · 20h | ______ |
-| Sex 25/12 (último dia) | ______ | 09h · 14h · 20h · 23h59 | ______ |
-| Qua 30/12 | ______ | 09h · 18h | ______ |
-| Qui 31/12 | ______ | 09h · 15h | ______ |
+| Qui 24/12 (Natal abre) | Pedro + Claude | 00h05 (automática) · **09h automática** (trig_011zGP85UFy7bo5g84YrcHoH) | Pedro no chat |
+| Sex 25/12 (último dia) | Pedro + Claude | **09h automática** (trig_01NgiGE5GQWg3TYsAeoEkE2j) | Pedro no chat |
+| Qua 30/12 | Pedro + Claude | **09h automática** (trig_01RwbR5uAZ3oPUKSbakDBmWk) | Pedro no chat |
+| Qui 31/12 | Pedro + Claude | **09h automática** (trig_01ENMoEvjXvnzng7zcfG8tkn) | Pedro no chat |
 
 **O que conferir em cada horário (5 minutos)**
 1. Abrir vermefree.com.br no celular e ver se a home e o produto carregam.
@@ -56,5 +56,5 @@ Rascunho de 22/12. **Os responsáveis e contatos de cada dia precisam ser confir
 - [x] Links e páginas abrindo no celular e no computador
 - [x] Estoque do site conferido (o óleo físico depende do Gabriel)
 - [ ] Entrada e saída do Natal: descontos programados ✅; Supreme 24/12 e 26/12 falta confirmar
-- [ ] Plano de erro com responsável e contato registrado (preencher a tabela)
+- [x] Plano de erro com responsável e contato registrado (Pedro + Claude, conferência às 09h)
 - [ ] Pedido de teste concluído no checkout
