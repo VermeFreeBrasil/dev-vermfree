@@ -29,3 +29,18 @@ Motivo: dezembro é o pior mês de conversão desde o lançamento. A ideia é te
   - Teste no site real: 12 visitantes novos ficaram 4 em A e 8 em B. O sorteio é aleatório e o cookie fica.
   - Um visitante do grupo B continua no tema 9 na PDP e no carrinho, que é marcado B. O grupo A tem o carrinho marcado A.
 - Lembretes: parcial em 19/12 às 10h13 e resultado final em 22/12 às 10h13.
+
+## Resultado final (22/12)
+Pedidos pagos de 17/12 15h15 a 21/12 23h59. Sem reembolsados (#5375, do B) e sem teste.
+
+| Grupo | Pedidos | Faturamento | Ticket médio |
+|---|---|---|---|
+| A · 6b escuro | 27 | R$ 11.746,62 | R$ 435,06 |
+| B · 9 clean | 27 | R$ 13.837,90 | R$ 512,51 |
+| Sem atributo (live, links diretos) | 5 | R$ 1.599,30 | R$ 319,86 |
+
+- **Pedidos:** empate (27 × 27).
+- **Ticket e faturamento:** o B ficou 17,8% acima.
+- A diferença vem de poucos pedidos grandes no B (R$ 1.249, R$ 1.073 e R$ 975). Com 27 pedidos por grupo, não dá para concluir. É só uma indicação a favor do clean no ticket.
+- **Natal:** não trocar o visual do tema 8 (24–25/12). O tema já está conferido, e o recesso pede nada de mudança de tema.
+- **Depois do Natal:** repetir o clean × escuro como teste da rotina (irz5t), por mais tempo, para confirmar.
