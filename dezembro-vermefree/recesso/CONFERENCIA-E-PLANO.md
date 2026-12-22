@@ -55,6 +55,6 @@
 - [x] Ofertas, cupons e frete conferidos
 - [x] Links e páginas abrindo no celular e no computador
 - [x] Estoque do site conferido (o óleo físico depende do Gabriel)
-- [ ] Entrada e saída do Natal: descontos programados ✅; Supreme 24/12 e 26/12 falta confirmar
+- [x] Entrada e saída do Natal: descontos e Supreme (24/12 e 26/12) confirmados pelo Pedro
 - [x] Plano de erro com responsável e contato registrado (Pedro + Claude, conferência às 09h)
-- [ ] Pedido de teste concluído no checkout
+- [x] Pedido de teste concluído no checkout (Pedro, 22/12)
