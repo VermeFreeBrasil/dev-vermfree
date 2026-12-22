@@ -23,3 +23,4 @@ Feitos em 22/12, adiantados porque a entrega cai em 01/01 (feriado). Seguem o pa
 | 15 | Qual protocolo é o seu? (Adulto, Kids 2–4, Kids 5–9, Kit) |
 
 **Regras seguidas:** sem preço e sem oferta. Sem promessa de cura. Sinais sempre com o aviso de várias causas. Avaliações só as publicadas no site.
+- **Drive:** https://drive.google.com/drive/folders/1lhS0UXd7Epwsp5SHPjBGlHDlrVunGuxQ (aprovado pelo Pedro em 22/12)
