@@ -1,6 +1,6 @@
 # Status · placar do mês
 
-Atualizado em: **23/12/2026** (ver 05-fila para o dia a dia) (fila detalhada em `05-fila-de-execucao.md`) (montagem do mês, a partir do Alliance OS).
+Atualizado em: **24/12/2026** (ver 05-fila para o dia a dia) (fila detalhada em `05-fila-de-execucao.md`) (montagem do mês, a partir do Alliance OS).
 
 Legenda: ⬜ falta · 🟡 fazendo · ✅ feito · ⛔ travado (depende de alguém) · ⏸️ remarcar · **(mãe)** = tarefa-mãe, só fecha com as filhas fechadas.
 

@@ -80,3 +80,4 @@
 | 21/12 | Pedro | Cupom do direct: DIRECT5, 5%, 1 uso, sem Kit Família, não soma com outros descontos (83fc4 fechada) |
 | 21/12 | Pedro | Instagram do site → @vermefreeoficial nos temas PADRÃO (08/12) e Natal (o @ ainda está pendente de confirmação do Vitor na mãe 76639) |
 | 22/12 | Pedro | Cupom NOVASAUDE15DEZ (GAP Nova Saúde 28–29/12, 15% no site todo) fica como está, incluindo o Kit Família (exceção à regra do kit, decisão do Pedro) |
+| 24/12 | Pedro | Tema 8 do Natal publicado pelo Claude (o Supreme não rodou). Volta ao PADRÃO em 26/12 00h: pendente decidir se é Supreme ou Claude |

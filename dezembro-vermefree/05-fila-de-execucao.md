@@ -8,6 +8,8 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 ---
 
+## 24/12 (abertura): Natal no ar. O tema 8 foi publicado pelo Claude às 00h1x porque o Supreme falhou. Rodada 1 do óleo: 3 de 100. Atrasadas: tabela de dose (Sintonia), irz5t, 20d16, 0c74d39c. Sem tarefas novas no Alliance.
+
 ## 23/12 (abertura): ficha do Natal sem mudança desde 26/11 (v5); conferências de 24/12 00h05 e 09h agendadas. Alliance: 36 tarefas em aberto do Pedro, sem novas desde ontem para dezembro. As tarefas de jan–mar/2027 (OTIMIZAÇÕES: stories, VIP, página enxuta, ingredientes, cupom em destaque, consultora) e a nota fiscal u3fwm (06/01) ficam para janeiro. Vencem hoje às 18h: tabela de dose 8eaa0/1c8f7/edfde/09f6d (esperando a Sintonia). Atrasadas: irz5t (A/B, só depois do Natal), 20d16 (cupons, conector só leitura), 4d39c (UGCs fixas).
 
 ## 22/12 (fechamento): dia fechado; pendentes Gerador AD040–AD047 e tabela de dose (Sintonia).
