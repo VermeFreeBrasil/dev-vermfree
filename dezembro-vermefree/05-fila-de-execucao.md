@@ -8,6 +8,8 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 ---
 
+## 26/12 (abertura): Natal fechado com 21 pedidos e R$ 8,2 mil (meta R$ 50 mil). PADRÃO de volta. Kits e 5 cupons ainda desligados (ok do Pedro). ba1fd vence hoje 12h. Óleo final às 09h.
+
 ## 25/12 (abertura): Natal com 11 pedidos e R$ 4,3 mil (meta R$ 50 mil). Óleo em 8 de 100 + 3 na rodada 4. Amanhã volta ao PADRÃO, ainda sem decisão de quem publica. Sem tarefas novas.
 
 ## 24/12 (abertura): Natal no ar. O tema 8 foi publicado pelo Claude às 00h1x porque o Supreme falhou. Rodada 1 do óleo: 3 de 100. Atrasadas: tabela de dose (Sintonia), irz5t, 20d16, 0c74d39c. Sem tarefas novas no Alliance.
