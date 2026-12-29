@@ -8,6 +8,8 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 ---
 
+## 29/12 (abertura): fim do GAP às 23h59. cd7a6 pronta (falta ok). 8c331 depende da Poly. Briefing de janeiro em janeiro-vermefree/.
+
 ## 28/12 (abertura): GAP Nova Saúde no ar até 29/12 23h59. ba1fd atrasada (kits e 5 cupons). cd7a6 e 8c331 vencem amanhã 18h.
 
 ## 27/12 (abertura): ba1fd atrasada: kits e 5 cupons do perpétuo desligados desde 23/12, esperando o ok. GAP Nova Saúde amanhã 00h. cd7a6 e 8c331 ter 29/12.
