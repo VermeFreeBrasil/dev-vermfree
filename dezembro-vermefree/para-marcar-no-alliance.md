@@ -39,3 +39,4 @@ Ao marcar, mover a linha para "Já marcadas".
 22/12 | ab3f3: FEITO (comentário + concluída)
 22/12 | 940f6 (recesso · conferir a loja + plano): FEITO (comentário + concluída)
 28/12 | ba1fd (reverter ao perpétuo): FEITO (comentário + concluída) · a765b (brinde óleo Natal): comentário 21/21, já estava feita
+29/12 | cd7a6 (regras de janeiro): FEITO (comentário + concluída). A mãe 8c331 espera a filha da Poly
