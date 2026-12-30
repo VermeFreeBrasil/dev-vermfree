@@ -20,7 +20,7 @@ Memória do chat de dezembro do Pedro Lage (marketing, site e CRO da VermeFree),
 | 2ª live do Dr. William | qui 17/12 20h30 · oferta até sáb 19/12 23h59 | LIVEDRW 10% (sem Kit Família) + óleo nos 20 primeiros | 5 pedidos, R$ 3.110,51, 5 óleos |
 | Teste A/B do tema (Lua Nova) | 17/12 15h15 a 21/12 | escuro (A) × clean (B), 50/50 | A 27 pedidos / R$ 11.746,62 × B 27 / R$ 13.837,90 (ticket +17,8%). Inconclusivo |
 | Natal Relâmpago | qui 24 e sex 25/12 | 12% nos protocolos (Kit Família fora) + frete grátis sem mínimo + óleo nos 100 primeiros | 21 pedidos, R$ 8.661,20, ticket R$ 412,44, 17% da meta de R$ 50 mil; 21 óleos |
-| GAP Nova Saúde | seg 28 e ter 29/12 | NOVASAUDE15DEZ, 15% no site todo (com Kit Família, decisão do Pedro) | em andamento |
+| GAP Nova Saúde | seg 28 e ter 29/12 | NOVASAUDE15DEZ, 15% no site todo (com Kit Família, decisão do Pedro) | 41 pedidos, R$ 28.173,27, ticket R$ 687,15 (14 usos do cupom) |
 
 **Regras que nasceram em dezembro e valem para janeiro:**
 - Kit Família sempre 15% fixo, fora de toda promoção.
@@ -302,6 +302,9 @@ Todas estão detalhadas no `00-BRIEFING.md`.
 
 ## 29 a 31/12 (preencher no fechamento de dezembro)
 
-- [ ] Ter 29/12: regras de janeiro (cd7a6), pós-campanha do Natal (8c331), fim do GAP às 23h59.
+### Ter 29/12 (GAP dia 2)
+- cd7a6 (regras de janeiro) comentada e fechada: nada muda na Shopify em 01/01, as regras de dezembro seguem até o Vitor decidir. Detalhes em `dezembro-vermefree/shopify/regras-janeiro/LEIA.md`.
+- 8c331 (pós-campanha do Natal) fechou quando a Poly concluiu a conferência dos óleos.
+- **GAP Nova Saúde (28–29/12): 41 pedidos, R$ 28.173,27, ticket R$ 687,15.** O NOVASAUDE15DEZ teve 14 usos e expirou às 23h59.
 - [ ] Qua 30/12: conferência das 09h, apresentação do planejamento de janeiro às 10h10.
 - [ ] Qui 31/12: conferência das 09h, fechamento do mês.
