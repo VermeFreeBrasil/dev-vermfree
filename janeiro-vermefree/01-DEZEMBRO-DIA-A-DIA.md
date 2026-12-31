@@ -306,5 +306,15 @@ Todas estão detalhadas no `00-BRIEFING.md`.
 - cd7a6 (regras de janeiro) comentada e fechada: nada muda na Shopify em 01/01, as regras de dezembro seguem até o Vitor decidir. Detalhes em `dezembro-vermefree/shopify/regras-janeiro/LEIA.md`.
 - 8c331 (pós-campanha do Natal) fechou quando a Poly concluiu a conferência dos óleos.
 - **GAP Nova Saúde (28–29/12): 41 pedidos, R$ 28.173,27, ticket R$ 687,15.** O NOVASAUDE15DEZ teve 14 usos e expirou às 23h59.
-- [ ] Qua 30/12: conferência das 09h, apresentação do planejamento de janeiro às 10h10.
+### Qua 30/12
+- 8c331 (pós-campanha do Natal) já estava feita. Nenhuma tarefa de dezembro aberta.
+- Conferência das 09h ok: 17 pedidos em 24h.
+- **Conferência completa do perpétuo** (pedido do Pedro), tudo certo:
+  - tema PADRÃO (08/12);
+  - checkout: 1 Adulto R$ 347, 2 Adultos R$ 659,30, 3 Adultos R$ 936,90, Kit Família R$ 1.150;
+  - frete grátis acima de R$ 399;
+  - cupons do perpétuo ativos.
+- **DRWILLIAM e Creator Club — CARDOSAUDE** tinham sido criados por outra pessoa em 5% (o CARDOSAUDE somava com desconto de pedido). Ajustados para 2%, 1 por pedido, com ok do Pedro.
+- Planejamento de janeiro apresentado às 10h10 (fora do chat).
+- Pedidos do dia: 7, R$ 4.012,12.
 - [ ] Qui 31/12: conferência das 09h, fechamento do mês.

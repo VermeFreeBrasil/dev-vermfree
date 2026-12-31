@@ -8,6 +8,8 @@ Legenda: ⬜ não começou · 🟡 em andamento · ✅ feito aqui (falta marcar 
 
 ---
 
+## 31/12 (abertura): último dia. Sem tarefas abertas de dezembro. Perpétuo conferido em 30/12 (DRWILLIAM e CARDOSAUDE em 2%).
+
 ## 30/12 (abertura): dezembro sem tarefa aberta no Alliance. GAP 41 pedidos / R$ 28,2 mil. Planejamento de janeiro 10h10.
 
 ## 29/12 (abertura): fim do GAP às 23h59. cd7a6 pronta (falta ok). 8c331 depende da Poly. Briefing de janeiro em janeiro-vermefree/.
