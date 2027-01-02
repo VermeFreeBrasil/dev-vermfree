@@ -1,5 +1,5 @@
 # Dia D 11/01/2027: estáticos (tarefa 08fdf)
-Status: prova mostrada ao Pedro, aguardando aprovação. Nada no Drive nem na Alliance.
+Status: 13 peças no Drive em 02/01 (pasta 1H35EfdxIF9d22K6Aef09Ieyl2e9nCBET). Falta registrar a entrega na Alliance.
 Gerar: `NODE_PATH=$(npm root -g) node gerar.cjs [01,02]` (sai em `final/`, fora do git; a grade fica em `prova.jpg`).
 10 peças + 3 versões de última chance (03b, 05b, 08b). A 10 também é de última hora.
 Brinde do óleo aparece só em 03, 03b, 08 e 08b, para trocar fácil se a oferta mudar. Ficha da oferta ainda sem aprovação.
