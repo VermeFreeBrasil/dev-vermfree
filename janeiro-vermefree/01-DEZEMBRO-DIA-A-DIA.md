@@ -1,6 +1,6 @@
 # Dezembro 2026 · VermeFree · o que aconteceu dia a dia
 
-Memória do chat de dezembro do Pedro Lage (marketing, site e CRO da VermeFree), escrita em 28/12/2026. Os dias 29, 30 e 31/12 entram no fim deste arquivo quando o chat de dezembro fechar.
+Memória do chat de dezembro do Pedro Lage (marketing, site e CRO da VermeFree), escrita em 28/12/2026 e completada em 02/01/2027 com os últimos dias.
 
 **Para que serve:** se o Pedro perguntar "o que fizemos no dia X?", "por que a loja estava assim em tal data?" ou "qual foi o resultado do Dia D?", a resposta está aqui. O detalhe completo de cada dia fica em `dezembro-vermefree/diario/2026-12-DD.md`, e as decisões com data em `dezembro-vermefree/04-decisoes-e-pendencias.md`.
 
@@ -300,7 +300,7 @@ Todas estão detalhadas no `00-BRIEFING.md`.
 
 ---
 
-## 29 a 31/12 (preencher no fechamento de dezembro)
+## 29/12 a 02/01
 
 ### Ter 29/12 (GAP dia 2)
 - cd7a6 (regras de janeiro) comentada e fechada: nada muda na Shopify em 01/01, as regras de dezembro seguem até o Vitor decidir. Detalhes em `dezembro-vermefree/shopify/regras-janeiro/LEIA.md`.
@@ -317,4 +317,20 @@ Todas estão detalhadas no `00-BRIEFING.md`.
 - **DRWILLIAM e Creator Club — CARDOSAUDE** tinham sido criados por outra pessoa em 5% (o CARDOSAUDE somava com desconto de pedido). Ajustados para 2%, 1 por pedido, com ok do Pedro.
 - Planejamento de janeiro apresentado às 10h10 (fora do chat).
 - Pedidos do dia: 7, R$ 4.012,12.
-- [ ] Qui 31/12: conferência das 09h, fechamento do mês.
+### Qui 31/12
+- Conferência das 09h ok: 7 pedidos em 24h, tema PADRÃO, checkout a R$ 347.
+- Dezembro encerrado sem incidente.
+
+### Sáb 02/01/2027 (conferência final pedida pelo Pedro)
+- **Tarefas de dezembro ainda abertas no Alliance**, todas dependentes de terceiros ou recorrentes:
+  - irz5t (A/B da vez);
+  - 20d16 (cupons das creators, Fátima);
+  - UGCs fixas (rec-…0c74d39c);
+  - tabela de dose 8eaa0/edfde/09f6d/1c8f7 (Sintonia).
+  - O resto está feito.
+- **Perpétuo 100%:**
+  - tema PADRÃO (08/12), todas as páginas 200;
+  - checkout: 1 Adulto R$ 347, 2 Adultos R$ 659,30, 3 Adultos R$ 936,90, Kit Família R$ 1.150, Kids 2–4 + 5–9 R$ 626,05, Óleo R$ 67;
+  - kits, frete e cupons certos;
+  - influenciadoras todas em 2%.
+- 01/01 e manhã de 02/01: 11 pedidos, R$ 6.153,98.
